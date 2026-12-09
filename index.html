@@ -5395,6 +5395,7 @@ function unassignedForRange(from,to){
 }
 function refreshKPIsForTab(tab){
   let dataset=null;
+  let surveyOverride;  // set only for the WOW merged-weeks view (see wowSurveyCount)
   let label='Yesterday · 08 Dec';
   if(tab==='wtd'){
     if(wtdView==='mtd'){
@@ -5433,6 +5434,7 @@ function refreshKPIsForTab(tab){
         cr:a.csat_n,
       }));
       label='WOW · '+[...visibleWeeks].sort().join(' + ');
+      surveyOverride=wowSurveyCount(wkArrays);
     }
   } else {
     dataset=getTodayDataset();
@@ -5455,19 +5457,29 @@ function refreshKPIsForTab(tab){
   const waitTime = tab==='wtd' ? (wtdView==='mtd'?mtdWait[mtdQueue]:wtdView==='wk26'?wk31Wait[wk26Queue]:wk32Wait[wtdQueue])
                   : tab==='compare' ? null
                   : todayWait[currentQueue];
-  renderKPIs(dataset, wtdOverride||dateOverride||todayOverride, waitTime);
+  renderKPIs(dataset, wtdOverride||dateOverride||todayOverride, waitTime, surveyOverride);
   renderDistrib(dataset);
   // Update distrib title
   const dt=document.getElementById('distribTitle');
   if(dt) dt.textContent='📊 Team Health — Tier Distribution ('+label+')';
 }
 
-function renderKPIs(dataset,totalOverride,waitTime){const data=dataset||todayData;
+// Survey count for the WOW merged-weeks view, read straight from the weekly arrays (rows with a CSAT and cr>0,
+// i.e. 0-score surveys already excluded). WK16–WK23 arrays carry no rating count (cr), so when any of those
+// weeks is visible the count is unknown and null is returned (shown as n/a) rather than a chats-based figure.
+function wowSurveyCount(wkArrays){
+  const arrs=[...visibleWeeks].map(wk=>wkArrays[wk]||[]);
+  if(arrs.some(arr=>arr.some(a=>a.cr==null))) return null;
+  return arrs.reduce((s,arr)=>s+arr.reduce((t,a)=>t+((a.csat!=null&&a.cr>0)?a.cr:0),0),0);
+}
+function renderKPIs(dataset,totalOverride,waitTime,surveyOverride){const data=dataset||todayData;
   const isDaily=!dataset;
   const active  = data.filter(a=>a.chats>0&&a.name!=='No Agent').length;
   const total   = totalOverride||data.reduce((s,a)=>s+a.chats,0);
   const csatA   = data.filter(a=>a.csat!==null&&a.cr>0);
   const avgCSAT = csatA.length?csatA.reduce((s,a)=>s+a.csat*a.cr,0)/csatA.reduce((s,a)=>s+a.cr,0):0;
+  const surveys = surveyOverride!==undefined ? surveyOverride : csatA.reduce((s,a)=>s+a.cr,0);
+  const surveyTxt = surveys==null ? 'survey count n/a for WK16–WK23' : surveys.toLocaleString()+' surveys';
   const ahtAll  = data.filter(a=>a.chats>0&&a.aht!==null);
   const avgAHT  = ahtAll.length?ahtAll.reduce((s,a)=>s+a.aht*a.chats,0)/ahtAll.reduce((s,a)=>s+a.chats,0):0;
   const topCnt  = data.filter(isTop).length;
@@ -5489,7 +5501,7 @@ function renderKPIs(dataset,totalOverride,waitTime){const data=dataset||todayDat
     <div class="kpi-card"><div class="kpi-label">Active Agents</div><div class="kpi-value" style="color:var(--accent2)">${active}</div><div class="kpi-sub">${isDaily?'on shift today':'agents in period'}</div></div>
     <div class="kpi-card"><div class="kpi-label">Total Chats</div><div class="kpi-value">${total.toLocaleString()}</div><div class="kpi-sub">${sub}</div></div>
     <div class="kpi-card"><div class="kpi-label">Team Avg AHT</div><div class="kpi-value" style="color:${ahtCol}">${avgAHT.toFixed(0)}s</div><div class="kpi-sub">${(avgAHT/60).toFixed(1)} min · Justlife Framework</div></div>
-    <div class="kpi-card"><div class="kpi-label">Team Avg CSAT</div><div class="kpi-value" style="color:${csatCol}">${avgCSAT.toFixed(3)}</div><div class="kpi-sub">${csatTier} · excl. 0-ratings</div></div>
+    <div class="kpi-card"><div class="kpi-label">Team Avg CSAT</div><div class="kpi-value" style="color:${csatCol}">${avgCSAT.toFixed(3)}</div><div class="kpi-sub">${csatTier} · ${surveyTxt} · excl. 0-ratings</div></div>
     <div class="kpi-card"><div class="kpi-label">Top Performers</div><div class="kpi-value" style="color:var(--green)">${topCnt}</div><div class="kpi-sub">Great on all 3 metrics</div></div>${waitCard}
   `;
 }
@@ -5851,7 +5863,7 @@ function refreshKPIsForVisibleWeeks(){
   // If WK21 is visible, add 8 transferred chats to total
   const baseTotal=dataset.reduce((s,a)=>s+a.chats,0);
   let _adj=0; if(visibleWeeks.has('WK21'))_adj+=8; if(visibleWeeks.has('WK24'))_adj+=17; if(visibleWeeks.has('WK25'))_adj+=6; if(visibleWeeks.has('WK26'))_adj+=10; if(visibleWeeks.has('WK30'))_adj+=2; const totalOverride=_adj>0?baseTotal+_adj:null;
-  renderKPIs(dataset, totalOverride);
+  renderKPIs(dataset, totalOverride, undefined, wowSurveyCount(wkArrays));
   renderDistrib(dataset);
   const dt=document.getElementById('distribTitle');
   if(dt) dt.textContent='📊 Team Health — Tier Distribution (WOW · '+wkLabel+')';

@@ -164,6 +164,64 @@
     outline:none;transition:border-color 0.2s;}
   .date-input:focus{border-color:var(--accent);}
   .date-label{font-size:11px;color:var(--muted);}
+  /* ── WOW review (rebuilt Dec 2026) ── */
+  .wow-range-chip{font-family:'DM Mono',monospace;font-size:12px;color:var(--accent2);background:rgba(6,182,212,0.08);border:1px solid rgba(6,182,212,0.25);border-radius:20px;padding:3px 12px;}
+  .wow-bar{margin:0 32px 12px;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:10px;}
+  .wow-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
+  .wow-row.dim{opacity:0.45;}
+  .wow-lbl{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:0.6px;}
+  .wow-seg{display:inline-flex;background:var(--bg);border:1px solid var(--border);border-radius:9px;padding:3px;gap:2px;}
+  .wow-seg button{background:transparent;border:0;border-radius:6px;color:var(--muted);padding:6px 12px;font-family:'Sora',sans-serif;font-size:12px;cursor:pointer;white-space:nowrap;}
+  .wow-seg button:hover:not(:disabled){color:var(--text);}
+  .wow-seg button.on{background:var(--accent);color:#fff;}
+  .wow-seg button:disabled{opacity:0.35;cursor:not-allowed;}
+  .wow-range{display:inline-flex;align-items:center;gap:6px;}
+  .wow-arrow{color:var(--muted);font-size:12px;}
+  .wow-select{color-scheme:dark;background:var(--bg);border:1px solid var(--border);border-radius:8px;color:var(--text);padding:6px 10px;font-family:'DM Mono',monospace;font-size:12px;cursor:pointer;outline:none;}
+  .wow-select:focus{border-color:var(--accent);}
+  .wow-select option{background:var(--surface2);color:var(--text);}
+  .wow-select option:disabled{color:var(--muted);}
+  .wow-link{background:transparent;border:1px solid transparent;border-radius:8px;color:var(--muted);font-family:'Sora',sans-serif;font-size:12px;padding:6px 10px;cursor:pointer;}
+  .wow-link:hover,.wow-link.on{color:var(--text);border-color:var(--border);}
+  .wow-panel{display:flex;align-items:center;gap:8px;flex-wrap:wrap;border-top:1px solid var(--border);padding-top:10px;}
+  .wow-panel[hidden]{display:none;}
+  .wow-chips{display:flex;flex-wrap:wrap;gap:6px;}
+  .wow-chip{background:var(--bg);border:1px solid var(--border);border-radius:7px;color:var(--muted);font-family:'DM Mono',monospace;font-size:11px;padding:4px 8px;cursor:pointer;display:inline-flex;gap:6px;}
+  .wow-chip span{opacity:0.7;}
+  .wow-chip.on{border-color:var(--accent);color:var(--text);background:rgba(59,130,246,0.15);}
+  .wow-meta{margin:0 32px 8px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:11px;color:var(--muted);}
+  .wow-wrap{margin:0 32px 32px;padding:0;max-height:72vh;overflow:auto;border:1px solid var(--border);border-radius:12px;}
+  .wow-table thead th{position:sticky;top:0;z-index:6;background:var(--surface);border-bottom:1px solid var(--border);padding:10px 12px;}
+  .wow-table thead th:first-child{z-index:11;}
+  .wow-table th.wow-wk small{display:block;font-size:9px;font-weight:400;letter-spacing:0;text-transform:none;opacity:0.7;margin-top:2px;}
+  .wow-table td{padding:7px 12px;border-bottom:1px solid rgba(37,44,56,0.6);white-space:nowrap;}
+  .wow-table th.r,.wow-table td.r{text-align:right;}
+  .wow-table .wow-agent{min-width:210px;max-width:260px;}
+  .wow-table td.wow-agent{position:sticky;left:0;z-index:5;}
+  .wow-wrap .wow-table tbody tr:nth-child(n) td.wow-agent:first-child{background:var(--bg);}
+  .wow-wrap .wow-table tbody tr:nth-child(n):hover td,.wow-wrap .wow-table tbody tr:nth-child(n):hover td.wow-agent:first-child{background:var(--surface2);}
+  .wow-wrap{width:fit-content;max-width:calc(100% - 64px);}
+  .wow-table{width:auto;}
+  .wow-table td:not(.wow-agent):not(.wow-gap),.wow-table th:not(.wow-agent):not(.wow-gap){padding-left:14px;padding-right:14px;}
+  .wow-wrap .wow-table thead th:first-child{background:var(--surface);}
+  .wow-ai{display:flex;align-items:center;gap:6px;max-width:260px;}
+  .wow-name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:500;}
+  .wow-name.muted{color:var(--muted);font-style:italic;font-weight:400;}
+  .wow-tag{font-size:9px;font-weight:600;letter-spacing:0.4px;border-radius:4px;padding:1px 5px;border:1px solid var(--border);color:var(--muted);flex-shrink:0;font-style:normal;}
+  .wow-tag.new{color:var(--accent2);border-color:rgba(6,182,212,0.35);background:rgba(6,182,212,0.1);}
+  .wow-table th.wow-gap,.wow-table td.wow-gap{width:1px;padding:0;border-left:1px solid var(--border);}
+  .wow-table td.wow-period .mc,.wow-table td.wow-period .wow-num{font-weight:600;}
+  .wow-num{font-family:'DM Mono',monospace;font-size:12px;}
+  .wow-n{font-size:9px;opacity:0.55;margin-left:5px;}
+  .wow-table .mc{padding:3px 8px;}
+  .wow-d{font-family:'DM Mono',monospace;font-size:11px;}
+  .wow-d.good{color:var(--green);} .wow-d.bad{color:var(--red);} .wow-d.neutral{color:var(--text);} .wow-d.flat{color:var(--muted);}
+  .wow-spark{display:block;}
+  .wow-spark polyline{fill:none;stroke:var(--accent2);stroke-width:1.75;stroke-linejoin:round;stroke-linecap:round;}
+  .wow-spark circle.end{fill:var(--accent2);}
+  .wow-spark circle.hit{fill:transparent;cursor:default;}
+  .wow-spark circle.hit:hover{fill:rgba(6,182,212,0.35);}
+  .wow-unassigned td{background:rgba(255,255,255,0.015);}
   .date-apply{background:var(--accent);border:none;border-radius:8px;color:#fff;
     padding:6px 14px;font-family:'Sora',sans-serif;font-size:12px;cursor:pointer;}
   .date-apply:hover{opacity:0.85;}
@@ -453,215 +511,49 @@
 <!-- ═══ TAB: 2-WEEK COMPARE ═══ -->
 <div class="tab-panel" id="tab-compare">
   <div class="section-header">
-    <span class="section-title">Week-over-Week Review (WK16 → WK49)</span>
-    <span class="wk-pill" style="border-color:#8b5cf6;color:#8b5cf6;">WK16 · 13–19 Apr</span><span class="wk-pill wk16" style="margin-left:6px;">WK17 · 20–26 Apr</span><span class="wk-pill" style="margin-left:6px;border-color:#a855f7;color:#a855f7;">WK18 · 27 Apr–03 May</span>
-    <span class="wk-pill wk17">WK19 · 04–10 May</span><span class="wk-pill" style="margin-left:6px;border-color:#22c55e;color:#22c55e;">WK20 · 11–17 May</span><span class="wk-pill" style="margin-left:6px;border-color:#f97316;color:#f97316;">WK21 · 18–24 May</span><span class="wk-pill" style="margin-left:6px;border-color:#a855f7;color:#a855f7;">WK22 · 25–31 May</span><span class="wk-pill" style="margin-left:6px;border-color:#06b6d4;color:#06b6d4;">WK23 · 01–07 Jun</span><span class="wk-pill" style="margin-left:6px;border-color:#22c55e;color:#22c55e;">WK24 · 08–14 Jun</span><span class="wk-pill" style="margin-left:6px;border-color:#f59e0b;color:#f59e0b;">WK25 · 15–21 Jun</span><span class="wk-pill" style="margin-left:6px;border-color:#ec4899;color:#ec4899;">WK26 · 22–28 Jun</span><span class="wk-pill" style="margin-left:6px;border-color:#38bdf8;color:#38bdf8;">WK27 · 29 Jun–05 Jul</span><span class="wk-pill" style="margin-left:6px;border-color:#84cc16;color:#84cc16;">WK28 · 06–12 Jul</span><span class="wk-pill" style="margin-left:6px;border-color:#f43f5e;color:#f43f5e;">WK29 · 13–19 Jul</span><span class="wk-pill" style="margin-left:6px;border-color:#a3e635;color:#a3e635;">WK30 · 20–26 Jul</span><span class="wk-pill" style="margin-left:6px;border-color:#ec4899;color:#ec4899;">WK31 · 27 Jul–02 Aug</span><span class="wk-pill" style="margin-left:6px;border-color:#14b8a6;color:#14b8a6;">WK32 · 03–09 Aug</span><span class="wk-pill" style="margin-left:6px;border-color:#6366f1;color:#6366f1;">WK33 · 10–16 Aug</span><span class="wk-pill" style="margin-left:6px;border-color:#f59e0b;color:#f59e0b;">WK34 · 17–23 Aug</span><span class="wk-pill" style="margin-left:6px;border-color:#f43f5e;color:#f43f5e;">WK35 · 24–30 Aug</span><span class="wk-pill" style="margin-left:6px;border-color:#a855f7;color:#a855f7;">WK36 · 31 Aug–06 Sep</span><span class="wk-pill" style="margin-left:6px;border-color:#0ea5e9;color:#0ea5e9;">WK37 · 07–13 Sep</span><span class="wk-pill" style="margin-left:6px;border-color:#10b981;color:#10b981;">WK38 · 14–20 Sep</span><span class="wk-pill" style="margin-left:6px;border-color:#eab308;color:#eab308;">WK39 · 21–27 Sep</span><span class="wk-pill" style="margin-left:6px;border-color:#06b6d4;color:#06b6d4;">WK40 · 28 Sep–04 Oct</span><span class="wk-pill" style="margin-left:6px;border-color:#f97316;color:#f97316;">WK41 · 05–11 Oct</span><span class="wk-pill" style="margin-left:6px;border-color:#14b8a6;color:#14b8a6;">WK42 · 12–18 Oct</span><span class="wk-pill" style="margin-left:6px;border-color:#ec4899;color:#ec4899;">WK43 · 19–25 Oct</span><span class="wk-pill" style="margin-left:6px;border-color:#6366f1;color:#6366f1;">WK44 · 26 Oct–01 Nov</span><span class="wk-pill" style="margin-left:6px;border-color:#d946ef;color:#d946ef;">WK45 · 02–08 Nov</span><span class="wk-pill" style="margin-left:6px;border-color:#84cc16;color:#84cc16;">WK46 · 09–15 Nov</span><span class="wk-pill" style="margin-left:6px;border-color:#f59e0b;color:#f59e0b;">WK47 · 16–22 Nov</span><span class="wk-pill" style="margin-left:6px;border-color:#0ea5e9;color:#0ea5e9;">WK48 · 23–29 Nov</span><span class="wk-pill" style="margin-left:6px;border-color:#8b5cf6;color:#8b5cf6;">WK49 · 30 Nov–06 Dec</span>
-    <span style="font-size:11px;color:var(--muted);">Trend = WK49 vs WK48</span>
+    <span class="section-title">Week-over-Week Review</span>
+    <span class="wow-range-chip" id="wowRangeChip"></span>
   </div>
-  <div class="controls">
-    <div class="search-wrap">
-      <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
-      <input class="search-input" id="searchCompare" placeholder="Search agent…" oninput="renderCompare()">
+  <div class="wow-bar">
+    <div class="wow-row">
+      <div class="wow-seg" id="wowMetricSeg" title="What the table shows">
+        <button data-m="summary" onclick="setWowMetric('summary')">Summary</button><button data-m="chats" onclick="setWowMetric('chats')">Chats</button><button data-m="aht" onclick="setWowMetric('aht')">AHT</button><button data-m="csat" onclick="setWowMetric('csat')">CSAT</button><button data-m="avail" onclick="setWowMetric('avail')">Avail</button>
+      </div>
+      <div class="wow-seg" title="Judged on the selected period">
+        <button class="on" id="fc-all" onclick="setCmpFilter('all')">All agents</button><button id="fc-top" onclick="setCmpFilter('top')">Top performers</button><button id="fc-improve" onclick="setCmpFilter('improve')">Needs improvement</button><button id="fc-low" onclick="setCmpFilter('low')">Low performers</button>
+      </div>
+      <div class="search-wrap" style="margin-left:auto;">
+        <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        <input class="search-input" id="searchCompare" placeholder="Search agent…" oninput="renderCompare()">
+      </div>
     </div>
-    <div class="filter-group">
-      <button class="filter-btn active" id="fc-all"     onclick="setCmpFilter('all')">All Agents</button>
-      <button class="filter-btn"        id="fc-top"     onclick="setCmpFilter('top')">Top Performers</button>
-      <button class="filter-btn"        id="fc-improve" onclick="setCmpFilter('improve')">Needs Improvement</button>
-      <button class="filter-btn"        id="fc-low"     onclick="setCmpFilter('low')">Low Performers</button>
+    <div class="wow-row" id="wowWeekRow">
+      <span class="wow-lbl">Weeks</span>
+      <div class="wow-seg">
+        <button id="wkp-4" onclick="setWeekPreset(4)">Last 4</button><button id="wkp-8" onclick="setWeekPreset(8)">Last 8</button><button id="wkp-13" onclick="setWeekPreset(13)">Last 13</button><button id="wkp-all" onclick="setWeekPreset('all')">All</button>
+      </div>
+      <div class="wow-range">
+        <select class="wow-select" id="wkFrom" onchange="onWeekSelect()" aria-label="From week"></select>
+        <span class="wow-arrow">→</span>
+        <select class="wow-select" id="wkTo" onchange="onWeekSelect()" aria-label="To week"></select>
+      </div>
+      <button class="wow-link" id="wowBtnWeeks" onclick="toggleWowPanel('weeks')">Pick weeks ▾</button>
+      <button class="wow-link" id="wowBtnDates" onclick="toggleWowPanel('dates')">Custom dates ▾</button>
     </div>
-  </div>
-  <div class="controls" style="margin-top:0;padding-top:0;">
-    <div style="font-size:11px;color:var(--muted);margin-right:6px;white-space:nowrap;">Toggle weeks:</div>
-    <div class="filter-group">
-      <button class="filter-btn active" id="ft-WK16" onclick="toggleWeek('WK16')">WK16 · 13–19 Apr</button>
-      <button class="filter-btn active" id="ft-WK17" onclick="toggleWeek('WK17')">WK17 · 20–26 Apr</button>
-      <button class="filter-btn active" id="ft-WK18" onclick="toggleWeek('WK18')">WK18 · 27 Apr–03 May</button>
-      <button class="filter-btn active" id="ft-WK19" onclick="toggleWeek('WK19')">WK19 · 04–10 May</button>
-      <button class="filter-btn active" id="ft-WK20" onclick="toggleWeek('WK20')">WK20 · 11–17 May</button>
-      <button class="filter-btn active" id="ft-WK21" onclick="toggleWeek('WK21')">WK21 · 18–24 May</button>
-      <button class="filter-btn active" id="ft-WK22" onclick="toggleWeek('WK22')">WK22 · 25–31 May</button>
-      <button class="filter-btn active" id="ft-WK23" onclick="toggleWeek('WK23')">WK23 · 01–07 Jun</button>
-      <button class="filter-btn active" id="ft-WK24" onclick="toggleWeek('WK24')">WK24 · 08–14 Jun</button>
-      <button class="filter-btn active" id="ft-WK25" onclick="toggleWeek('WK25')">WK25 · 15–21 Jun</button>
-      <button class="filter-btn active" id="ft-WK26" onclick="toggleWeek('WK26')">WK26 · 22–28 Jun</button>
-      <button class="filter-btn active" id="ft-WK27" onclick="toggleWeek('WK27')">WK27 · 29 Jun–05 Jul</button>
-      <button class="filter-btn active" id="ft-WK28" onclick="toggleWeek('WK28')">WK28 · 06–12 Jul</button>
-      <button class="filter-btn active" id="ft-WK29" onclick="toggleWeek('WK29')">WK29 · 13–19 Jul</button>
-      <button class="filter-btn active" id="ft-WK30" onclick="toggleWeek('WK30')">WK30 · 20–26 Jul</button>
-      <button class="filter-btn active" id="ft-WK31" onclick="toggleWeek('WK31')">WK31 · 27 Jul–02 Aug</button>
-      <button class="filter-btn active" id="ft-WK32" onclick="toggleWeek('WK32')">WK32 · 03–09 Aug</button>
-      <button class="filter-btn active" id="ft-WK33" onclick="toggleWeek('WK33')">WK33 · 10–16 Aug</button>
-      <button class="filter-btn active" id="ft-WK34" onclick="toggleWeek('WK34')">WK34 · 17–23 Aug</button>
-      <button class="filter-btn active" id="ft-WK35" onclick="toggleWeek('WK35')">WK35 · 24–30 Aug</button>
-      <button class="filter-btn active" id="ft-WK36" onclick="toggleWeek('WK36')">WK36 · 31 Aug–06 Sep</button>
-      <button class="filter-btn active" id="ft-WK37" onclick="toggleWeek('WK37')">WK37 · 07–13 Sep</button>
-      <button class="filter-btn active" id="ft-WK38" onclick="toggleWeek('WK38')">WK38 · 14–20 Sep</button>
-      <button class="filter-btn active" id="ft-WK39" onclick="toggleWeek('WK39')">WK39 · 21–27 Sep</button>
-      <button class="filter-btn active" id="ft-WK40" onclick="toggleWeek('WK40')">WK40 · 28 Sep–04 Oct</button>
-      <button class="filter-btn active" id="ft-WK41" onclick="toggleWeek('WK41')">WK41 · 05–11 Oct</button>
-      <button class="filter-btn active" id="ft-WK42" onclick="toggleWeek('WK42')">WK42 · 12–18 Oct</button>
-      <button class="filter-btn active" id="ft-WK43" onclick="toggleWeek('WK43')">WK43 · 19–25 Oct</button>
-      <button class="filter-btn active" id="ft-WK44" onclick="toggleWeek('WK44')">WK44 · 26 Oct–01 Nov</button>
-      <button class="filter-btn active" id="ft-WK45" onclick="toggleWeek('WK45')">WK45 · 02–08 Nov</button>
-      <button class="filter-btn active" id="ft-WK46" onclick="toggleWeek('WK46')">WK46 · 09–15 Nov</button>
-      <button class="filter-btn active" id="ft-WK47" onclick="toggleWeek('WK47')">WK47 · 16–22 Nov</button>
-      <button class="filter-btn active" id="ft-WK48" onclick="toggleWeek('WK48')">WK48 · 23–29 Nov</button>
-      <button class="filter-btn active" id="ft-WK49" onclick="toggleWeek('WK49')">WK49 · 30 Nov–06 Dec</button>
-      <button class="filter-btn" style="border-color:var(--border);color:var(--muted);" onclick="selectAllWeeks()">All</button>
+    <div class="wow-panel" id="wowPanelWeeks" hidden><div class="wow-chips" id="wowChips"></div></div>
+    <div class="wow-panel" id="wowPanelDates" hidden>
+      <span class="wow-lbl">Dates (WK18–WK49 daily data)</span>
+      <input class="date-input" type="date" id="dateFrom" min="2026-04-27" max="2026-12-06">
+      <span class="wow-arrow">→</span>
+      <input class="date-input" type="date" id="dateTo"   min="2026-04-27" max="2026-12-06">
+      <button class="date-apply" onclick="applyDateFilter()">Apply</button>
+      <button class="date-clear" onclick="clearDateFilter()">Clear</button>
+      <span id="dateFilterNote" style="font-size:11px;color:var(--accent2);"></span>
     </div>
   </div>
-  <div class="date-filter-wrap">
-    <span class="date-label">Date range (WK18–WK49 daily data):</span>
-    <input class="date-input" type="date" id="dateFrom" min="2026-04-27" max="2026-12-06">
-    <span class="date-label">to</span>
-    <input class="date-input" type="date" id="dateTo"   min="2026-04-27" max="2026-12-06">
-    <button class="date-apply" onclick="applyDateFilter()">Apply</button>
-    <button class="date-clear" onclick="clearDateFilter()">Clear</button>
-    <span id="dateFilterNote" style="font-size:11px;color:var(--accent2);margin-left:6px;"></span>
-  </div>
-  <div class="table-wrap" style="overflow-x:auto;">
-    <table style="table-layout:auto;border-collapse:collapse;"><thead><tr>
-      <th onclick="sortCompare('name')" style="position:sticky;left:0;z-index:10;background:var(--surface);min-width:180px;">Agent Name<span class="si">↕</span></th>
-      <th class="col-WK16" onclick="sortCompare('wk16_chats')">WK16 Chats<span class="si">↕</span></th>
-      <th class="col-WK17" onclick="sortCompare('wk17_chats')">WK17 Chats<span class="si">↕</span></th>
-      <th class="col-WK18" onclick="sortCompare('wk18_chats')">WK18 Chats<span class="si">↕</span></th>
-      <th class="col-WK19" onclick="sortCompare('wk19_chats')">WK19 Chats<span class="si">↕</span></th>
-      <th class="col-WK20" onclick="sortCompare('wk20_chats')">WK20 Chats<span class="si">↕</span></th>
-      <th class="col-WK21" onclick="sortCompare('wk21_chats')">WK21 Chats<span class="si">↕</span></th>
-      <th class="col-WK22" onclick="sortCompare('wk22_chats')">WK22 Chats<span class="si">↕</span></th>
-      <th class="col-WK23" onclick="sortCompare('wk23_chats')">WK23 Chats<span class="si">↕</span></th>
-      <th class="col-WK24" onclick="sortCompare('wk24_chats')">WK24 Chats<span class="si">↕</span></th>
-      <th class="col-WK25" onclick="sortCompare('wk25_chats')">WK25 Chats<span class="si">↕</span></th>
-      <th class="col-WK26" onclick="sortCompare('wk26_chats')">WK26 Chats<span class="si">↕</span></th>
-      <th class="col-WK27" onclick="sortCompare('wk27_chats')">WK27 Chats<span class="si">↕</span></th>
-      <th class="col-WK28" onclick="sortCompare('wk28_chats')">WK28 Chats<span class="si">↕</span></th>
-      <th class="col-WK29" onclick="sortCompare('wk29_chats')">WK29 Chats<span class="si">↕</span></th>
-      <th class="col-WK30" onclick="sortCompare('wk30_chats')">WK30 Chats<span class="si">↕</span></th>
-      <th class="col-WK31" onclick="sortCompare('wk31_chats')">WK31 Chats<span class="si">↕</span></th>
-      <th class="col-WK32" onclick="sortCompare('wk32_chats')">WK32 Chats<span class="si">↕</span></th>
-      <th class="col-WK33" onclick="sortCompare('wk33_chats')">WK33 Chats<span class="si">↕</span></th>
-      <th class="col-WK34" onclick="sortCompare('wk34_chats')">WK34 Chats<span class="si">↕</span></th>
-      <th class="col-WK35" onclick="sortCompare('wk35_chats')">WK35 Chats<span class="si">↕</span></th>
-      <th class="col-WK36" onclick="sortCompare('wk36_chats')">WK36 Chats<span class="si">↕</span></th>
-      <th class="col-WK37" onclick="sortCompare('wk37_chats')">WK37 Chats<span class="si">↕</span></th>
-      <th class="col-WK38" onclick="sortCompare('wk38_chats')">WK38 Chats<span class="si">↕</span></th>
-      <th class="col-WK39" onclick="sortCompare('wk39_chats')">WK39 Chats<span class="si">↕</span></th>
-      <th class="col-WK40" onclick="sortCompare('wk40_chats')">WK40 Chats<span class="si">↕</span></th>
-      <th class="col-WK41" onclick="sortCompare('wk41_chats')">WK41 Chats<span class="si">↕</span></th>
-      <th class="col-WK42" onclick="sortCompare('wk42_chats')">WK42 Chats<span class="si">↕</span></th>
-      <th class="col-WK43" onclick="sortCompare('wk43_chats')">WK43 Chats<span class="si">↕</span></th>
-      <th class="col-WK44" onclick="sortCompare('wk44_chats')">WK44 Chats<span class="si">↕</span></th>
-      <th class="col-WK45" onclick="sortCompare('wk45_chats')">WK45 Chats<span class="si">↕</span></th>
-      <th class="col-WK46" onclick="sortCompare('wk46_chats')">WK46 Chats<span class="si">↕</span></th>
-      <th class="col-WK47" onclick="sortCompare('wk47_chats')">WK47 Chats<span class="si">↕</span></th>
-      <th class="col-WK48" onclick="sortCompare('wk48_chats')">WK48 Chats<span class="si">↕</span></th>
-      <th class="col-WK49" onclick="sortCompare('wk49_chats')">WK49 Chats<span class="si">↕</span></th>
-      <th class="col-WK16" onclick="sortCompare('wk16_aht')">WK16 AHT<span class="si">↕</span></th>
-      <th class="col-WK17" onclick="sortCompare('wk17_aht')">WK17 AHT<span class="si">↕</span></th>
-      <th class="col-WK18" onclick="sortCompare('wk18_aht')">WK18 AHT<span class="si">↕</span></th>
-      <th class="col-WK19" onclick="sortCompare('wk19_aht')">WK19 AHT<span class="si">↕</span></th>
-      <th class="col-WK20" onclick="sortCompare('wk20_aht')">WK20 AHT<span class="si">↕</span></th>
-      <th class="col-WK21" onclick="sortCompare('wk21_aht')">WK21 AHT<span class="si">↕</span></th>
-      <th class="col-WK22" onclick="sortCompare('wk22_aht')">WK22 AHT<span class="si">↕</span></th>
-      <th class="col-WK23" onclick="sortCompare('wk23_aht')">WK23 AHT<span class="si">↕</span></th>
-      <th class="col-WK24" onclick="sortCompare('wk24_aht')">WK24 AHT<span class="si">↕</span></th>
-      <th class="col-WK25" onclick="sortCompare('wk25_aht')">WK25 AHT<span class="si">↕</span></th>
-      <th class="col-WK26" onclick="sortCompare('wk26_aht')">WK26 AHT<span class="si">↕</span></th>
-      <th class="col-WK27" onclick="sortCompare('wk27_aht')">WK27 AHT<span class="si">↕</span></th>
-      <th class="col-WK28" onclick="sortCompare('wk28_aht')">WK28 AHT<span class="si">↕</span></th>
-      <th class="col-WK29" onclick="sortCompare('wk29_aht')">WK29 AHT<span class="si">↕</span></th>
-      <th class="col-WK30" onclick="sortCompare('wk30_aht')">WK30 AHT<span class="si">↕</span></th>
-      <th class="col-WK31" onclick="sortCompare('wk31_aht')">WK31 AHT<span class="si">↕</span></th>
-      <th class="col-WK32" onclick="sortCompare('wk32_aht')">WK32 AHT<span class="si">↕</span></th>
-      <th class="col-WK33" onclick="sortCompare('wk33_aht')">WK33 AHT<span class="si">↕</span></th>
-      <th class="col-WK34" onclick="sortCompare('wk34_aht')">WK34 AHT<span class="si">↕</span></th>
-      <th class="col-WK35" onclick="sortCompare('wk35_aht')">WK35 AHT<span class="si">↕</span></th>
-      <th class="col-WK36" onclick="sortCompare('wk36_aht')">WK36 AHT<span class="si">↕</span></th>
-      <th class="col-WK37" onclick="sortCompare('wk37_aht')">WK37 AHT<span class="si">↕</span></th>
-      <th class="col-WK38" onclick="sortCompare('wk38_aht')">WK38 AHT<span class="si">↕</span></th>
-      <th class="col-WK39" onclick="sortCompare('wk39_aht')">WK39 AHT<span class="si">↕</span></th>
-      <th class="col-WK40" onclick="sortCompare('wk40_aht')">WK40 AHT<span class="si">↕</span></th>
-      <th class="col-WK41" onclick="sortCompare('wk41_aht')">WK41 AHT<span class="si">↕</span></th>
-      <th class="col-WK42" onclick="sortCompare('wk42_aht')">WK42 AHT<span class="si">↕</span></th>
-      <th class="col-WK43" onclick="sortCompare('wk43_aht')">WK43 AHT<span class="si">↕</span></th>
-      <th class="col-WK44" onclick="sortCompare('wk44_aht')">WK44 AHT<span class="si">↕</span></th>
-      <th class="col-WK45" onclick="sortCompare('wk45_aht')">WK45 AHT<span class="si">↕</span></th>
-      <th class="col-WK46" onclick="sortCompare('wk46_aht')">WK46 AHT<span class="si">↕</span></th>
-      <th class="col-WK47" onclick="sortCompare('wk47_aht')">WK47 AHT<span class="si">↕</span></th>
-      <th class="col-WK48" onclick="sortCompare('wk48_aht')">WK48 AHT<span class="si">↕</span></th>
-      <th class="col-WK49" onclick="sortCompare('wk49_aht')">WK49 AHT<span class="si">↕</span></th>
-      <th class="col-WK16" onclick="sortCompare('wk16_avail')">WK16 Avail<span class="si">↕</span></th>
-      <th class="col-WK17" onclick="sortCompare('wk17_avail')">WK17 Avail<span class="si">↕</span></th>
-      <th class="col-WK18" onclick="sortCompare('wk18_avail')">WK18 Avail<span class="si">↕</span></th>
-      <th class="col-WK19" onclick="sortCompare('wk19_avail')">WK19 Avail<span class="si">↕</span></th>
-      <th class="col-WK20" onclick="sortCompare('wk20_avail')">WK20 Avail<span class="si">↕</span></th>
-      <th class="col-WK21" onclick="sortCompare('wk21_avail')">WK21 Avail<span class="si">↕</span></th>
-      <th class="col-WK22" onclick="sortCompare('wk22_avail')">WK22 Avail<span class="si">↕</span></th>
-      <th class="col-WK23" onclick="sortCompare('wk23_avail')">WK23 Avail<span class="si">↕</span></th>
-      <th class="col-WK24" onclick="sortCompare('wk24_avail')">WK24 Avail<span class="si">↕</span></th>
-      <th class="col-WK25" onclick="sortCompare('wk25_avail')">WK25 Avail<span class="si">↕</span></th>
-      <th class="col-WK26" onclick="sortCompare('wk26_avail')">WK26 Avail<span class="si">↕</span></th>
-      <th class="col-WK27" onclick="sortCompare('wk27_avail')">WK27 Avail<span class="si">↕</span></th>
-      <th class="col-WK28" onclick="sortCompare('wk28_avail')">WK28 Avail<span class="si">↕</span></th>
-      <th class="col-WK29" onclick="sortCompare('wk29_avail')">WK29 Avail<span class="si">↕</span></th>
-      <th class="col-WK30" onclick="sortCompare('wk30_avail')">WK30 Avail<span class="si">↕</span></th>
-      <th class="col-WK31" onclick="sortCompare('wk31_avail')">WK31 Avail<span class="si">↕</span></th>
-      <th class="col-WK32" onclick="sortCompare('wk32_avail')">WK32 Avail<span class="si">↕</span></th>
-      <th class="col-WK33" onclick="sortCompare('wk33_avail')">WK33 Avail<span class="si">↕</span></th>
-      <th class="col-WK34" onclick="sortCompare('wk34_avail')">WK34 Avail<span class="si">↕</span></th>
-      <th class="col-WK35" onclick="sortCompare('wk35_avail')">WK35 Avail<span class="si">↕</span></th>
-      <th class="col-WK36" onclick="sortCompare('wk36_avail')">WK36 Avail<span class="si">↕</span></th>
-      <th class="col-WK37" onclick="sortCompare('wk37_avail')">WK37 Avail<span class="si">↕</span></th>
-      <th class="col-WK38" onclick="sortCompare('wk38_avail')">WK38 Avail<span class="si">↕</span></th>
-      <th class="col-WK39" onclick="sortCompare('wk39_avail')">WK39 Avail<span class="si">↕</span></th>
-      <th class="col-WK40" onclick="sortCompare('wk40_avail')">WK40 Avail<span class="si">↕</span></th>
-      <th class="col-WK41" onclick="sortCompare('wk41_avail')">WK41 Avail<span class="si">↕</span></th>
-      <th class="col-WK42" onclick="sortCompare('wk42_avail')">WK42 Avail<span class="si">↕</span></th>
-      <th class="col-WK43" onclick="sortCompare('wk43_avail')">WK43 Avail<span class="si">↕</span></th>
-      <th class="col-WK44" onclick="sortCompare('wk44_avail')">WK44 Avail<span class="si">↕</span></th>
-      <th class="col-WK45" onclick="sortCompare('wk45_avail')">WK45 Avail<span class="si">↕</span></th>
-      <th class="col-WK46" onclick="sortCompare('wk46_avail')">WK46 Avail<span class="si">↕</span></th>
-      <th class="col-WK47" onclick="sortCompare('wk47_avail')">WK47 Avail<span class="si">↕</span></th>
-      <th class="col-WK48" onclick="sortCompare('wk48_avail')">WK48 Avail<span class="si">↕</span></th>
-      <th class="col-WK49" onclick="sortCompare('wk49_avail')">WK49 Avail<span class="si">↕</span></th>
-      <th class="col-WK16" onclick="sortCompare('wk16_csat')">WK16 CSAT<span class="si">↕</span></th>
-      <th class="col-WK17" onclick="sortCompare('wk17_csat')">WK17 CSAT<span class="si">↕</span></th>
-      <th class="col-WK18" onclick="sortCompare('wk18_csat')">WK18 CSAT<span class="si">↕</span></th>
-      <th class="col-WK19" onclick="sortCompare('wk19_csat')">WK19 CSAT<span class="si">↕</span></th>
-      <th class="col-WK20" onclick="sortCompare('wk20_csat')">WK20 CSAT<span class="si">↕</span></th>
-      <th class="col-WK21" onclick="sortCompare('wk21_csat')">WK21 CSAT<span class="si">↕</span></th>
-      <th class="col-WK22" onclick="sortCompare('wk22_csat')">WK22 CSAT<span class="si">↕</span></th>
-      <th class="col-WK23" onclick="sortCompare('wk23_csat')">WK23 CSAT<span class="si">↕</span></th>
-      <th class="col-WK24" onclick="sortCompare('wk24_csat')">WK24 CSAT<span class="si">↕</span></th>
-      <th class="col-WK25" onclick="sortCompare('wk25_csat')">WK25 CSAT<span class="si">↕</span></th>
-      <th class="col-WK26" onclick="sortCompare('wk26_csat')">WK26 CSAT<span class="si">↕</span></th>
-      <th class="col-WK27" onclick="sortCompare('wk27_csat')">WK27 CSAT<span class="si">↕</span></th>
-      <th class="col-WK28" onclick="sortCompare('wk28_csat')">WK28 CSAT<span class="si">↕</span></th>
-      <th class="col-WK29" onclick="sortCompare('wk29_csat')">WK29 CSAT<span class="si">↕</span></th>
-      <th class="col-WK30" onclick="sortCompare('wk30_csat')">WK30 CSAT<span class="si">↕</span></th>
-      <th class="col-WK31" onclick="sortCompare('wk31_csat')">WK31 CSAT<span class="si">↕</span></th>
-      <th class="col-WK32" onclick="sortCompare('wk32_csat')">WK32 CSAT<span class="si">↕</span></th>
-      <th class="col-WK33" onclick="sortCompare('wk33_csat')">WK33 CSAT<span class="si">↕</span></th>
-      <th class="col-WK34" onclick="sortCompare('wk34_csat')">WK34 CSAT<span class="si">↕</span></th>
-      <th class="col-WK35" onclick="sortCompare('wk35_csat')">WK35 CSAT<span class="si">↕</span></th>
-      <th class="col-WK36" onclick="sortCompare('wk36_csat')">WK36 CSAT<span class="si">↕</span></th>
-      <th class="col-WK37" onclick="sortCompare('wk37_csat')">WK37 CSAT<span class="si">↕</span></th>
-      <th class="col-WK38" onclick="sortCompare('wk38_csat')">WK38 CSAT<span class="si">↕</span></th>
-      <th class="col-WK39" onclick="sortCompare('wk39_csat')">WK39 CSAT<span class="si">↕</span></th>
-      <th class="col-WK40" onclick="sortCompare('wk40_csat')">WK40 CSAT<span class="si">↕</span></th>
-      <th class="col-WK41" onclick="sortCompare('wk41_csat')">WK41 CSAT<span class="si">↕</span></th>
-      <th class="col-WK42" onclick="sortCompare('wk42_csat')">WK42 CSAT<span class="si">↕</span></th>
-      <th class="col-WK43" onclick="sortCompare('wk43_csat')">WK43 CSAT<span class="si">↕</span></th>
-      <th class="col-WK44" onclick="sortCompare('wk44_csat')">WK44 CSAT<span class="si">↕</span></th>
-      <th class="col-WK45" onclick="sortCompare('wk45_csat')">WK45 CSAT<span class="si">↕</span></th>
-      <th class="col-WK46" onclick="sortCompare('wk46_csat')">WK46 CSAT<span class="si">↕</span></th>
-      <th class="col-WK47" onclick="sortCompare('wk47_csat')">WK47 CSAT<span class="si">↕</span></th>
-      <th class="col-WK48" onclick="sortCompare('wk48_csat')">WK48 CSAT<span class="si">↕</span></th>
-      <th class="col-WK49" onclick="sortCompare('wk49_csat')">WK49 CSAT<span class="si">↕</span></th>
-      <th class="col-CUSTOM custom-col-header" id="th-custom" style="display:none;">📅 Custom Range<br><span id="custom-range-label" style="font-size:10px;font-weight:400;color:var(--muted);"></span></th>
-      <th>Trend (WK49 vs WK48)</th>
-    </tr></thead>
-    <tbody id="bodyCompare"></tbody></table>
+  <div class="wow-meta"><span id="wowCount"></span><span id="wowLegend"></span></div>
+  <div class="table-wrap wow-wrap">
+    <table class="wow-table"><thead id="headCompare"></thead><tbody id="bodyCompare"></tbody></table>
     <div class="empty-state" id="emptyCompare"><p>No agents match</p></div>
   </div>
 </div>
@@ -5395,7 +5287,6 @@ function unassignedForRange(from,to){
 }
 function refreshKPIsForTab(tab){
   let dataset=null;
-  let surveyOverride;  // set only for the WOW merged-weeks view (see wowSurveyCount)
   let label='Yesterday · 08 Dec';
   if(tab==='wtd'){
     if(wtdView==='mtd'){
@@ -5413,28 +5304,8 @@ function refreshKPIsForTab(tab){
       dataset=buildDatasetFromDaily(dateFrom,dateTo);
       label='Date Range: '+dateFrom+' → '+dateTo;
     } else {
-      // Merge only visible weeks
-      const wkArrays={WK16:wk16_data,WK17:wk16,WK18:wk18_data,WK19:wk19_data,WK20:wk20_data,WK21:wk21_data,WK22:wk22_data,WK23:wk23_data,WK24:wk24_data,WK25:wk25_data,WK26:wk26_data,WK27:wk27_data,WK28:wk28_data,WK29:wk29_data,WK30:wk30_data,WK31:wk31_data,WK32:wk32_data,WK33:wk33_data,WK34:wk34_data,WK35:wk35_data,WK36:wk36_data,WK37:wk37_data,WK38:wk38_data,WK39:wk39_data,WK40:wk40_data,WK41:wk41_data,WK42:wk42_data,WK43:wk43_data,WK44:wk44_data,WK45:wk45_data,WK46:wk46_data,WK47:wk47_data,WK48:wk48_data,WK49:wk49_data};
-      const all=[];
-      visibleWeeks.forEach(wk=>{(wkArrays[wk]||[]).forEach(a=>all.push(a));});
-      const merged={};
-      all.forEach(a=>{
-        if(!merged[a.name]) merged[a.name]={name:a.name,chats:0,aht_sum:0,csat_sum:0,csat_n:0,avail_sum:0,avail_cnt:0};
-        merged[a.name].chats   +=a.chats||0;
-        merged[a.name].aht_sum +=(a.aht||0)*(a.chats||0);
-        merged[a.name].csat_sum+=(a.csat||0)*(a.chats||0);
-        merged[a.name].csat_n  +=(a.chats||0);
-        if(a.avail&&a.avail>0){merged[a.name].avail_sum+=a.avail;merged[a.name].avail_cnt++;}
-      });
-      dataset=Object.values(merged).map(a=>({
-        name:a.name,chats:a.chats,
-        aht:a.chats>0?a.aht_sum/a.chats:null,
-        avail:a.avail_cnt>0?a.avail_sum/a.avail_cnt:null,
-        csat:a.csat_n>0?a.csat_sum/a.csat_n:null,
-        cr:a.csat_n,
-      }));
-      label='WOW · '+[...visibleWeeks].sort().join(' + ');
-      surveyOverride=wowSurveyCount(wkArrays);
+      // Merged visible weeks: same calculation as a week toggle (survey-weighted CSAT + transfer adjustments)
+      refreshKPIsForVisibleWeeks(); return;
     }
   } else {
     dataset=getTodayDataset();
@@ -5457,7 +5328,7 @@ function refreshKPIsForTab(tab){
   const waitTime = tab==='wtd' ? (wtdView==='mtd'?mtdWait[mtdQueue]:wtdView==='wk26'?wk31Wait[wk26Queue]:wk32Wait[wtdQueue])
                   : tab==='compare' ? null
                   : todayWait[currentQueue];
-  renderKPIs(dataset, wtdOverride||dateOverride||todayOverride, waitTime, surveyOverride);
+  renderKPIs(dataset, wtdOverride||dateOverride||todayOverride, waitTime);
   renderDistrib(dataset);
   // Update distrib title
   const dt=document.getElementById('distribTitle');
@@ -5838,7 +5709,7 @@ const wk23_data = [
 
 function refreshKPIsForVisibleWeeks(){
   // Build dataset from only the visible (toggled-on) weeks
-  const wkArrays={WK16:wk16_data,WK17:wk16,WK18:wk18_data,WK19:wk19_data,WK20:wk20_data,WK21:wk21_data,WK22:wk22_data,WK23:wk23_data,WK24:wk24_data,WK25:wk25_data,WK26:wk26_data,WK27:wk27_data,WK28:wk28_data,WK29:wk29_data,WK30:wk30_data,WK31:wk31_data,WK32:wk32_data,WK33:wk33_data,WK34:wk34_data,WK35:wk35_data,WK36:wk36_data,WK37:wk37_data,WK38:wk38_data,WK39:wk39_data,WK40:wk40_data,WK41:wk41_data,WK42:wk42_data,WK43:wk43_data,WK44:wk44_data,WK45:wk45_data,WK46:wk46_data,WK47:wk47_data,WK48:wk48_data,WK49:wk49_data};
+  const wkArrays=wowArrayMap();
   const merged={};
   visibleWeeks.forEach(wk=>{
     const arr=wkArrays[wk]||[];
@@ -5868,45 +5739,8 @@ function refreshKPIsForVisibleWeeks(){
   const dt=document.getElementById('distribTitle');
   if(dt) dt.textContent='📊 Team Health — Tier Distribution (WOW · '+wkLabel+')';
 }
-function toggleWeek(wk){
-  if(visibleWeeks.has(wk)){
-    if(visibleWeeks.size===1)return; // keep at least one
-    visibleWeeks.delete(wk);
-    document.getElementById('ft-'+wk).classList.remove('active');
-  } else {
-    visibleWeeks.add(wk);
-    document.getElementById('ft-'+wk).classList.add('active');
-  }
-  applyColumnVisibility();
-  renderCompare();
-  refreshKPIsForVisibleWeeks();
-}
 
-function selectAllWeeks(){
-  ['WK16','WK17','WK18','WK19','WK20','WK21','WK22','WK23','WK24','WK25','WK26','WK27','WK28','WK29','WK30','WK31','WK32','WK33','WK34','WK35','WK36','WK37','WK38','WK39','WK40','WK41','WK42','WK43','WK44','WK45','WK46','WK47','WK48','WK49'].forEach(wk=>{
-    visibleWeeks.add(wk);
-    const b=document.getElementById('ft-'+wk);
-    if(b) b.classList.add('active');
-  });
-  applyColumnVisibility();
-  renderCompare();
-  refreshKPIsForVisibleWeeks();
-}
 
-function applyColumnVisibility(){
-  ['WK16','WK17','WK18','WK19','WK20','WK21','WK22','WK23','WK24','WK25','WK26','WK27','WK28','WK29','WK30','WK31','WK32','WK33','WK34','WK35','WK36','WK37','WK38','WK39','WK40','WK41','WK42','WK43','WK44','WK45','WK46','WK47','WK48','WK49'].forEach(wk=>{
-    const cells=document.querySelectorAll('#tab-compare .col-'+wk);
-    cells.forEach(cell=>{
-      // Hide all week cols when date filter active; otherwise respect visibleWeeks toggle
-      cell.style.display=(dateFrom&&dateTo)||!visibleWeeks.has(wk)?'none':'';
-    });
-  });
-  // Show/hide custom column
-  const showCustom=!!(dateFrom&&dateTo);
-  const thCustom=document.getElementById('th-custom');
-  if(thCustom) thCustom.style.display=showCustom?'':'none';
-  document.querySelectorAll('#tab-compare .col-CUSTOM').forEach(el=>el.style.display=showCustom?'':'none');
-}
 
 function applyDateFilter(){
   const from=document.getElementById('dateFrom').value;
@@ -5925,9 +5759,9 @@ function applyDateFilter(){
   dateFrom=fromFmt; dateTo=toFmt;
   document.getElementById('dateFilterNote').textContent=
     'Showing '+fromFmt+' → '+toFmt+' (WK18–WK49 daily data)';
-  document.getElementById('custom-range-label').textContent=fromFmt+' → '+toFmt;
   renderCompare();
   refreshKPIsForTab('compare');
+  syncWeekRangeUI();
 }
 
 function clearDateFilter(){
@@ -5937,10 +5771,10 @@ function clearDateFilter(){
   document.getElementById('dateFilterNote').textContent='';
   renderCompare();
   refreshKPIsForTab('compare');
+  syncWeekRangeUI();
 }
 
 
-function sortCompare(field){if(cmpSort.field===field)cmpSort.dir*=-1;else{cmpSort.field=field;cmpSort.dir=field==='name'?1:-1;}renderCompare();}
 
 
 const wk20_data = [
@@ -6039,571 +5873,246 @@ const wkDateRanges = {
 // WOW survey-count lookup (validated WK19–WK24 from daily store; WK16–WK18 predate it → no count)
 const weekSurveyCounts = {"WK19":{"Abdullah Hassan":39,"Ahlam Saeed":16,"Alaa Ali":3,"Ammar Yasser Kamal Seddik":14,"Gannatullah Shehata":28,"Hossam Ashraf Mahmoud Shaker Mohamed":31,"Mahmoud Ramadan":1,"Malak Mahmoud Hamdy Fahmy":20,"Mariam Bakhit":17,"Mennatullah Rashed":20,"Mohamed Tagelser Sayed":40,"Mohamed Walid Mohamed Hassan":42,"Nourhan Hamed":24,"Nourhan Saadeldin":14,"Rahma Ashraf Sayed Hamed Abdo":19,"T Tarek":5,"TP Yehia":9,"Ziad Ibrahim":16,"Asmaa Elsayed":15,"Mahmoud Ahmed":2,"Marc Bathan":1,"Meronia Magdy Mahrous Narouz":3,"Osama Mahmoud":1,"Ricelle penullar":1,"T Seifeldin Fekry":16,"TP Ziad Ali Ibrahim Ahmed":8,"Wafaa Hassan":20,"Youssef Mohamed Saeed Ali Abdelrahman":6,"Ahmed Mahrous":1,"Mariam Sayed":9,"Mina Edwar Alber Iskandar":16,"T Abeer Abdallah":2,"TP Reham Abdelmohsen Mohamed Abdelwahab":20,"Taha Mohamed":18,"TP Shahd Badr Shawky Ibrahim":20,"Mohamed Sayed":5,"Ziad hassan":10},"WK20":{"Ammar Yasser Kamal Seddik":10,"Asmaa Elsayed":28,"Gannatullah Shehata":30,"Malak Mahmoud Hamdy Fahmy":19,"Mariam Sayed":21,"Mennatullah Rashed":8,"Mina Edwar Alber Iskandar":28,"Mohamed Sayed":4,"Mohamed Tagelser Sayed":40,"Mohamed Walid Mohamed Hassan":31,"Nourhan Hamed":27,"Rahma Ashraf Sayed Hamed Abdo":19,"T Abeer Abdallah":8,"T Tarek":9,"TP Shahd Badr Shawky Ibrahim":29,"Wafaa Hassan":27,"Ziad Ibrahim":9,"Ziad hassan":17,"Abdullah Hassan":35,"Mariam Bakhit":16,"T Seifeldin Fekry":16,"Hossam Ashraf Mahmoud Shaker Mohamed":35,"Nourhan Saadeldin":12,"TP Reham Abdelmohsen Mohamed Abdelwahab":16,"TP Yehia":13,"Taha Mohamed":22,"Ahlam Saeed":5,"Osama Mahmoud":2,"Ahmed Mahrous":1,"Mahmoud Ramadan":1,"Youssef Mohamed Saeed Ali Abdelrahman":6},"WK21":{"Abdullah Hassan":36,"Ammar Yasser Kamal Seddik":18,"Asmaa Elsayed":21,"Gannatullah Shehata":11,"Mariam Bakhit":20,"Mennatullah Rashed":25,"Nourhan Hamed":25,"Rahma Ashraf Sayed Hamed Abdo":17,"T Seifeldin Fekry":18,"Wafaa Hassan":23,"Youssef Mohamed Saeed Ali Abdelrahman":31,"Ziad hassan":19,"Ahlam Saeed":24,"Mariam Sayed":9,"Mohamed Tagelser Sayed":40,"Nourhan Saadeldin":13,"TP Shahd Badr Shawky Ibrahim":21,"Ahmed Mahrous":1,"Hossam Ashraf Mahmoud Shaker Mohamed":18,"Malak Mahmoud Hamdy Fahmy":20,"Mina Edwar Alber Iskandar":22,"TP Reham Abdelmohsen Mohamed Abdelwahab":20,"TP Ziad Ali Ibrahim Ahmed":2,"Taha Mohamed":23,"Yara Ehab":1,"Mohamed Walid Mohamed Hassan":10,"Ziad Ibrahim":17,"Mohamed Sayed":1,"T Tarek":4},"WK22":{"Ahlam Saeed":20,"Ammar Yasser Kamal Seddik":4,"Asmaa Elsayed":27,"Hossam Ashraf Mahmoud Shaker Mohamed":18,"Malak Mahmoud Hamdy Fahmy":11,"Mariam Bakhit":24,"Mina Edwar Alber Iskandar":11,"Mohamed Tagelser Sayed":35,"Mohamed Walid Mohamed Hassan":23,"Nourhan Saadeldin":5,"Rahma Ashraf Sayed Hamed Abdo":25,"T Seifeldin Fekry":22,"T Tarek":1,"TP Reham Abdelmohsen Mohamed Abdelwahab":18,"TP Shahd Badr Shawky Ibrahim":15,"TP Ziad Ali Ibrahim Ahmed":13,"Wafaa Hassan":11,"Ziad Ibrahim":18,"Ziad hassan":16,"Abdullah Hassan":34,"Mariam Sayed":16,"Mennatullah Rashed":18,"Mohamed Sayed":2,"Nourhan Hamed":20,"Taha Mohamed":37,"Gannatullah Shehata":21},"WK23":{"Ahlam Saeed":23,"Asmaa Elsayed":15,"Gannatullah Shehata":25,"Hossam Ashraf Mahmoud Shaker Mohamed":32,"Malak Mahmoud Hamdy Fahmy":11,"Mariam Bakhit":13,"Mariam Sayed":9,"Mennatullah Rashed":19,"Mohamed Sayed":3,"Mohamed Tagelser Sayed":39,"Nourhan Hamed":21,"Nourhan Saadeldin":15,"TP Beshir":3,"TP Reham Abdelmohsen Mohamed Abdelwahab":31,"TP Ziad Ali Ibrahim Ahmed":11,"Ziad hassan":26,"Rahma Ashraf Sayed Hamed Abdo":24,"T Abeer Abdallah":3,"T Tarek":1,"TP Shahd Badr Shawky Ibrahim":17,"Taha Mohamed":38,"Mina Edwar Alber Iskandar":16,"Osama Mahmoud":2,"Wafaa Hassan":22,"Ziad Ibrahim":18,"Abdullah Hassan":15,"Mohamed Walid Mohamed Hassan":7,"Youssef Mohamed Saeed Ali Abdelrahman":17,"TP Abdelrahman":1,"TP Azab":2,"TP Rashid":1,"TP Samah Eissa Aboghneima Ahmed":1,"TP Youssef":2,"TP Zakaria":1},"WK24":{"Hossam Ashraf Mahmoud Shaker Mohamed":30,"Malak Mahmoud Hamdy Fahmy":9,"Mariam Bakhit":15,"Mariam Sayed":5,"Mennatullah Rashed":17,"Mohamed Tagelser Sayed":39,"Rahma Ashraf Sayed Hamed Abdo":19,"TP Abdelrahman":12,"TP Ahmed Helmy Ahmed Hafny":25,"TP Azab":4,"TP Hasan Nagd Mahmood":15,"TP Sama Mohamed Fekry Abdelgalil":13,"TP Samah Eissa Aboghneima Ahmed":10,"TP Zakaria":11,"TP Ziad Ali Ibrahim Ahmed":21,"Taha Mohamed":26,"Youssef Mohamed Saeed Ali Abdelrahman":19,"Abdullah Hassan":28,"Ahlam Saeed":9,"Asmaa Elsayed":12,"Gannatullah Shehata":4,"Mina Edwar Alber Iskandar":30,"Mohamed Walid Mohamed Hassan":11,"Nourhan Hamed":22,"Nourhan Saadeldin":12,"T Abeer Abdallah":3,"TP Ali":5,"TP Elnagy":5,"TP Youssef":5,"Wafaa Hassan":29,"AbdelRahman Eldosouky":1,"Mahmoud Ramadan":1,"T Tarek":1,"TP Beshir":2,"TP Jana Mohamed Agamy Gouda Saeed":9,"JL Ricelle Penullar":1,"Mohamed Sayed":9,"TP Rashid":11,"TP Shahd Badr Shawky Ibrahim":17,"Yara Ehab":1,"Ziad Ibrahim":3,"Karim Rashwan":4,"TP Reham Abdelmohsen Mohamed Abdelwahab":7,"TP Yousra Fathy":3},"WK25":{"Mohamed Tagelser Sayed":43,"Mina Edwar Alber Iskandar":36,"TP Reham Abdelmohsen Mohamed Abdelwahab":21,"TP Rashid":18,"Wafaa Hassan":22,"Rahma Ashraf Sayed Hamed Abdo":17,"Youssef Mohamed Saeed Ali Abdelrahman":17,"TP Sama Mohamed Fekry Abdelgalil":18,"TP Ahmed Helmy Ahmed Hafny":21,"Taha Mohamed":20,"TP Ziad Ali Ibrahim Ahmed":11,"TP Zakaria":12,"TP Elnagy":9,"Asmaa Elsayed":15,"TP Abdelrahman":14,"TP Azab":8,"TP Ali":13,"Mohamed Walid Mohamed Hassan":13,"TP Hasan Nagd Mahmood":14,"Nourhan Hamed":15,"Mariam Bakhit":12,"TP Jana Mohamed Agamy Gouda Saeed":17,"Malak Mahmoud Hamdy Fahmy":10,"Mennatullah Rashed":12,"Hossam Ashraf Mahmoud Shaker Mohamed":23,"Ahlam Saeed":21,"Gannatullah Shehata":12,"Abdullah Hassan":13,"Mohamed Sayed":7,"T Tarek":2,"Nourhan Saadeldin":3,"TP Shahd Badr Shawky Ibrahim":10,"JL Marc Bathan":6,"TP Youssef":2,"Ingrid Jumawan":1,"Karim Rashwan":1,"JL Ricelle Penullar":1,"Mahmoud Ramadan":2,"Osama Mahmoud":1,"T Abeer Abdallah":1},"WK26":{"TP Rashid":35,"Mina Edwar Alber Iskandar":21,"Mohamed Tagelser Sayed":43,"TP Reham Abdelmohsen Mohamed Abdelwahab":17,"Asmaa Elsayed":20,"Mariam Bakhit":14,"TP Sama Mohamed Fekry Abdelgalil":27,"Rahma Ashraf Sayed Hamed Abdo":13,"TP Ali":10,"Nourhan Saadeldin":16,"TP Ziad Ali Ibrahim Ahmed":16,"Nourhan Hamed":16,"Taha Mohamed":16,"Youssef Mohamed Saeed Ali Abdelrahman":13,"TP Mohamed Ahmed Mohamed Abdelhafiz":13,"TP Azab":12,"TP Elnagy":4,"Wafaa Hassan":13,"TP Ahmed Helmy Ahmed Hafny":17,"TP Abdelrahman":14,"TP Hasan Nagd Mahmood":20,"Malak Mahmoud Hamdy Fahmy":24,"Mohamed Walid Mohamed Hassan":17,"Mennatullah Rashed":10,"TP Jana Mohamed Agamy Gouda Saeed":14,"Hossam Ashraf Mahmoud Shaker Mohamed":14,"TP Shahd Badr Shawky Ibrahim":11,"Gannatullah Shehata":8,"Ahlam Saeed":14,"Abdullah Hassan":6,"Andrea Gonzales":5,"Mohamed Sayed":4,"T Tarek":1,"Shulika Matilda":2,"T Abeer Abdallah":1},"WK27":{"Taha Mohamed":39,"TP Reham Abdelmohsen Mohamed Abdelwahab":28,"TP Rashid":19,"TP Ahmed Helmy Ahmed Hafny":33,"Rahma Ashraf Sayed Hamed Abdo":12,"Mina Edwar Alber Iskandar":22,"Wafaa Hassan":28,"Abdullah Hassan":27,"Gannatullah Shehata":20,"TP Sama Mohamed Fekry Abdelgalil":19,"Nourhan Hamed":26,"TP Abdelrahman":13,"Abdelrahman Khaled Mohamed Ali":14,"Youssef Mohamed Saeed Ali Abdelrahman":9,"Mennatullah Rashed":28,"TP Azab":11,"Mariam Bakhit":22,"TP Jana Mohamed Agamy Gouda Saeed":14,"Mohamed Walid Mohamed Hassan":26,"TP Ziad Ali Ibrahim Ahmed":13,"Nourhan Saadeldin":9,"TP Elnagy":12,"Mohamed Tagelser Sayed":15,"Malak Mahmoud Hamdy Fahmy":10,"Ahlam Saeed":12,"TP Shahd Badr Shawky Ibrahim":25,"Hossam Ashraf Mahmoud Shaker Mohamed":15,"TP Mohamed Ahmed Mohamed Abdelhafiz":9,"T Abeer Abdallah":1,"Asmaa Elsayed":3,"Ziad Ibrahim":4,"Ingrid Jumawan":2,"JL Marc Bathan":3,"T Tarek":5,"TP Beshir":2,"Shulika Matilda":2,"Yara Ehab":2},"WK28":{"TP Reham Abdelmohsen Mohamed Abdelwahab":30,"TP Sama Mohamed Fekry Abdelgalil":28,"TP Rashid":18,"Youssef Mohamed Saeed Ali Abdelrahman":28,"Rahma Ashraf Sayed Hamed Abdo":13,"TP Elnagy":13,"TP Mohamed Ahmed Mohamed Abdelhafiz":30,"TP Ziad Ali Ibrahim Ahmed":17,"TP Abdelrahman":16,"Mina Edwar Alber Iskandar":22,"Abdelrahman Khaled Mohamed Ali":10,"Nourhan Saadeldin":15,"Wafaa Hassan":14,"Mohamed Walid Mohamed Hassan":28,"Gannatullah Shehata":22,"Mariam Bakhit":14,"Nourhan Hamed":23,"TP Ahmed Helmy Ahmed Hafny":29,"Malak Mahmoud Hamdy Fahmy":21,"TP Jana Mohamed Agamy Gouda Saeed":21,"Mennatullah Rashed":17,"Taha Mohamed":12,"TP Azab":9,"Mohamed Tagelser Sayed":20,"TP Shahd Badr Shawky Ibrahim":25,"Abdullah Hassan":10,"Ahlam Saeed":19,"Hossam Ashraf Mahmoud Shaker Mohamed":21,"Ziad Ibrahim":3,"T Tarek":1,"T Abeer Abdallah":4},"WK29":{"Rahma Ashraf Sayed Hamed Abdo":11,"Taha Mohamed":13,"TP Reham Abdelmohsen Mohamed Abdelwahab":19,"Mariam Bakhit":20,"TP Rashid":17,"Abdelrahman Khaled Mohamed Ali":18,"TP Sama Mohamed Fekry Abdelgalil":13,"Nourhan Saadeldin":12,"Youssef Mohamed Saeed Ali Abdelrahman":10,"TP Abdelrahman":18,"TP Ahmed Helmy Ahmed Hafny":19,"TP Azab":15,"Mina Edwar Alber Iskandar":17,"TP Jana Mohamed Agamy Gouda Saeed":22,"Wafaa Hassan":19,"Asmaa Elsayed":10,"TP Ziad Ali Ibrahim Ahmed":17,"Abdullah Hassan":21,"Mennatullah Rashed":7,"Gannatullah Shehata":9,"TP Elnagy":16,"TP Mohamed Ahmed Mohamed Abdelhafiz":16,"Ahmed Hassan":10,"Peter Simon Nabil":14,"Malak Mahmoud Hamdy Fahmy":9,"Habiba Shaaban":13,"Ahlam Saeed":14,"Marwan Mohamed Gamal":17,"Abdelrazek Abdelrazek":4,"Mohamed Abdallah Talaat":6,"Saleh Ibrahim Saleh":4,"Adham Abdellatif":9,"Alhan Essam":8,"Ali Ashraf":13,"Basma Ali":5,"Rana Youssef Mohamed Abdelhamid":8,"Abdelrahman Alaa Hafez":3,"Mohamed Walid Mohamed Hassan":15,"Hossam Ashraf Mahmoud Shaker Mohamed":21,"TP Shahd Badr Shawky Ibrahim":19,"Omar Ali Mostafa":8,"Shorouk Mahmoud Ibrahim":5,"Mohamed Tagelser Sayed":17,"Amina Ayman":4,"Hams Mohamed Ahmed":4,"Habiba Ayman Wagih":11,"Salma Mohamed Ayman":6,"Rawan Mohsen":1,"Nourhan Hamed":7,"T Tarek":1,"Ziad Ibrahim":1,"Mahmoud Ramadan":1,"TP Beshir":2},"WK30":{"Asmaa Elsayed":25,"Ali Ashraf":25,"TP Rashid":18,"TP Ahmed Helmy Ahmed Hafny":24,"Mariam Bakhit":14,"TP Elnagy":28,"TP Jana Mohamed Agamy Gouda Saeed":17,"Taha Mohamed":19,"Rahma Ashraf Sayed Hamed Abdo":20,"TP Abdelrahman":30,"Mina Edwar Alber Iskandar":19,"Hossam Ashraf Mahmoud Shaker Mohamed":34,"Mennatullah Rashed":19,"TP Ziad Ali Ibrahim Ahmed":11,"TP Mohamed Ahmed Mohamed Abdelhafiz":23,"Abdelrazek Abdelrazek":18,"Malak Mahmoud Hamdy Fahmy":15,"Saleh Ibrahim Saleh":23,"Gannatullah Shehata":16,"Abdelrahman Khaled Mohamed Ali":16,"Habiba Shaaban":16,"Amina Ayman":14,"Habiba Ayman Wagih":19,"Alhan Essam":12,"Salma Mohamed Ayman":19,"Youssef Mohamed Saeed Ali Abdelrahman":20,"Marwan Mohamed Gamal":21,"Mohamed Abdallah Talaat":10,"Shorouk Mahmoud Ibrahim":29,"Ahmed Hassan":18,"TP Sama Mohamed Fekry Abdelgalil":17,"Abdelrahman Alaa Hafez":19,"Omar Ali Mostafa":29,"Basma Ali":6,"Peter Simon Nabil":15,"Hams Mohamed Ahmed":12,"Adham Abdellatif":27,"Nourhan Saadeldin":18,"Ahlam Saeed":21,"Wafaa Hassan":15,"TP Shahd Badr Shawky Ibrahim":10,"Mohamed Walid Mohamed Hassan":15,"Abdullah Hassan":16,"TP Azab":10,"Mohamed Tagelser Sayed":14,"TP Reham Abdelmohsen Mohamed Abdelwahab":6,"T Abeer Abdallah":1,"Nourhan Hamed":2,"Rawan Mohsen":2,"Mahmoud Ramadan":1},"WK31":{"TP Reham Abdelmohsen Mohamed Abdelwahab":33,"Rahma Ashraf Sayed Hamed Abdo":18,"TP Rashid":21,"Abdelrahman Alaa Hafez":36,"Mariam Bakhit":30,"TP Elnagy":23,"TP Mohamed Ahmed Mohamed Abdelhafiz":23,"Ahmed Hassan":23,"Ali Ashraf":30,"Marwan Mohamed Gamal":36,"Saleh Ibrahim Saleh":25,"TP Ahmed Helmy Ahmed Hafny":17,"Habiba Ayman Wagih":21,"Taha Mohamed":20,"Omar Ali Mostafa":32,"Abdelrazek Abdelrazek":34,"Nourhan Hamed":25,"Habiba Shaaban":19,"Shorouk Mahmoud Ibrahim":21,"TP Jana Mohamed Agamy Gouda Saeed":21,"Mina Edwar Alber Iskandar":18,"Adham Abdellatif":30,"Asmaa Elsayed":29,"Alhan Essam":16,"Amina Ayman":24,"Mohamed Tagelser Sayed":28,"Mohamed Abdallah Talaat":23,"Mennatullah Rashed":20,"Peter Simon Nabil":21,"Basma Ali":19,"TP Ziad Ali Ibrahim Ahmed":17,"Malak Mahmoud Hamdy Fahmy":19,"Hams Mohamed Ahmed":16,"TP Abdelrahman":17,"Salma Mohamed Ayman":22,"Ahlam Saeed":27,"Hossam Ashraf Mahmoud Shaker Mohamed":28,"TP Sama Mohamed Fekry Abdelgalil":13,"Abdelrahman Khaled Mohamed Ali":10,"Nourhan Saadeldin":11,"Gannatullah Shehata":19,"Wafaa Hassan":15,"Mohamed Walid Mohamed Hassan":12,"Youssef Mohamed Saeed Ali Abdelrahman":13,"TP Shahd Badr Shawky Ibrahim":16,"TP Azab":15,"Abdullah Hassan":4,"T Abeer Abdallah":2},"WK32":{"Taha Mohamed":35,"Rahma Ashraf Sayed Hamed Abdo":26,"TP Mohamed Ahmed Mohamed Abdelhafiz":41,"TP Rashid":27,"Ahmed Hassan":32,"Ali Ashraf":31,"Saleh Ibrahim Saleh":37,"Omar Ali Mostafa":49,"Mariam Bakhit":26,"Adham Abdellatif":23,"Habiba Ayman Wagih":26,"Abdelrazek Abdelrazek":40,"Peter Simon Nabil":37,"Alhan Essam":17,"Nourhan Hamed":20,"Habiba Shaaban":32,"Wafaa Hassan":40,"Mina Edwar Alber Iskandar":22,"Abdelrahman Alaa Hafez":33,"Salma Mohamed Ayman":32,"Mohamed Abdallah Talaat":21,"Basma Ali":31,"Nourhan Saadeldin":11,"Abdelrahman Khaled Mohamed Ali":16,"Amina Ayman":15,"TP Reham Abdelmohsen Mohamed Abdelwahab":16,"Ahlam Saeed":27,"Asmaa Elsayed":17,"Mohamed Tagelser Sayed":18,"Mennatullah Rashed":15,"TP Jana Mohamed Agamy Gouda Saeed":19,"TP Shahd Badr Shawky Ibrahim":28,"TP Abdelrahman":25,"TP Elnagy":23,"Hams Mohamed Ahmed":15,"TP Ziad Ali Ibrahim Ahmed":7,"TP Ahmed Helmy Ahmed Hafny":15,"Youssef Mohamed Saeed Ali Abdelrahman":12,"Gannatullah Shehata":8,"Marwan Mohamed Gamal":14,"Malak Mahmoud Hamdy Fahmy":14,"TP Azab":22,"Hossam Ashraf Mahmoud Shaker Mohamed":15,"Mohamed Walid Mohamed Hassan":12,"Shorouk Mahmoud Ibrahim":6,"Ziad Ibrahim":2,"Abdullah Hassan":4,"T Abeer Abdallah":6,"T Tarek":1,"TP Beshir":1,"Mohamed Fouad":2},"WK33":{"TP Rashid":40,"Ali Ashraf":43,"Mina Edwar Alber Iskandar":42,"TP Reham Abdelmohsen Mohamed Abdelwahab":33,"Rahma Ashraf Sayed Hamed Abdo":32,"Omar Ali Mostafa":55,"Ahmed Hassan":29,"Mohamed Abdallah Talaat":24,"Abdelrahman Alaa Hafez":35,"Mariam Bakhit":28,"Peter Simon Nabil":31,"Adham Abdellatif":21,"Habiba Ayman Wagih":31,"Nourhan Hamed":29,"Saleh Ibrahim Saleh":24,"Habiba Shaaban":19,"Amina Ayman":21,"Alhan Essam":21,"Basma Ali":31,"TP Mohamed Ahmed Mohamed Abdelhafiz":23,"Mennatullah Rashed":23,"Abdelrazek Abdelrazek":29,"Abdelrahman Khaled Mohamed Ali":21,"TP Shahd Badr Shawky Ibrahim":28,"Hams Mohamed Ahmed":27,"Asmaa Elsayed":24,"TP Abdelrahman":19,"Salma Mohamed Ayman":23,"TP Ahmed Helmy Ahmed Hafny":18,"Wafaa Hassan":27,"Ahlam Saeed":25,"Nourhan Saadeldin":16,"Marwan Mohamed Gamal":30,"Mohamed Walid Mohamed Hassan":20,"Abdullah Hassan":12,"TP Elnagy":24,"TP Azab":30,"Youssef Mohamed Saeed Ali Abdelrahman":13,"Malak Mahmoud Hamdy Fahmy":14,"TP Jana Mohamed Agamy Gouda Saeed":15,"Ziad Ibrahim":4,"Hossam Ashraf Mahmoud Shaker Mohamed":4,"TP Ziad Ali Ibrahim Ahmed":9,"Gannatullah Shehata":9,"T Abeer Abdallah":4,"Mohamed Tagelser Sayed":4,"T Tarek":5},"WK34":{"Ali Ashraf":43,"Ahmed Hassan":59,"Taha Mohamed":29,"TP Rashid":23,"TP Reham Abdelmohsen Mohamed Abdelwahab":35,"Abdelrahman Alaa Hafez":37,"Basma Ali":35,"Saleh Ibrahim Saleh":34,"Peter Simon Nabil":44,"Habiba Ayman Wagih":32,"Adham Abdellatif":33,"Omar Ali Mostafa":59,"Wafaa Hassan":32,"Abdelrazek Abdelrazek":31,"Mohamed Abdallah Talaat":27,"Marwan Mohamed Gamal":44,"Nourhan Hamed":28,"Mohamed Tagelser Sayed":27,"Mina Edwar Alber Iskandar":21,"Amina Ayman":23,"Alhan Essam":20,"Habiba Shaaban":21,"TP Elnagy":29,"Salma Mohamed Ayman":28,"Mariam Bakhit":17,"Ahlam Saeed":37,"Hossam Ashraf Mahmoud Shaker Mohamed":19,"Mennatullah Rashed":23,"Abdelrahman Khaled Mohamed Ali":29,"TP Ahmed Helmy Ahmed Hafny":23,"TP Abdelrahman":16,"Asmaa Elsayed":29,"Youssef Mohamed Saeed Ali Abdelrahman":25,"TP Azab":48,"TP Jana Mohamed Agamy Gouda Saeed":12,"TP Ziad Ali Ibrahim Ahmed":25,"Malak Mahmoud Hamdy Fahmy":20,"Mohamed Walid Mohamed Hassan":15,"Hams Mohamed Ahmed":11,"TP Shahd Badr Shawky Ibrahim":15,"Rowida Sabry khalifa Abdelhamid":16,"Abdullah Hassan":10,"T Tarek":8,"Israa Adel Radwan Othman":11,"Rahma Ashraf Sayed Hamed Abdo":3,"Ziad Ibrahim":2,"T Abeer Abdallah":4,"AbdelRahman Eldosouky":2},"WK35":{"TP Rashid":27,"Rahma Ashraf Sayed Hamed Abdo":26,"Omar Ali Mostafa":92,"Ahmed Hassan":46,"Basma Ali":41,"Youssef Mohamed Saeed Ali Abdelrahman":37,"Wafaa Hassan":36,"Taha Mohamed":36,"Saleh Ibrahim Saleh":35,"Hossam Ashraf Mahmoud Shaker Mohamed":35,"Amina Ayman":30,"TP Reham Abdelmohsen Mohamed Abdelwahab":28,"Mohamed Abdallah Talaat":26,"Habiba Ayman Wagih":29,"Habiba Shaaban":23,"Peter Simon Nabil":32,"Mariam Bakhit":25,"Alhan Essam":22,"Mohamed Tagelser Sayed":29,"Rowida Sabry khalifa Abdelhamid":28,"Abdelrazek Abdelrazek":42,"Nourhan Hamed":26,"Adham Abdellatif":26,"Ali Ashraf":24,"Asmaa Elsayed":27,"Marwan Mohamed Gamal":40,"Israa Adel Radwan Othman":13,"Mina Edwar Alber Iskandar":23,"Abdelrahman Khaled Mohamed Ali":23,"Mohamed Walid Mohamed Hassan":25,"Salma Mohamed Ayman":29,"Mennatullah Rashed":20,"Ahlam Saeed":32,"Hams Mohamed Ahmed":19,"TP Ahmed Helmy Ahmed Hafny":20,"Malak Mahmoud Hamdy Fahmy":21,"TP Abdelrahman":24,"TP Jana Mohamed Agamy Gouda Saeed":25,"TP Elnagy":16,"Abdelrahman Alaa Hafez":16,"TP Azab":37,"TP Ziad Ali Ibrahim Ahmed":10,"Abdullah Hassan":16,"Mennatullah Mohamed Saad":9,"Ziad Ibrahim":6,"Sandra Nagy William Gayed":7,"T Tarek":5,"T Abeer Abdallah":11,"Mariam Sayed":2,"TP Shahd Badr Shawky Ibrahim":8,"TP Beshir":2},"WK36":{"Abdelrahman Alaa Hafez":39,"Abdelrahman Khaled Mohamed Ali":22,"Abdelrazek Abdelrazek":54,"Abdullah Hassan":10,"Adham Abdellatif":15,"Ahlam Saeed":34,"Ahmed Hassan":52,"Alhan Essam":25,"Ali Ashraf":29,"Amina Ayman":33,"Asmaa Elsayed":28,"Basma Ali":41,"Habiba Ayman Wagih":39,"Habiba Shaaban":29,"Hams Mohamed Ahmed":15,"Hossam Ashraf Mahmoud Shaker Mohamed":30,"Israa Adel Radwan Othman":33,"JL Marc Bathan":2,"JL Ricelle Penullar":1,"Malak Mahmoud Hamdy Fahmy":15,"Mariam Bakhit":38,"Marwan Mohamed Gamal":47,"Mennatullah Mohamed Saad":38,"Mennatullah Rashed":28,"Mina Edwar Alber Iskandar":2,"Mohamed Abdallah Talaat":16,"Mohamed Tagelser Sayed":44,"Mohamed Walid Mohamed Hassan":16,"Nourhan Hamed":20,"Omar Ali Mostafa":61,"Peter Simon Nabil":39,"Rahma Ashraf Sayed Hamed Abdo":24,"Rowida Sabry khalifa Abdelhamid":21,"Saleh Ibrahim Saleh":27,"Salma Mohamed Ayman":35,"Sandra Nagy William Gayed":15,"T Abeer Abdallah":6,"T Tarek":2,"TP Abdelrahman":23,"TP Ahmed Helmy Ahmed Hafny":22,"TP Azab":28,"TP Beshir":2,"TP Elnagy":24,"TP Jana Mohamed Agamy Gouda Saeed":15,"TP Rashid":30,"TP Reham Abdelmohsen Mohamed Abdelwahab":34,"TP Ziad Ali Ibrahim Ahmed":15,"Taha Mohamed":27,"Wafaa Hassan":41,"Youssef Mohamed Saeed Ali Abdelrahman":33,"Ziad Ibrahim":6},"WK37":{"Abdelrahman Alaa Hafez":17,"Abdelrahman Khaled Mohamed Ali":26,"Abdelrazek Abdelrazek":47,"Abdullah Hassan":6,"Adham Abdellatif":25,"Ahlam Saeed":24,"Ahmed Hassan":31,"Alhan Essam":29,"Ali Ashraf":42,"Amina Ayman":33,"Asmaa Elsayed":18,"Basma Ali":23,"Habiba Ayman Wagih":33,"Habiba Shaaban":20,"Hams Mohamed Ahmed":5,"Hossam Ashraf Mahmoud Shaker Mohamed":21,"Israa Adel Radwan Othman":34,"JL Marc Bathan":2,"JL Ricelle Penullar":1,"Malak Mahmoud Hamdy Fahmy":17,"Mariam Bakhit":34,"Marwan Mohamed Gamal":29,"Mennatullah Mohamed Saad":18,"Mennatullah Rashed":17,"Mohamed Abdallah Talaat":28,"Mohamed Tagelser Sayed":35,"Nourhan Hamed":29,"Omar Ali Mostafa":57,"Peter Simon Nabil":32,"Rahma Ashraf Sayed Hamed Abdo":33,"Rowida Sabry khalifa Abdelhamid":23,"Saleh Ibrahim Saleh":30,"Salma Mohamed Ayman":24,"Sandra Nagy William Gayed":19,"T Abeer Abdallah":1,"T Tarek":11,"TP Abdelrahman":28,"TP Ahmed Helmy Ahmed Hafny":19,"TP Azab":44,"TP Beshir":2,"TP Elnagy":44,"TP Jana Mohamed Agamy Gouda Saeed":11,"TP Rashid":20,"TP Reham Abdelmohsen Mohamed Abdelwahab":25,"TP Ziad Ali Ibrahim Ahmed":17,"Taha Mohamed":19,"Wafaa Hassan":33,"Youssef Mohamed Saeed Ali Abdelrahman":34,"Ziad Ibrahim":4},"WK38":{"Abdelrahman Alaa Hafez":21,"Abdelrahman Khaled Mohamed Ali":47,"Abdelrazek Abdelrazek":27,"Abdullah Hassan":1,"Adham Abdellatif":14,"Ahlam Saeed":40,"Ahmed Abdelrahman":8,"Ahmed Ali Ahmed Morsy":7,"Ahmed Hassan":29,"Alaa Abdelrahman Mahmoud Zidan Khalafallah":2,"Alhan Essam":37,"Ali Ashraf":33,"Amina Ayman":22,"Asmaa Elsayed":12,"Aya Hassan":7,"Basma Ali":25,"Habiba Ayman Wagih":32,"Habiba Shaaban":28,"Hams Mohamed Ahmed":22,"Hossam Ashraf Mahmoud Shaker Mohamed":18,"Israa Adel Radwan Othman":17,"JL Ricelle Penullar":2,"Malak Mahmoud Hamdy Fahmy":19,"Mariam Bakhit":38,"Mariam Elazab":2,"Marwa Mohamed":3,"Marwan Mohamed Gamal":26,"Mazen Marwan Saad Abdelfattah Elsamouly":11,"Mennatullah Mohamed Saad":2,"Mohamed Abdallah Talaat":28,"Mohamed Awad":5,"Mohamed Elsayed":9,"Mohamed Hassan Hussein Abdelhafeez":7,"Mohamed Hassan Mohamed Hassan":6,"Mohamed Tagelser Sayed":38,"Nada Ibrahim":4,"Nourhan Hamed":22,"Ola Ali Abdelnaby Abdelaaty Saeed":7,"Omar Ali Mostafa":39,"Peter Simon Nabil":18,"Rahma Ashraf Sayed Hamed Abdo":25,"Rawan Abdelaziz":3,"Rowida Sabry khalifa Abdelhamid":22,"Safaa Awad":1,"Saleh Ibrahim Saleh":26,"Salma Mohamed Ayman":19,"Sama Atef Hosny Mohamed Ahmed":1,"Sandra Nagy William Gayed":25,"Sara Mohamed":4,"Shorouk Khalifa":2,"T Abeer Abdallah":1,"T Tarek":1,"TP Abdelrahman":28,"TP Ahmed Helmy Ahmed Hafny":26,"TP Azab":14,"TP Beshir":1,"TP Elnagy":24,"TP Rashid":15,"TP Reham Abdelmohsen Mohamed Abdelwahab":11,"TP Ziad Ali Ibrahim Ahmed":10,"Taha Mohamed":41,"Toqa Sayed Mohamed":2,"Wafaa Hassan":34,"Youssef Mohamed Saeed Ali Abdelrahman":29,"Ziad Ibrahim":6},"WK39":{"Abdelrahman Khaled Mohamed Ali":22,"Abdelrazek Abdelrazek":29,"Abdullah Hassan":5,"Ahlam Saeed":22,"Ahmed Abdelrahman":11,"Ahmed Ali Ahmed Morsy":19,"Ahmed Hassan":46,"Alaa Abdelrahman Mahmoud Zidan Khalafallah":11,"Alhan Essam":27,"Ali Ashraf":31,"Asmaa Elsayed":35,"Aya Hassan":12,"Basma Ali":21,"Habiba Ayman Wagih":29,"Habiba Shaaban":26,"Hams Mohamed Ahmed":13,"Hossam Ashraf Mahmoud Shaker Mohamed":17,"Israa Adel Radwan Othman":17,"Malak Mahmoud Hamdy Fahmy":17,"Mariam Bakhit":19,"Mariam Elazab":10,"Mariam Sayed":8,"Marwa Mohamed":15,"Marwan Mohamed Gamal":21,"Mazen Marwan Saad Abdelfattah Elsamouly":42,"Mennatullah Mohamed Saad":2,"Mennatullah Rashed":12,"Mohamed Abdallah Talaat":20,"Mohamed Awad":18,"Mohamed Elsayed":28,"Mohamed Hassan Hussein Abdelhafeez":18,"Mohamed Hassan Mohamed Hassan":18,"Mohamed Tagelser Sayed":21,"Nada Ibrahim":8,"Nourhan Hamed":29,"Ola Ali Abdelnaby Abdelaaty Saeed":16,"Omar Ali Mostafa":32,"Peter Simon Nabil":33,"Rahma Ashraf Sayed Hamed Abdo":30,"Rana Mohamed":12,"Rawan Abdelaziz":8,"Rowida Sabry khalifa Abdelhamid":11,"Safaa Awad":3,"Saleh Ibrahim Saleh":23,"Sama Atef Hosny Mohamed Ahmed":11,"Sandra Nagy William Gayed":19,"Sara Mohamed":25,"Shorouk Khalifa":7,"TP Abdelrahman":10,"TP Ahmed Helmy Ahmed Hafny":15,"TP Azab":29,"TP Elnagy":29,"TP Rashid":28,"TP Ziad Ali Ibrahim Ahmed":16,"Taha Mohamed":34,"Toqa Sayed Mohamed":5,"Wafaa Hassan":32,"Youssef Mohamed Saeed Ali Abdelrahman":42},"WK40":{"Abdelrahman Khaled Mohamed Ali":31,"Abdullah Hassan":4,"Ahlam Saeed":24,"Ahmed Abdelrahman":16,"Ahmed Ali Ahmed Morsy":28,"Ahmed Hassan":29,"Alaa Abdelrahman Mahmoud Zidan Khalafallah":42,"Alhan Essam":29,"Ali Ashraf":36,"Asmaa Elsayed":20,"Aya Hassan":16,"Basma Ali":18,"Habiba Ayman Wagih":18,"Habiba Shaaban":24,"Hams Mohamed Ahmed":10,"Hossam Ashraf Mahmoud Shaker Mohamed":36,"Israa Adel Radwan Othman":27,"JL Marc Bathan":2,"JL Ricelle Penullar":2,"Malak Mahmoud Hamdy Fahmy":29,"Mariam Bakhit":47,"Mariam Elazab":12,"Mariam Sayed":13,"Marwa Mohamed":20,"Marwan Mohamed Gamal":30,"Mazen Marwan Saad Abdelfattah Elsamouly":24,"Mennatullah Mohamed Saad":5,"Mennatullah Rashed":19,"Mohamed Awad":8,"Mohamed Elsayed":53,"Mohamed Hassan Hussein Abdelhafeez":27,"Mohamed Hassan Mohamed Hassan":33,"Mohamed Tagelser Sayed":29,"Nada Ibrahim":14,"Nourhan Hamed":13,"Ola Ali Abdelnaby Abdelaaty Saeed":3,"Omar Ali Mostafa":23,"Peter Simon Nabil":31,"Rahma Ashraf Sayed Hamed Abdo":25,"Rana Mohamed":21,"Rawan Abdelaziz":15,"Rowida Sabry khalifa Abdelhamid":22,"Safaa Awad":7,"Saleh Ibrahim Saleh":28,"Sama Atef Hosny Mohamed Ahmed":11,"Sandra Nagy William Gayed":18,"Sara Mohamed":18,"Shorouk Khalifa":9,"T Tarek":1,"TP Abdelrahman":31,"TP Azab":23,"TP Beshir":2,"TP Elnagy":14,"TP Rashid":17,"TP Ziad Ali Ibrahim Ahmed":15,"Taha Mohamed":32,"Toqa Sayed Mohamed":12,"Wafaa Hassan":26,"Youssef Mohamed Saeed Ali Abdelrahman":27,"Ziad Ibrahim":5},"WK41":{"AbdelRahman Eldosouky":1,"Abdullah Hassan":11,"Ahlam Saeed":21,"Ahmed Abdelrahman":33,"Ahmed Ali Ahmed Morsy":32,"Ahmed Hassan":32,"Alaa Abdelrahman Mahmoud Zidan Khalafallah":41,"Alhan Essam":26,"Ali Ashraf":32,"Asmaa Elsayed":25,"Aya Hassan":17,"Basma Ali":19,"Habiba Ayman Wagih":3,"Habiba Shaaban":27,"Hams Mohamed Ahmed":7,"Hossam Ashraf Mahmoud Shaker Mohamed":31,"Israa Adel Radwan Othman":27,"JL Ricelle Penullar":2,"Mahmoud Ramadan":2,"Malak Mahmoud Hamdy Fahmy":12,"Mariam Bakhit":35,"Mariam Elazab":19,"Mariam Sayed":18,"Marwa Mohamed":26,"Marwan Mohamed Gamal":15,"Mazen Marwan Saad Abdelfattah Elsamouly":43,"Mennatullah Mohamed Saad":7,"Mennatullah Rashed":23,"Mohamed Awad":22,"Mohamed Elsayed":65,"Mohamed Hassan Hussein Abdelhafeez":24,"Mohamed Hassan Mohamed Hassan":18,"Mohamed Tagelser Sayed":22,"Nada Ibrahim":12,"Peter Simon Nabil":40,"Rahma Ashraf Sayed Hamed Abdo":28,"Rana Mohamed":11,"Rawan Abdelaziz":21,"Rowida Sabry khalifa Abdelhamid":22,"Saleh Ibrahim Saleh":29,"Sama Atef Hosny Mohamed Ahmed":28,"Sandra Nagy William Gayed":14,"Sara Mohamed":15,"Shorouk Khalifa":16,"T Abeer Abdallah":6,"TP Abdelrahman":25,"TP Azab":36,"TP Beshir":1,"TP Elnagy":38,"TP Ziad Ali Ibrahim Ahmed":18,"Taha Mohamed":18,"Toqa Sayed Mohamed":14,"Wafaa Hassan":20,"Youssef Mohamed Saeed Ali Abdelrahman":24,"Ziad Ibrahim":13},"WK42":{"Abdelrahman Khaled Mohamed Ali":29,"Abdullah Hassan":22,"Ahlam Saeed":17,"Ahmed Abdelrahman":18,"Ahmed Ali Ahmed Morsy":39,"Ahmed Hassan":29,"Alaa Abdelrahman Mahmoud Zidan Khalafallah":38,"Alhan Essam":34,"Ali Ashraf":45,"Asmaa Elsayed":7,"Aya Hassan":21,"Basma Ali":24,"Habiba Shaaban":33,"Hossam Ashraf Mahmoud Shaker Mohamed":25,"Israa Adel Radwan Othman":18,"Malak Mahmoud Hamdy Fahmy":18,"Mariam Bakhit":40,"Mariam Elazab":19,"Mariam Sayed":13,"Marwa Mohamed":16,"Marwan Mohamed Gamal":21,"Mazen Marwan Saad Abdelfattah Elsamouly":28,"Mennatullah Mohamed Saad":27,"Mennatullah Rashed":23,"Mohamed Awad":11,"Mohamed Elsayed":45,"Mohamed Hassan Hussein Abdelhafeez":23,"Mohamed Hassan Mohamed Hassan":34,"Mohamed Tagelser Sayed":28,"Nada Ibrahim":20,"Nourhan Hamed":23,"Peter Simon Nabil":24,"Rahma Ashraf Sayed Hamed Abdo":19,"Rana Mohamed":11,"Rawan Abdelaziz":24,"Rowida Sabry khalifa Abdelhamid":15,"Saleh Ibrahim Saleh":24,"Sama Atef Hosny Mohamed Ahmed":20,"Sandra Nagy William Gayed":19,"Sara Mohamed":22,"Shorouk Khalifa":17,"TP Abdelrahman":28,"TP Azab":28,"TP Beshir":1,"TP Elnagy":9,"TP Ziad Ali Ibrahim Ahmed":14,"Taha Mohamed":22,"Toqa Sayed Mohamed":15,"Wafaa Hassan":21,"Yara Ehab":1,"Youssef Mohamed Saeed Ali Abdelrahman":28},"WK43":{"Abdelrahman Khaled Mohamed Ali":28,"Abdullah Hassan":31,"Ahlam Saeed":21,"Ahmed Abdelrahman":24,"Ahmed Ali Ahmed Morsy":25,"Ahmed Hassan":31,"Alaa Abdelrahman Mahmoud Zidan Khalafallah":43,"Alhan Essam":32,"Ali Ashraf":34,"Asmaa Elsayed":19,"Aya Hassan":14,"Basma Ali":22,"Habiba Shaaban":24,"Hossam Ashraf Mahmoud Shaker Mohamed":26,"Israa Adel Radwan Othman":16,"Malak Mahmoud Hamdy Fahmy":21,"Mariam Bakhit":19,"Mariam Elazab":14,"Mariam Sayed":20,"Marwa Mohamed":19,"Marwan Mohamed Gamal":16,"Mazen Marwan Saad Abdelfattah Elsamouly":27,"Mennatullah Mohamed Saad":8,"Mennatullah Rashed":16,"Mohamed Awad":20,"Mohamed Elsayed":65,"Mohamed Hassan Hussein Abdelhafeez":31,"Mohamed Hassan Mohamed Hassan":26,"Mohamed Tagelser Sayed":17,"Nada Ibrahim":4,"Nourhan Hamed":27,"Osama Mahmoud":1,"Peter Simon Nabil":15,"Rahma Ashraf Sayed Hamed Abdo":19,"Rana Mohamed":18,"Rawan Abdelaziz":21,"Rowida Sabry khalifa Abdelhamid":11,"Saleh Ibrahim Saleh":27,"Sama Atef Hosny Mohamed Ahmed":10,"Sandra Nagy William Gayed":21,"Sara Mohamed":26,"Shorouk Khalifa":20,"T Tarek":1,"TP Abdelrahman":25,"TP Azab":25,"TP Elnagy":21,"TP Ziad Ali Ibrahim Ahmed":11,"Taha Mohamed":24,"Toqa Sayed Mohamed":14,"Wafaa Hassan":19,"Youssef Mohamed Saeed Ali Abdelrahman":30,"Ziad Ibrahim":1},"WK44":{"Abdelrahman Khaled Mohamed Ali":14,"Abdullah Hassan":16,"Ahlam Saeed":24,"Ahmed Abdelrahman":25,"Ahmed Ali Ahmed Morsy":25,"Ahmed Hassan":21,"Alaa Abdelrahman Mahmoud Zidan Khalafallah":50,"Alhan Essam":21,"Ali Ashraf":21,"Arwa Hesham Ibrahim":18,"Asmaa Elsayed":26,"Aya Hassan":28,"Basma Ali":23,"Fouad Saber":7,"Habiba Shaaban":29,"Hossam Ahmed Hassan Ibrahim":37,"Hossam Ashraf Mahmoud Shaker Mohamed":31,"Israa Adel Radwan Othman":3,"Jana Ahmed Tohamy Abdelfattah":16,"Jasmine George Aziz":12,"Mahmoud Hany Mahmoud Khair":8,"Mahmoud Ramadan":1,"Malak Mahmoud Hamdy Fahmy":26,"Mariam Bakhit":31,"Mariam Elazab":18,"Mariam Sayed":15,"Marwa Mohamed":8,"Marwan Mohamed Gamal":1,"Mazen Marwan Saad Abdelfattah Elsamouly":39,"Mennatullah Mohamed Saad":1,"Mennatullah Rashed":33,"Moaz Adel Mortada Abdelgalil":11,"Mohab Hany Mohamed Sabry Selim Mahmoud":15,"Mohamed Amin Hamdy":17,"Mohamed Awad":14,"Mohamed Elsayed":54,"Mohamed Hassan Hussein Abdelhafeez":33,"Mohamed Hassan Mohamed Hassan":53,"Mohamed Hossam Anwar Abdelaziz Mostafa":37,"Mohamed Tagelser Sayed":39,"Mostafa Abdelfattah Abdelaziz":9,"Mostafa Essam Abdelsayed Aboud":14,"Nourhan Hamed":25,"Osama Mahmoud":1,"Peter Simon Nabil":20,"Rahma Ashraf Sayed Hamed Abdo":41,"Rawan Abdelaziz":20,"Rawan Khaled Ibrahim Abdelfattah Ibrahim":17,"Rowida Sabry khalifa Abdelhamid":25,"Saleh Ibrahim Saleh":18,"Sama Atef Hosny Mohamed Ahmed":19,"Sandra Nagy William Gayed":22,"Sara Mina Azer":9,"Sara Mohamed":17,"Seif eldin Bakr Abdelrahman Sayed":5,"Shorouk Khalifa":23,"Sohaila Khaled Fouad Abdelhamid":27,"Sondos Hashem Mohamed Ahmed":6,"Sonia Mohamed Fathy Mohamed Badawy":14,"TP Abdelrahman":32,"TP Azab":33,"TP Elnagy":35,"TP Ziad Ali Ibrahim Ahmed":10,"Taha Mohamed":30,"Toqa Sayed Mohamed":12,"Wafaa Hassan":26,"Youssef Talaat Abuelwafa Atito":3,"Ziad Ibrahim":3},"WK45":{"AbdelRahman Eldosouky":1,"Abdelrahman Khaled Mohamed Ali":30,"Abdullah Hassan":8,"Ahlam Saeed":25,"Ahmed Abdelrahman":14,"Ahmed Hassan":22,"Alaa Abdelrahman Mahmoud Zidan Khalafallah":29,"Alhan Essam":35,"Arwa Hesham Ibrahim":24,"Asmaa Elsayed":28,"Aya Hassan":4,"Basma Ali":29,"Fouad Saber":15,"Habiba Shaaban":34,"Hossam Ahmed Hassan Ibrahim":84,"Hossam Ashraf Mahmoud Shaker Mohamed":35,"Ibrahim Ahmed":3,"Israa Adel Radwan Othman":2,"Jana Ahmed Tohamy Abdelfattah":21,"Jasmine George Aziz":30,"Mahmoud Hany Mahmoud Khair":11,"Malak Mahmoud Hamdy Fahmy":27,"Mariam Bakhit":42,"Mariam Elazab":21,"Mariam Sayed":13,"Marwan Mohamed Gamal":8,"Mazen Marwan Saad Abdelfattah Elsamouly":22,"Mennatullah Mohamed Saad":2,"Mennatullah Rashed":18,"Moaz Adel Mortada Abdelgalil":15,"Mohab Hany Mohamed Sabry Selim Mahmoud":27,"Mohamed Amin Hamdy":18,"Mohamed Awad":15,"Mohamed Elsayed":57,"Mohamed Hassan Hussein Abdelhafeez":22,"Mohamed Hassan Mohamed Hassan":26,"Mohamed Hossam Anwar Abdelaziz Mostafa":45,"Mohamed Tagelser Sayed":41,"Mostafa Abdelfattah Abdelaziz":22,"Mostafa Essam Abdelsayed Aboud":23,"Mostafa Hamdy":5,"Nourhan Hamed":19,"Peter Simon Nabil":15,"Rahma Ashraf Sayed Hamed Abdo":31,"Rana Mohamed":18,"Rawan Abdelaziz":28,"Rawan Khaled Ibrahim Abdelfattah Ibrahim":33,"Rowida Sabry khalifa Abdelhamid":19,"Saleh Ibrahim Saleh":25,"Sandra Nagy William Gayed":38,"Sara Mina Azer":21,"Seif eldin Bakr Abdelrahman Sayed":21,"Shorouk Khalifa":15,"Sohaila Khaled Fouad Abdelhamid":68,"Sondos Hashem Mohamed Ahmed":28,"Sonia Mohamed Fathy Mohamed Badawy":39,"TP Abdelrahman":23,"TP Azab":43,"TP Elnagy":35,"TP Ziad Ali Ibrahim Ahmed":23,"Taha Mohamed":35,"Toqa Sayed Mohamed":13,"Wafaa Hassan":5,"Youssef Mohamed Saeed Ali Abdelrahman":34,"Youssef Talaat Abuelwafa Atito":15,"Ziad Ibrahim":11},"WK46":{"Abdelrahman Khaled Mohamed Ali":27,"Abdullah Hassan":20,"Ahlam Saeed":23,"Ahmed Abdelrahman":19,"Ahmed Hassan":12,"Alaa Abdelrahman Mahmoud Zidan Khalafallah":32,"Alhan Essam":5,"Ali Ashraf":36,"Arwa Hesham Ibrahim":45,"Asmaa Elsayed":21,"Basma Ali":8,"Fouad Saber":19,"Habiba Shaaban":24,"Hossam Ahmed Hassan Ibrahim":63,"Hossam Ashraf Mahmoud Shaker Mohamed":20,"Israa Adel Radwan Othman":1,"Jana Ahmed Tohamy Abdelfattah":21,"Jasmine George Aziz":29,"Mahmoud Hany Mahmoud Khair":21,"Mahmoud Mahmoud":1,"Mahmoud Ramadan":1,"Malak Mahmoud Hamdy Fahmy":18,"Mariam Elazab":19,"Mariam Sayed":19,"Marwan Mohamed Gamal":32,"Mazen Marwan Saad Abdelfattah Elsamouly":14,"Mennatullah Mohamed Saad":4,"Mennatullah Rashed":20,"Moaz Adel Mortada Abdelgalil":38,"Mohab Hany Mohamed Sabry Selim Mahmoud":26,"Mohamed Amin Hamdy":40,"Mohamed Awad":9,"Mohamed Elsayed":31,"Mohamed Hassan Hussein Abdelhafeez":19,"Mohamed Hassan Mohamed Hassan":37,"Mohamed Hossam Anwar Abdelaziz Mostafa":40,"Mohamed Tagelser Sayed":19,"Mostafa Abdelfattah Abdelaziz":19,"Nourhan Hamed":29,"Osama Mahmoud":1,"Peter Simon Nabil":26,"Rahma Ashraf Sayed Hamed Abdo":27,"Rana Mohamed":33,"Rawan Khaled Ibrahim Abdelfattah Ibrahim":48,"Rowida Sabry khalifa Abdelhamid":26,"Saleh Ibrahim Saleh":16,"Sandra Nagy William Gayed":21,"Sara Mina Azer":31,"Seif eldin Bakr Abdelrahman Sayed":16,"Shorouk Khalifa":20,"Sohaila Khaled Fouad Abdelhamid":67,"Sondos Hashem Mohamed Ahmed":32,"Sonia Mohamed Fathy Mohamed Badawy":34,"TP Abdelrahman":29,"TP Azab":24,"TP Elnagy":35,"TP Ziad Ali Ibrahim Ahmed":23,"Taha Mohamed":16,"Toqa Sayed Mohamed":15,"Wafaa Hassan":16,"Youssef Mohamed Saeed Ali Abdelrahman":26,"Youssef Talaat Abuelwafa Atito":20},"WK47":{"Abdelrahman Khaled Mohamed Ali":24,"Abdullah Hassan":33,"Ahlam Saeed":21,"Ahmed Abdelrahman":19,"Ahmed Hassan":17,"Alaa Abdelrahman Mahmoud Zidan Khalafallah":40,"Alhan Essam":20,"Ali Ashraf":23,"Arwa Hesham Ibrahim":30,"Asmaa Elsayed":22,"Basma Ali":26,"Fouad Saber":20,"Habiba Shaaban":25,"Hossam Ahmed Hassan Ibrahim":47,"Hossam Ashraf Mahmoud Shaker Mohamed":20,"Israa Adel Radwan Othman":1,"Jana Ahmed Tohamy Abdelfattah":30,"Jasmine George Aziz":40,"Mahmoud Hany Mahmoud Khair":15,"Mahmoud Ramadan":2,"Malak Mahmoud Hamdy Fahmy":29,"Mariam Elazab":24,"Mariam Sayed":22,"Marwan Mohamed Gamal":21,"Mazen Marwan Saad Abdelfattah Elsamouly":24,"Mennatullah Mohamed Saad":5,"Mennatullah Rashed":21,"Moaz Adel Mortada Abdelgalil":41,"Mohab Hany Mohamed Sabry Selim Mahmoud":39,"Mohamed Amin Hamdy":26,"Mohamed Awad":21,"Mohamed Elsayed":19,"Mohamed Hassan Hussein Abdelhafeez":19,"Mohamed Hassan Mohamed Hassan":47,"Mohamed Hossam Anwar Abdelaziz Mostafa":52,"Mohamed Tagelser Sayed":38,"Mostafa Abdelfattah Abdelaziz":39,"Nourhan Hamed":25,"Peter Simon Nabil":18,"Rahma Ashraf Sayed Hamed Abdo":27,"Rana Mohamed":27,"Rawan Khaled Ibrahim Abdelfattah Ibrahim":63,"Rowida Sabry khalifa Abdelhamid":20,"Saleh Ibrahim Saleh":31,"Sandra Nagy William Gayed":12,"Sara Mina Azer":36,"Seif eldin Bakr Abdelrahman Sayed":30,"Shorouk Khalifa":22,"Sohaila Khaled Fouad Abdelhamid":72,"Sondos Hashem Mohamed Ahmed":42,"Sonia Mohamed Fathy Mohamed Badawy":43,"TP Abdelrahman":24,"TP Azab":31,"TP Elnagy":33,"TP Ziad Ali Ibrahim Ahmed":5,"Taha Mohamed":28,"Toqa Sayed Mohamed":23,"Wafaa Hassan":28,"Youssef Mohamed Saeed Ali Abdelrahman":29,"Youssef Talaat Abuelwafa Atito":19,"Ziad Ibrahim":3},"WK48":{"Abdelrahman Khaled Mohamed Ali":26,"Abdullah Hassan":15,"Ahmed Abdelmoneim Mostafa":6,"Ahmed Abdelrahman":4,"Ahmed Ashery Desouky Abdelaziz":10,"Ahmed Hassan":8,"Alaa Abdelrahman Mahmoud Zidan Khalafallah":26,"Alhan Essam":20,"Ali Ashraf":11,"Arwa Hesham Ibrahim":26,"Asmaa Atef Mohamed Abdelhalim":6,"Asmaa Elsayed":12,"Basma Ali":36,"Dina Abdelhady Abdelsalam Tayel":15,"Farida Hussien Ahmed Mohamed":21,"Fatma Mohamed Abdelfadil Mostafa":8,"Fouad Saber":17,"Habiba Shaaban":10,"Hagar Reda Ahmed Ahmed":9,"Hossam Ahmed Hassan Ibrahim":34,"Hossam Ashraf Mahmoud Shaker Mohamed":12,"Jana Ahmed Tohamy Abdelfattah":27,"Jasmine George Aziz":36,"Kerolos Ezzat Rizk Youssef":6,"Kholoud Alaa Abdelaal Ahmed":13,"Kholoud Khaled Abuelgheit Ibrahim":5,"Mahmoud Hany Mahmoud Khair":16,"Mahmoud Ramadan":1,"Malak Khaled Mohamed Abdelgawad":13,"Malak Mahmoud Hamdy Fahmy":12,"Malak Mohamed Abbas Kareh Nasr":8,"Mariam Elazab":21,"Mariam Gamal Ali Madiyh":10,"Mariam Sayed":17,"Mariam Shady Abdelsalam Zaki Elfadaly":9,"Marwan Mohamed Gamal":16,"Mazen Marwan Saad Abdelfattah Elsamouly":25,"Mennatullah Rashed":19,"Moaz Adel Mortada Abdelgalil":36,"Mohab Hany Mohamed Sabry Selim Mahmoud":27,"Mohamed Abdelrashid Hassan Abdullah":15,"Mohamed Amin Hamdy":25,"Mohamed Awad":4,"Mohamed Elsayed":59,"Mohamed Hassan Hussein Abdelhafeez":21,"Mohamed Hassan Mohamed Hassan":11,"Mohamed Hossam Anwar Abdelaziz Mostafa":22,"Mohamed Tagelser Sayed":21,"Mostafa Abdelfattah Abdelaziz":23,"Nada Ahmed Kamel Mohamed":4,"Nada Saber Abdelkhalek Hussein Mohamed":15,"Nourhan Hamed":11,"Peter Simon Nabil":23,"Rahma Ashraf Sayed Hamed Abdo":22,"Rana Mohamed":7,"Rana Walid Ahmed Abdelkhalek":8,"Rawan Khaled Ibrahim Abdelfattah Ibrahim":22,"Rowida Sabry khalifa Abdelhamid":19,"Saleh Ibrahim Saleh":25,"Sama Sayed Ashour Mohamed Hassanein":8,"Sandra Nagy William Gayed":23,"Sara Mina Azer":33,"Seif eldin Bakr Abdelrahman Sayed":18,"Shaimaa Magdy Afifi Tolba":15,"Shorouk Khalifa":14,"Sohaila Khaled Fouad Abdelhamid":75,"Sondos Hashem Mohamed Ahmed":43,"Sonia Mohamed Fathy Mohamed Badawy":41,"TP Abdelrahman":16,"TP Azab":23,"TP Elnagy":19,"TP Ziad Ali Ibrahim Ahmed":15,"Taha Mohamed":25,"Toqa Sayed Mohamed":6,"Wafaa Hassan":21,"Youssef Mohamed Saeed Ali Abdelrahman":16,"Youssef Talaat Abuelwafa Atito":24,"Ziad Ibrahim":2},"WK49":{"Abdelrahman Khaled Mohamed Ali":29,"Abdullah Hassan":30,"Ahlam Saeed":20,"Ahmed Abdelrahman":2,"Ahmed Ashery Desouky Abdelaziz":16,"Ahmed Hassan":18,"Alaa Abdelrahman Mahmoud Zidan Khalafallah":18,"Alhan Essam":19,"Ali Ashraf":14,"Arwa Hesham Ibrahim":37,"Asmaa Atef Mohamed Abdelhalim":9,"Basma Ali":24,"Dina Abdelhady Abdelsalam Tayel":18,"Farida Hussien Ahmed Mohamed":18,"Fouad Saber":18,"Habiba Shaaban":22,"Hagar Reda Ahmed Ahmed":22,"Hossam Ahmed Hassan Ibrahim":50,"Hossam Ashraf Mahmoud Shaker Mohamed":10,"Israa Adel Radwan Othman":1,"Jana Ahmed Tohamy Abdelfattah":28,"Jasmine George Aziz":37,"Kerolos Ezzat Rizk Youssef":20,"Kholoud Alaa Abdelaal Ahmed":17,"Kholoud Khaled Abuelgheit Ibrahim":12,"Mahmoud Hany Mahmoud Khair":7,"Malak Khaled Mohamed Abdelgawad":14,"Malak Mahmoud Hamdy Fahmy":26,"Malak Mohamed Abbas Kareh Nasr":11,"Mariam Elazab":21,"Mariam Gamal Ali Madiyh":13,"Mariam Sayed":27,"Mariam Shady Abdelsalam Zaki Elfadaly":19,"Marwan Mohamed Gamal":20,"Mazen Marwan Saad Abdelfattah Elsamouly":13,"Moaz Adel Mortada Abdelgalil":31,"Mohab Hany Mohamed Sabry Selim Mahmoud":16,"Mohamed Abdelrashid Hassan Abdullah":18,"Mohamed Amin Hamdy":19,"Mohamed Awad":2,"Mohamed Elsayed":30,"Mohamed Hassan Hussein Abdelhafeez":25,"Mohamed Hossam Anwar Abdelaziz Mostafa":26,"Mohamed Tagelser Sayed":37,"Mostafa Abdelfattah Abdelaziz":17,"Nada Ahmed Kamel Mohamed":16,"Nada Saber Abdelkhalek Hussein Mohamed":27,"Nourhan Hamed":20,"Peter Simon Nabil":10,"Rahma Ashraf Sayed Hamed Abdo":2,"Rana Mohamed":10,"Rana Walid Ahmed Abdelkhalek":21,"Rawan Khaled Ibrahim Abdelfattah Ibrahim":67,"Saleh Ibrahim Saleh":20,"Sama Sayed Ashour Mohamed Hassanein":5,"Sandra Nagy William Gayed":20,"Sara Mina Azer":36,"Sayed Abuelnour Younis":2,"Seif eldin Bakr Abdelrahman Sayed":22,"Shaimaa Magdy Afifi Tolba":26,"Shorouk Khalifa":18,"Sohaila Khaled Fouad Abdelhamid":76,"Sondos Hashem Mohamed Ahmed":54,"Sonia Mohamed Fathy Mohamed Badawy":31,"TP Abdelrahman":18,"TP Azab":5,"TP Elnagy":38,"TP Ziad Ali Ibrahim Ahmed":11,"Toqa Sayed Mohamed":17,"Wafaa Hassan":19,"Youssef Mohamed Saeed Ali Abdelrahman":23,"Youssef Talaat Abuelwafa Atito":17}};
 function wkN(wk,name){const c=weekSurveyCounts[wk]&&weekSurveyCounts[wk][name];return c?` <span style="font-size:9px;opacity:0.55;">(n=${c})</span>`:'';}
-function renderCompare(){
-  const q=document.getElementById('searchCompare').value.trim().toLowerCase();
-  // Build combined list — all agents across WK16, WK17 (wk16 array), WK18 (wk17 array)
-  const names=new Set([...wk16_data.map(a=>a.name),...wk16.map(a=>a.name),...wk18_data.map(a=>a.name),...wk19_data.map(a=>a.name),...wk20_data.map(a=>a.name),...wk21_data.map(a=>a.name),...wk22_data.map(a=>a.name),...wk23_data.map(a=>a.name),...wk24_data.map(a=>a.name),...wk25_data.map(a=>a.name),...wk26_data.map(a=>a.name),...wk27_data.map(a=>a.name),...wk28_data.map(a=>a.name),...wk29_data.map(a=>a.name),...wk30_data.map(a=>a.name),...wk31_data.map(a=>a.name),...wk32_data.map(a=>a.name),...wk33_data.map(a=>a.name),...wk34_data.map(a=>a.name),...wk35_data.map(a=>a.name),...wk36_data.map(a=>a.name),...wk37_data.map(a=>a.name),...wk38_data.map(a=>a.name),...wk39_data.map(a=>a.name),...wk40_data.map(a=>a.name),...wk41_data.map(a=>a.name),...wk42_data.map(a=>a.name),...wk43_data.map(a=>a.name),...wk44_data.map(a=>a.name),...wk45_data.map(a=>a.name),...wk46_data.map(a=>a.name),...wk47_data.map(a=>a.name),...wk48_data.map(a=>a.name),...wk49_data.map(a=>a.name)].filter(n=>n!=='No Agent'));
-  let data=[...names].map(name=>{
-    const w16d=wk16_data.find(a=>a.name===name)||null;
-    const w17d=wk16.find(a=>a.name===name)||null;
-    const w18d=wk18_data.find(a=>a.name===name)||null;
-    const w19d=wk19_data.find(a=>a.name===name)||null;
-    const w20d=wk20_data.find(a=>a.name===name)||null;
-    const w21d=wk21_data.find(a=>a.name===name)||null;
-    const w22d=wk22_data.find(a=>a.name===name)||null;
-    const w23d=wk23_data.find(a=>a.name===name)||null;
-    const w24d=wk24_data.find(a=>a.name===name)||null;
-    const w25d=wk25_data.find(a=>a.name===name)||null;
-    const w26d=wk26_data.find(a=>a.name===name)||null;
-    const w27d=wk27_data.find(a=>a.name===name)||null;
-    const w28d=wk28_data.find(a=>a.name===name)||null;
-    const w29d=wk29_data.find(a=>a.name===name)||null;
-    const w30d=wk30_data.find(a=>a.name===name)||null;
-    const w31d=wk31_data.find(a=>a.name===name)||null;
-    const w32d=wk32_data.find(a=>a.name===name)||null;
-    const w33d=wk33_data.find(a=>a.name===name)||null;
-    const w34d=wk34_data.find(a=>a.name===name)||null;
-    const w35d=wk35_data.find(a=>a.name===name)||null;
-    const w36d=wk36_data.find(a=>a.name===name)||null;
-    const w37d=wk37_data.find(a=>a.name===name)||null;
-    const w38d=wk38_data.find(a=>a.name===name)||null;
-    const w39d=wk39_data.find(a=>a.name===name)||null;
-    const w40d=wk40_data.find(a=>a.name===name)||null;
-    const w41d=wk41_data.find(a=>a.name===name)||null;
-    const w42d=wk42_data.find(a=>a.name===name)||null;
-    const w43d=wk43_data.find(a=>a.name===name)||null;
-    const w44d=wk44_data.find(a=>a.name===name)||null;
-    const w45d=wk45_data.find(a=>a.name===name)||null;
-    const w46d=wk46_data.find(a=>a.name===name)||null;
-    const w47d=wk47_data.find(a=>a.name===name)||null;
-    const w48d=wk48_data.find(a=>a.name===name)||null;
-    const w49d=wk49_data.find(a=>a.name===name)||null;
-    return{
-      name,
-      wk16_chats:w16d?.chats??null, wk16_aht:w16d?.aht??null, wk16_avail:w16d?.avail??null, wk16_csat:w16d?.csat??null,
-      wk17_chats:w17d?.chats??null, wk17_aht:w17d?.aht??null, wk17_avail:w17d?.avail??null, wk17_csat:w17d?.csat??null,
-      wk18_chats:w18d?.chats??null, wk18_aht:w18d?.aht??null, wk18_avail:w18d?.avail??null, wk18_csat:w18d?.csat??null,
-      wk19_chats:w19d?.chats??null, wk19_aht:w19d?.aht??null, wk19_avail:w19d?.avail??null, wk19_csat:w19d?.csat??null,
-      wk20_chats:w20d?.chats??null, wk20_aht:w20d?.aht??null, wk20_avail:w20d?.avail??null, wk20_csat:w20d?.csat??null,
-      wk21_chats:w21d?.chats??null, wk21_aht:w21d?.aht??null, wk21_avail:w21d?.avail??null, wk21_csat:w21d?.csat??null,
-      wk22_chats:w22d?.chats??null, wk22_aht:w22d?.aht??null, wk22_avail:w22d?.avail??null, wk22_csat:w22d?.csat??null,
-      wk23_chats:w23d?.chats??null, wk23_aht:w23d?.aht??null, wk23_avail:w23d?.avail??null, wk23_csat:w23d?.csat??null,
-      wk24_chats:w24d?.chats??null, wk24_aht:w24d?.aht??null, wk24_avail:w24d?.avail??null, wk24_csat:w24d?.csat??null,
-      wk25_chats:w25d?.chats??null, wk25_aht:w25d?.aht??null, wk25_avail:w25d?.avail??null, wk25_csat:w25d?.csat??null,
-      wk26_chats:w26d?.chats??null, wk26_aht:w26d?.aht??null, wk26_avail:w26d?.avail??null, wk26_csat:w26d?.csat??null,
-      wk27_chats:w27d?.chats??null, wk27_aht:w27d?.aht??null, wk27_avail:w27d?.avail??null, wk27_csat:w27d?.csat??null,
-      wk28_chats:w28d?.chats??null, wk28_aht:w28d?.aht??null, wk28_avail:w28d?.avail??null, wk28_csat:w28d?.csat??null,
-      wk29_chats:w29d?.chats??null, wk29_aht:w29d?.aht??null, wk29_avail:w29d?.avail??null, wk29_csat:w29d?.csat??null,
-      wk30_chats:w30d?.chats??null, wk30_aht:w30d?.aht??null, wk30_avail:w30d?.avail??null, wk30_csat:w30d?.csat??null,
-      wk31_chats:w31d?.chats??null, wk31_aht:w31d?.aht??null, wk31_avail:w31d?.avail??null, wk31_csat:w31d?.csat??null,
-      wk32_chats:w32d?.chats??null, wk32_aht:w32d?.aht??null, wk32_avail:w32d?.avail??null, wk32_csat:w32d?.csat??null,
-      wk33_chats:w33d?.chats??null, wk33_aht:w33d?.aht??null, wk33_avail:w33d?.avail??null, wk33_csat:w33d?.csat??null,
-      wk34_chats:w34d?.chats??null, wk34_aht:w34d?.aht??null, wk34_avail:w34d?.avail??null, wk34_csat:w34d?.csat??null,
-      wk35_chats:w35d?.chats??null, wk35_aht:w35d?.aht??null, wk35_avail:w35d?.avail??null, wk35_csat:w35d?.csat??null,
-      wk36_chats:w36d?.chats??null, wk36_aht:w36d?.aht??null, wk36_avail:w36d?.avail??null, wk36_csat:w36d?.csat??null,
-      wk37_chats:w37d?.chats??null, wk37_aht:w37d?.aht??null, wk37_avail:w37d?.avail??null, wk37_csat:w37d?.csat??null,
-      wk38_chats:w38d?.chats??null, wk38_aht:w38d?.aht??null, wk38_avail:w38d?.avail??null, wk38_csat:w38d?.csat??null,
-      wk39_chats:w39d?.chats??null, wk39_aht:w39d?.aht??null, wk39_avail:w39d?.avail??null, wk39_csat:w39d?.csat??null,
-      wk40_chats:w40d?.chats??null, wk40_aht:w40d?.aht??null, wk40_avail:w40d?.avail??null, wk40_csat:w40d?.csat??null,
-      wk41_chats:w41d?.chats??null, wk41_aht:w41d?.aht??null, wk41_avail:w41d?.avail??null, wk41_csat:w41d?.csat??null,
-      wk42_chats:w42d?.chats??null, wk42_aht:w42d?.aht??null, wk42_avail:w42d?.avail??null, wk42_csat:w42d?.csat??null,
-      wk43_chats:w43d?.chats??null, wk43_aht:w43d?.aht??null, wk43_avail:w43d?.avail??null, wk43_csat:w43d?.csat??null,
-      wk44_chats:w44d?.chats??null, wk44_aht:w44d?.aht??null, wk44_avail:w44d?.avail??null, wk44_csat:w44d?.csat??null,
-      wk45_chats:w45d?.chats??null, wk45_aht:w45d?.aht??null, wk45_avail:w45d?.avail??null, wk45_csat:w45d?.csat??null,
-      wk46_chats:w46d?.chats??null, wk46_aht:w46d?.aht??null, wk46_avail:w46d?.avail??null, wk46_csat:w46d?.csat??null,
-      wk47_chats:w47d?.chats??null, wk47_aht:w47d?.aht??null, wk47_avail:w47d?.avail??null, wk47_csat:w47d?.csat??null,
-      wk48_chats:w48d?.chats??null, wk48_aht:w48d?.aht??null, wk48_avail:w48d?.avail??null, wk48_csat:w48d?.csat??null,
-      wk49_chats:w49d?.chats??null, wk49_aht:w49d?.aht??null, wk49_avail:w49d?.avail??null, wk49_csat:w49d?.csat??null,
-    };
-  }).filter(a=>{
-    if(q&&!a.name.toLowerCase().includes(q))return false;
-    // Week filter
-    if(wkFilter==='wk16'&&(a.wk16_chats===null||a.wk16_chats<1))return false;
-    if(wkFilter==='wk17'&&(a.wk17_chats===null||a.wk17_chats<1))return false;
-    if(wkFilter==='wk18'&&(a.wk18_chats===null||a.wk18_chats<1))return false;
-    if(wkFilter==='wk19'&&(a.wk19_chats===null||a.wk19_chats<1))return false;
-    if(wkFilter==='wk20'&&(a.wk20_chats===null||a.wk20_chats<1))return false;
-    if(wkFilter==='wk21'&&(a.wk21_chats===null||a.wk21_chats<1))return false;
-    if(wkFilter==='wk22'&&(a.wk22_chats===null||a.wk22_chats<1))return false;
-    if(wkFilter==='wk23'&&(a.wk23_chats===null||a.wk23_chats<1))return false;
-    if(wkFilter==='wk24'&&(a.wk24_chats===null||a.wk24_chats<1))return false;
-    if(wkFilter==='wk25'&&(a.wk25_chats===null||a.wk25_chats<1))return false;
-    if(wkFilter==='wk26'&&(a.wk26_chats===null||a.wk26_chats<1))return false;
-    if(wkFilter==='wk27'&&(a.wk27_chats===null||a.wk27_chats<1))return false;
-    if(wkFilter==='wk28'&&(a.wk28_chats===null||a.wk28_chats<1))return false;
-    if(wkFilter==='wk29'&&(a.wk29_chats===null||a.wk29_chats<1))return false;
-    if(wkFilter==='wk30'&&(a.wk30_chats===null||a.wk30_chats<1))return false;
-    if(wkFilter==='wk31'&&(a.wk31_chats===null||a.wk31_chats<1))return false;
-    if(wkFilter==='wk32'&&(a.wk32_chats===null||a.wk32_chats<1))return false;
-    // If date filter active — agent must have data in that range
-    if(dateFrom&&dateTo){
-      const hasData=Object.keys(dailyChat).some(d=>d>=dateFrom&&d<=dateTo&&dailyChat[d][a.name]?.c>0);
-      if(!hasData)return false;
-    }
-    // Use WK17 as basis for performance flags (most recent week)
-    // ref replaced by ref2 above
-    const ref2={chats:a.wk32_chats??a.wk31_chats??a.wk30_chats??a.wk29_chats??a.wk28_chats??a.wk27_chats??a.wk26_chats??a.wk25_chats??a.wk24_chats??a.wk23_chats??a.wk22_chats??a.wk21_chats??a.wk20_chats??a.wk19_chats??a.wk16_chats, aht:a.wk32_aht??a.wk31_aht??a.wk30_aht??a.wk29_aht??a.wk28_aht??a.wk27_aht??a.wk26_aht??a.wk25_aht??a.wk24_aht??a.wk23_aht??a.wk22_aht??a.wk21_aht??a.wk20_aht??a.wk19_aht??a.wk16_aht, csat:a.wk32_csat??a.wk31_csat??a.wk30_csat??a.wk29_csat??a.wk28_csat??a.wk27_csat??a.wk26_csat??a.wk25_csat??a.wk24_csat??a.wk23_csat??a.wk22_csat??a.wk21_csat??a.wk20_csat??a.wk19_csat??a.wk16_csat};
-    if(cmpFilter==='top')   return csatColor(ref2.csat)==='green'&&ahtColor(ref2.aht)==='green';
-    if(cmpFilter==='low')   return (ref2.chats??0)>=5&&csatColor(ref2.csat)==='red'&&ahtColor(ref2.aht)==='red';
-    if(cmpFilter==='improve')return (ref2.chats??0)>=5&&['red','orange'].some(x=>x===csatColor(ref2.csat)||x===ahtColor(ref2.aht));
-    return true;
-  });
+// ═══════════════════════════════════════════════════════
+// WOW REVIEW — rebuilt Dec 2026
+// One registry drives the whole tab (selector, table, banner).
+// WEEKLY ROLLOVER: add ONE line at the end of wowWeeks() and bump the dateTo/dateFrom max attribute. Nothing else in WOW.
+// ═══════════════════════════════════════════════════════
+let _wowWeeks=null;
+function wowWeeks(){ // [week, dates, array] oldest → newest (lazy: arrays are declared further down the file)
+  return _wowWeeks||(_wowWeeks=[
+    ['WK16','13–19 Apr',wk16_data],     ['WK17','20–26 Apr',wk16],          ['WK18','27 Apr–03 May',wk18_data],
+    ['WK19','04–10 May',wk19_data],     ['WK20','11–17 May',wk20_data],     ['WK21','18–24 May',wk21_data],
+    ['WK22','25–31 May',wk22_data],     ['WK23','01–07 Jun',wk23_data],     ['WK24','08–14 Jun',wk24_data],
+    ['WK25','15–21 Jun',wk25_data],     ['WK26','22–28 Jun',wk26_data],     ['WK27','29 Jun–05 Jul',wk27_data],
+    ['WK28','06–12 Jul',wk28_data],     ['WK29','13–19 Jul',wk29_data],     ['WK30','20–26 Jul',wk30_data],
+    ['WK31','27 Jul–02 Aug',wk31_data], ['WK32','03–09 Aug',wk32_data],     ['WK33','10–16 Aug',wk33_data],
+    ['WK34','17–23 Aug',wk34_data],     ['WK35','24–30 Aug',wk35_data],     ['WK36','31 Aug–06 Sep',wk36_data],
+    ['WK37','07–13 Sep',wk37_data],     ['WK38','14–20 Sep',wk38_data],     ['WK39','21–27 Sep',wk39_data],
+    ['WK40','28 Sep–04 Oct',wk40_data], ['WK41','05–11 Oct',wk41_data],     ['WK42','12–18 Oct',wk42_data],
+    ['WK43','19–25 Oct',wk43_data],     ['WK44','26 Oct–01 Nov',wk44_data], ['WK45','02–08 Nov',wk45_data],
+    ['WK46','09–15 Nov',wk46_data],     ['WK47','16–22 Nov',wk47_data],     ['WK48','23–29 Nov',wk48_data],
+    ['WK49','30 Nov–06 Dec',wk49_data],
+  ]);
+}
+function wowArrayMap(){const m={};wowWeeks().forEach(([w,,a])=>m[w]=a);return m;}
+function wowWeekList(){return wowWeeks().map(w=>w[0]);}
+function wowDates(wk){const r=wowWeeks().find(w=>w[0]===wk);return r?r[1]:'';}
+function wowWeekStart(wk){const [l,r]=wowDates(wk).split('–');return /[A-Za-z]/.test(l)?l.trim():l.trim()+' '+r.trim().split(' ')[1];}
+function wowWeekEnd(wk){return wowDates(wk).split('–')[1].trim();}
 
-  const{field,dir}=cmpSort;
-  data.sort((a,b)=>{
-    let av=field==='name'?a.name:(a[field]??-Infinity);
-    let bv=field==='name'?b.name:(b[field]??-Infinity);
-    return typeof av==='string'?av.localeCompare(bv)*dir:(av-bv)*dir;
-  });
+let wowMetric='summary';
+let wowSort={field:'chats',dir:-1};
+let wowPanel=null;
 
-  const body=document.getElementById('bodyCompare'),empty=document.getElementById('emptyCompare');
-  if(!data.length){body.innerHTML='';empty.style.display='block';applyColumnVisibility();return;}
-  empty.style.display='none';
-
-  function wkCell(val, colorFn, fmt){
-    if(val===null||val===undefined) return`<span class="nd">—</span>`;
-    const cls=colorFn(val);
-    return mCell(cls, fmt(val), tierLabel(cls));
+// ── Week selection ──────────────────────────────────────
+function setVisibleWeeksSilently(list){visibleWeeks.clear();list.forEach(w=>visibleWeeks.add(w));}
+function wowApplyWeeks(){applyColumnVisibility();renderCompare();refreshKPIsForVisibleWeeks();syncWeekRangeUI();}
+function setWeekRange(from,to){
+  const L=wowWeekList();let i=L.indexOf(from),j=L.indexOf(to);if(i<0||j<0)return;if(i>j){const t=i;i=j;j=t;}
+  setVisibleWeeksSilently(L.slice(i,j+1));wowApplyWeeks();
+}
+function setWeekPreset(n){const L=wowWeekList();setWeekRange(n==='all'?L[0]:L[Math.max(0,L.length-n)],L[L.length-1]);}
+function onWeekSelect(){setWeekRange(document.getElementById('wkFrom').value,document.getElementById('wkTo').value);}
+function toggleWeek(wk){
+  if(visibleWeeks.has(wk)){if(visibleWeeks.size===1)return;visibleWeeks.delete(wk);}else visibleWeeks.add(wk);
+  wowApplyWeeks();
+}
+function selectAllWeeks(){setWeekPreset('all');}
+function toggleWowPanel(p){wowPanel=wowPanel===p?null:p;syncWeekRangeUI();}
+function syncWeekRangeUI(){
+  const L=wowWeekList(),fs=document.getElementById('wkFrom'),ts=document.getElementById('wkTo');if(!fs||!ts)return;
+  if(!fs.options.length){
+    L.forEach(w=>{fs.add(new Option(w+'  ·  '+wowWeekStart(w),w));ts.add(new Option(w+'  ·  '+wowWeekEnd(w),w));});
+    document.getElementById('wowChips').innerHTML=L.map(w=>`<button class="wow-chip" id="ft-${w}" onclick="toggleWeek('${w}')">${w}<span>${wowDates(w)}</span></button>`).join('');
   }
+  const idx=L.map((w,k)=>visibleWeeks.has(w)?k:-1).filter(k=>k>=0);if(!idx.length)return;
+  const first=idx[0],last=idx[idx.length-1],contiguous=(last-first+1)===idx.length,n=idx.length;
+  fs.value=L[first];ts.value=L[last];
+  // a From week can't be after To, and To can't be before From
+  [...fs.options].forEach((o,k)=>o.disabled=k>last);[...ts.options].forEach((o,k)=>o.disabled=k<first);
+  const toLatest=contiguous&&last===L.length-1;
+  [['4',4],['8',8],['13',13],['all',L.length]].forEach(([id,k])=>document.getElementById('wkp-'+id)?.classList.toggle('on',toLatest&&n===k));
+  L.forEach(w=>document.getElementById('ft-'+w)?.classList.toggle('on',visibleWeeks.has(w)));
+  const dateMode=!!(dateFrom&&dateTo);
+  const chip=document.getElementById('wowRangeChip');
+  if(chip) chip.textContent=dateMode?('Custom dates · '+dateFrom+' → '+dateTo)
+    :(contiguous?(n===1?L[first]:L[first]+' – '+L[last]):'Custom pick · '+n+' weeks')+' · '+wowWeekStart(L[first])+' – '+wowWeekEnd(L[last])+(contiguous&&n>1?' · '+n+' weeks':'');
+  document.getElementById('wowWeekRow')?.classList.toggle('dim',dateMode);
+  document.getElementById('wowPanelWeeks').hidden=wowPanel!=='weeks';
+  document.getElementById('wowPanelDates').hidden=wowPanel!=='dates'&&!dateMode;
+  document.getElementById('wowBtnWeeks')?.classList.toggle('on',wowPanel==='weeks'||!contiguous);
+  document.getElementById('wowBtnDates')?.classList.toggle('on',wowPanel==='dates'||dateMode);
+  document.querySelectorAll('#wowMetricSeg button').forEach(b=>{
+    b.classList.toggle('on',b.dataset.m===(dateMode?'summary':wowMetric));b.disabled=dateMode&&b.dataset.m!=='summary';
+  });
+}
+// All column show/hide for the WOW tab lives here (the table renders only the selected weeks; this keeps any
+// .col-WKxx cell in step with the selection and hides week columns while a custom date range is active).
+function applyColumnVisibility(){
+  wowWeekList().forEach(wk=>document.querySelectorAll('#tab-compare .col-'+wk)
+    .forEach(c=>c.style.display=(dateFrom&&dateTo)||!visibleWeeks.has(wk)?'none':''));
+}
 
-  body.innerHTML=data.map(a=>{
-    const chatsTrend = a.wk16_chats!==null&&a.wk17_chats!==null
-      ? (a.wk17_chats>a.wk16_chats?`<span class="trend-up">▲ +${a.wk17_chats-a.wk16_chats}</span>`
-        :a.wk17_chats<a.wk16_chats?`<span class="trend-down">▼ ${a.wk17_chats-a.wk16_chats}</span>`
-        :`<span class="trend-flat">→</span>`) : '—';
-    const ahtTrend  = trendIcon(a.wk17_aht,  a.wk16_aht,  'aht');
-    const csatTrend = trendIcon(a.wk17_csat, a.wk16_csat, 'csat');
+// ── Filters, metric, sort ───────────────────────────────
+function setCmpFilter(f){cmpFilter=f;['all','top','improve','low'].forEach(k=>document.getElementById('fc-'+k)?.classList.toggle('on',k===f));renderCompare();}
+function setWowMetric(m){
+  wowMetric=m;
+  wowSort={field:'chats',dir:-1};  // every view opens sorted by chat volume, so row order holds when switching metric
+  syncWeekRangeUI();renderCompare();
+}
+function sortCompare(field){if(wowSort.field===field)wowSort.dir*=-1;else wowSort={field,dir:field==='name'||field==='aht'||field==='period'&&wowMetric==='aht'?1:-1};renderCompare();}
 
-    // If date filter active, compute live aggregates from dailyChat
-    let disp=a;
-    if(dateFrom&&dateTo){
-      let dc=0,das=0,dcs=0,dcn=0,dav=[];
-      Object.keys(dailyChat).filter(d=>d>=dateFrom&&d<=dateTo).forEach(d=>{
-        const ag=dailyChat[d][a.name];
-        if(ag){dc+=ag.c;das+=ag.as;dcs+=ag.cs;dcn+=ag.cn;}
-        const av=dailyAvail[d]?.[a.name];
-        if(av&&av>0)dav.push(av);
-      });
-      disp={
-        name:a.name,
-        wk16_chats:null,wk16_aht:null,wk16_avail:null,wk16_csat:null,
-        wk17_chats:null,wk17_aht:null,wk17_avail:null,wk17_csat:null,
-        wk18_chats:null,wk18_aht:null,wk18_avail:null,wk18_csat:null,
-        wk19_chats:null,wk19_aht:null,wk19_avail:null,wk19_csat:null,
-        wk20_chats:dc>0?dc:null,
-        wk20_aht:dc>0?das/dc:null,
-        wk20_avail:dav.length>0?dav.reduce((s,v)=>s+v,0)/dav.length:null,
-        wk20_csat:dcn>0?dcs/dcn:null,
-        wk21_chats:null,wk21_aht:null,wk21_avail:null,wk21_csat:null,
-        wk22_chats:null,wk22_aht:null,wk22_avail:null,wk22_csat:null,
-        wk23_chats:null,wk23_aht:null,wk23_avail:null,wk23_csat:null,
-        wk24_chats:null,wk24_aht:null,wk24_avail:null,wk24_csat:null,
-        wk25_chats:null,wk25_aht:null,wk25_avail:null,wk25_csat:null,
-        wk26_chats:null,wk26_aht:null,wk26_avail:null,wk26_csat:null,
-        wk27_chats:null,wk27_aht:null,wk27_avail:null,wk27_csat:null,
-        wk28_chats:null,wk28_aht:null,wk28_avail:null,wk28_csat:null,
-        wk29_chats:null,wk29_aht:null,wk29_avail:null,wk29_csat:null,
-        wk30_chats:null,wk30_aht:null,wk30_avail:null,wk30_csat:null,
-        wk31_chats:null,wk31_aht:null,wk31_avail:null,wk31_csat:null,
-        wk32_chats:null,wk32_aht:null,wk32_avail:null,wk32_csat:null,
-        wk33_chats:null,wk33_aht:null,wk33_avail:null,wk33_csat:null,
-        wk34_chats:null,wk34_aht:null,wk34_avail:null,wk34_csat:null,
-        wk35_chats:null,wk35_aht:null,wk35_avail:null,wk35_csat:null,
-        wk36_chats:null,wk36_aht:null,wk36_avail:null,wk36_csat:null,
-        wk37_chats:null,wk37_aht:null,wk37_avail:null,wk37_csat:null,
-        wk38_chats:null,wk38_aht:null,wk38_avail:null,wk38_csat:null,
-        wk39_chats:null,wk39_aht:null,wk39_avail:null,wk39_csat:null,
-        wk40_chats:null,wk40_aht:null,wk40_avail:null,wk40_csat:null,
-        wk41_chats:null,wk41_aht:null,wk41_avail:null,wk41_csat:null,
-        wk42_chats:null,wk42_aht:null,wk42_avail:null,wk42_csat:null,
-        wk43_chats:null,wk43_aht:null,wk43_avail:null,wk43_csat:null,
-        wk44_chats:null,wk44_aht:null,wk44_avail:null,wk44_csat:null,
-        wk45_chats:null,wk45_aht:null,wk45_avail:null,wk45_csat:null,
-        wk46_chats:null,wk46_aht:null,wk46_avail:null,wk46_csat:null,
-        wk47_chats:null,wk47_aht:null,wk47_avail:null,wk47_csat:null,
-        wk48_chats:null,wk48_aht:null,wk48_avail:null,wk48_csat:null,
-        wk49_chats:null,wk49_aht:null,wk49_avail:null,wk49_csat:null,
-      };
+// ── Data ────────────────────────────────────────────────
+// Period figures follow the dashboard's own conventions: chats summed, AHT chat-weighted, CSAT weighted by
+// survey count (chats where a week has no count), availability = average of the weeks with availability > 0.
+function wowAggregate(rows){
+  let chats=0,ahtS=0,ahtW=0,csS=0,csW=0,n=0,nKnown=true,avS=0,avN=0;
+  rows.forEach(({r,wk,name})=>{
+    const c=r.chats||0;chats+=c;
+    if(r.aht!=null&&c>0){ahtS+=r.aht*c;ahtW+=c;}
+    if(r.csat!=null){
+      const cnt=r.cr??(weekSurveyCounts[wk]&&weekSurveyCounts[wk][name]);
+      const w=(r.cr??c)||0;csS+=r.csat*w;csW+=w;
+      if(cnt==null)nKnown=false;else n+=cnt;
     }
-    const onlyWk16 = disp.wk17_chats===null&&disp.wk18_chats===null&&disp.wk19_chats===null&&disp.wk20_chats===null&&disp.wk21_chats===null&&disp.wk22_chats===null&&disp.wk23_chats===null&&disp.wk24_chats===null&&disp.wk25_chats===null&&disp.wk26_chats===null&&disp.wk27_chats===null&&disp.wk28_chats===null&&disp.wk29_chats===null&&disp.wk30_chats===null&&disp.wk31_chats===null&&disp.wk32_chats===null&&disp.wk33_chats===null&&disp.wk34_chats===null&&disp.wk35_chats===null&&disp.wk36_chats===null&&disp.wk37_chats===null&&disp.wk38_chats===null&&disp.wk39_chats===null&&disp.wk40_chats===null&&disp.wk41_chats===null&&disp.wk42_chats===null&&disp.wk43_chats===null&&disp.wk44_chats===null&&disp.wk45_chats===null&&disp.wk46_chats===null&&disp.wk47_chats===null&&disp.wk48_chats===null&&disp.wk49_chats===null;
-    const newInWk17 = a.wk16_chats===null&&a.wk17_chats!==null;
-    const newInWk18 = a.wk16_chats===null&&a.wk17_chats===null&&a.wk18_chats!==null;
-    const newInWk19 = a.wk16_chats===null&&a.wk17_chats===null&&a.wk18_chats===null&&a.wk19_chats!==null;
-    const newBadge   = newInWk17?`<span style="margin-left:5px;font-size:10px;background:rgba(6,182,212,0.15);color:var(--accent2);border:1px solid rgba(6,182,212,0.3);border-radius:4px;padding:1px 5px;">NEW WK17</span>`:'';
-    const newBadge18 = newInWk18?`<span style="margin-left:5px;font-size:10px;background:rgba(6,182,212,0.15);color:var(--accent2);border:1px solid rgba(6,182,212,0.3);border-radius:4px;padding:1px 5px;">NEW WK18</span>`:'';
-    const newBadge19 = newInWk19?`<span style="margin-left:5px;font-size:10px;background:rgba(6,182,212,0.15);color:var(--accent2);border:1px solid rgba(6,182,212,0.3);border-radius:4px;padding:1px 5px;">NEW WK19</span>`:'';
-    const newBadge20= (a.wk16_chats===null&&a.wk17_chats===null&&a.wk18_chats===null&&a.wk19_chats===null&&a.wk20_chats!==null)?`<span style="margin-left:5px;font-size:10px;background:rgba(34,197,94,0.15);color:var(--green);border:1px solid var(--green-border);border-radius:4px;padding:1px 5px;">NEW WK20</span>`:'';
-    const newInWk21 = a.wk16_chats===null&&a.wk17_chats===null&&a.wk18_chats===null&&a.wk19_chats===null&&a.wk20_chats===null&&a.wk21_chats!==null;
-    const newBadge21= newInWk21?`<span style="margin-left:5px;font-size:10px;background:rgba(249,115,22,0.15);color:var(--orange);border:1px solid rgba(249,115,22,0.3);border-radius:4px;padding:1px 5px;">NEW WK21</span>`:'';
-    const newInWk22 = a.wk16_chats===null&&a.wk17_chats===null&&a.wk18_chats===null&&a.wk19_chats===null&&a.wk20_chats===null&&a.wk21_chats===null&&a.wk22_chats!==null;
-    const newBadge22= newInWk22?`<span style="margin-left:5px;font-size:10px;background:rgba(168,85,247,0.15);color:#a855f7;border:1px solid rgba(168,85,247,0.3);border-radius:4px;padding:1px 5px;">NEW WK22</span>`:'';
-    const newInWk23 = a.wk16_chats===null&&a.wk17_chats===null&&a.wk18_chats===null&&a.wk19_chats===null&&a.wk20_chats===null&&a.wk21_chats===null&&a.wk22_chats===null&&a.wk23_chats!==null;
-    const newBadge23= newInWk23?`<span style="margin-left:5px;font-size:10px;background:rgba(6,182,212,0.15);color:var(--accent2);border:1px solid rgba(6,182,212,0.3);border-radius:4px;padding:1px 5px;">NEW WK23</span>`:'';
-    const newInWk24 = a.wk16_chats===null&&a.wk17_chats===null&&a.wk18_chats===null&&a.wk19_chats===null&&a.wk20_chats===null&&a.wk21_chats===null&&a.wk22_chats===null&&a.wk23_chats===null&&a.wk24_chats!==null;
-    const newBadge24= newInWk24?`<span style="margin-left:5px;font-size:10px;background:rgba(34,197,94,0.15);color:var(--green);border:1px solid var(--green-border);border-radius:4px;padding:1px 5px;">NEW WK24</span>`:'';
-    const newInWk25 = a.wk16_chats===null&&a.wk17_chats===null&&a.wk18_chats===null&&a.wk19_chats===null&&a.wk20_chats===null&&a.wk21_chats===null&&a.wk22_chats===null&&a.wk23_chats===null&&a.wk24_chats===null&&a.wk25_chats!==null;
-    const newBadge25= newInWk25?`<span style="margin-left:5px;font-size:10px;background:rgba(34,197,94,0.15);color:var(--green);border:1px solid var(--green-border);border-radius:4px;padding:1px 5px;">NEW WK25</span>`:'';
-    const newInWk26 = a.wk16_chats===null&&a.wk17_chats===null&&a.wk18_chats===null&&a.wk19_chats===null&&a.wk20_chats===null&&a.wk21_chats===null&&a.wk22_chats===null&&a.wk23_chats===null&&a.wk24_chats===null&&a.wk25_chats===null&&a.wk26_chats!==null;
-    const newBadge26= newInWk26?`<span style="margin-left:5px;font-size:10px;background:rgba(34,197,94,0.15);color:var(--green);border:1px solid var(--green-border);border-radius:4px;padding:1px 5px;">NEW WK26</span>`:'';
-    const newInWk27 = a.wk16_chats===null&&a.wk17_chats===null&&a.wk18_chats===null&&a.wk19_chats===null&&a.wk20_chats===null&&a.wk21_chats===null&&a.wk22_chats===null&&a.wk23_chats===null&&a.wk24_chats===null&&a.wk25_chats===null&&a.wk26_chats===null&&a.wk27_chats!==null;
-    const newBadge27= newInWk27?`<span style="margin-left:5px;font-size:10px;background:rgba(56,189,248,0.15);color:#38bdf8;border:1px solid rgba(56,189,248,0.3);border-radius:4px;padding:1px 5px;">NEW WK27</span>`:'';
-    const newInWk28 = a.wk16_chats===null&&a.wk17_chats===null&&a.wk18_chats===null&&a.wk19_chats===null&&a.wk20_chats===null&&a.wk21_chats===null&&a.wk22_chats===null&&a.wk23_chats===null&&a.wk24_chats===null&&a.wk25_chats===null&&a.wk26_chats===null&&a.wk27_chats===null&&a.wk28_chats!==null;
-    const newBadge28= newInWk28?`<span style="margin-left:5px;font-size:10px;background:rgba(132,204,22,0.15);color:#84cc16;border:1px solid rgba(132,204,22,0.3);border-radius:4px;padding:1px 5px;">NEW WK28</span>`:'';
-    const newInWk29 = a.wk16_chats===null&&a.wk17_chats===null&&a.wk18_chats===null&&a.wk19_chats===null&&a.wk20_chats===null&&a.wk21_chats===null&&a.wk22_chats===null&&a.wk23_chats===null&&a.wk24_chats===null&&a.wk25_chats===null&&a.wk26_chats===null&&a.wk27_chats===null&&a.wk28_chats===null&&a.wk29_chats!==null;
-    const newBadge29= newInWk29?`<span style="margin-left:5px;font-size:10px;background:rgba(244,63,94,0.15);color:#f43f5e;border:1px solid rgba(244,63,94,0.3);border-radius:4px;padding:1px 5px;">NEW WK29</span>`:'';
-    const newInWk30 = a.wk16_chats===null&&a.wk17_chats===null&&a.wk18_chats===null&&a.wk19_chats===null&&a.wk20_chats===null&&a.wk21_chats===null&&a.wk22_chats===null&&a.wk23_chats===null&&a.wk24_chats===null&&a.wk25_chats===null&&a.wk26_chats===null&&a.wk27_chats===null&&a.wk28_chats===null&&a.wk29_chats===null&&a.wk30_chats!==null;
-    const newBadge30= newInWk30?`<span style="margin-left:5px;font-size:10px;background:rgba(163,230,53,0.15);color:#a3e635;border:1px solid rgba(163,230,53,0.3);border-radius:4px;padding:1px 5px;">NEW WK30</span>`:'';
-    const newInWk31 = a.wk16_chats===null&&a.wk17_chats===null&&a.wk18_chats===null&&a.wk19_chats===null&&a.wk20_chats===null&&a.wk21_chats===null&&a.wk22_chats===null&&a.wk23_chats===null&&a.wk24_chats===null&&a.wk25_chats===null&&a.wk26_chats===null&&a.wk27_chats===null&&a.wk28_chats===null&&a.wk29_chats===null&&a.wk30_chats===null&&a.wk31_chats!==null;
-    const newBadge31= newInWk31?`<span style="margin-left:5px;font-size:10px;background:rgba(236,72,153,0.15);color:#ec4899;border:1px solid rgba(236,72,153,0.3);border-radius:4px;padding:1px 5px;">NEW WK31</span>`:'';
-    const newInWk32 = a.wk16_chats===null&&a.wk17_chats===null&&a.wk18_chats===null&&a.wk19_chats===null&&a.wk20_chats===null&&a.wk21_chats===null&&a.wk22_chats===null&&a.wk23_chats===null&&a.wk24_chats===null&&a.wk25_chats===null&&a.wk26_chats===null&&a.wk27_chats===null&&a.wk28_chats===null&&a.wk29_chats===null&&a.wk30_chats===null&&a.wk31_chats===null&&a.wk32_chats!==null;
-    const newBadge32= newInWk32?`<span style="margin-left:5px;font-size:10px;background:rgba(20,184,166,0.15);color:#14b8a6;border:1px solid rgba(20,184,166,0.3);border-radius:4px;padding:1px 5px;">NEW WK32</span>`:'';
-    const newInWk33 = a.wk16_chats===null&&a.wk17_chats===null&&a.wk18_chats===null&&a.wk19_chats===null&&a.wk20_chats===null&&a.wk21_chats===null&&a.wk22_chats===null&&a.wk23_chats===null&&a.wk24_chats===null&&a.wk25_chats===null&&a.wk26_chats===null&&a.wk27_chats===null&&a.wk28_chats===null&&a.wk29_chats===null&&a.wk30_chats===null&&a.wk31_chats===null&&a.wk32_chats===null&&a.wk33_chats!==null;
-    const newBadge33= newInWk33?`<span style="margin-left:5px;font-size:10px;background:rgba(99,102,241,0.15);color:#6366f1;border:1px solid rgba(99,102,241,0.3);border-radius:4px;padding:1px 5px;">NEW WK33</span>`:'';
-    const newInWk34 = a.wk16_chats===null&&a.wk17_chats===null&&a.wk18_chats===null&&a.wk19_chats===null&&a.wk20_chats===null&&a.wk21_chats===null&&a.wk22_chats===null&&a.wk23_chats===null&&a.wk24_chats===null&&a.wk25_chats===null&&a.wk26_chats===null&&a.wk27_chats===null&&a.wk28_chats===null&&a.wk29_chats===null&&a.wk30_chats===null&&a.wk31_chats===null&&a.wk32_chats===null&&a.wk33_chats===null&&a.wk34_chats!==null;
-    const newBadge34= newInWk34?`<span style="margin-left:5px;font-size:10px;background:rgba(245,158,11,0.15);color:#f59e0b;border:1px solid rgba(245,158,11,0.3);border-radius:4px;padding:1px 5px;">NEW WK34</span>`:'';
-    const newInWk35 = a.wk16_chats===null&&a.wk17_chats===null&&a.wk18_chats===null&&a.wk19_chats===null&&a.wk20_chats===null&&a.wk21_chats===null&&a.wk22_chats===null&&a.wk23_chats===null&&a.wk24_chats===null&&a.wk25_chats===null&&a.wk26_chats===null&&a.wk27_chats===null&&a.wk28_chats===null&&a.wk29_chats===null&&a.wk30_chats===null&&a.wk31_chats===null&&a.wk32_chats===null&&a.wk33_chats===null&&a.wk34_chats===null&&a.wk35_chats!==null;
-    const newBadge35= newInWk35?`<span style="margin-left:5px;font-size:10px;background:rgba(244,63,94,0.15);color:#f43f5e;border:1px solid rgba(244,63,94,0.3);border-radius:4px;padding:1px 5px;">NEW WK35</span>`:'';
-    const newInWk36 = a.wk16_chats===null&&a.wk17_chats===null&&a.wk18_chats===null&&a.wk19_chats===null&&a.wk20_chats===null&&a.wk21_chats===null&&a.wk22_chats===null&&a.wk23_chats===null&&a.wk24_chats===null&&a.wk25_chats===null&&a.wk26_chats===null&&a.wk27_chats===null&&a.wk28_chats===null&&a.wk29_chats===null&&a.wk30_chats===null&&a.wk31_chats===null&&a.wk32_chats===null&&a.wk33_chats===null&&a.wk34_chats===null&&a.wk35_chats===null&&a.wk36_chats!==null;
-    const newBadge36= newInWk36?`<span style="margin-left:5px;font-size:10px;background:rgba(244,63,94,0.15);color:#f43f5e;border:1px solid rgba(244,63,94,0.3);border-radius:4px;padding:1px 5px;">NEW WK36</span>`:'';
-    const newInWk37 = a.wk16_chats===null&&a.wk17_chats===null&&a.wk18_chats===null&&a.wk19_chats===null&&a.wk20_chats===null&&a.wk21_chats===null&&a.wk22_chats===null&&a.wk23_chats===null&&a.wk24_chats===null&&a.wk25_chats===null&&a.wk26_chats===null&&a.wk27_chats===null&&a.wk28_chats===null&&a.wk29_chats===null&&a.wk30_chats===null&&a.wk31_chats===null&&a.wk32_chats===null&&a.wk33_chats===null&&a.wk34_chats===null&&a.wk35_chats===null&&a.wk36_chats===null&&a.wk37_chats!==null;
-    const newBadge37= newInWk37?`<span style="margin-left:5px;font-size:10px;background:rgba(14,165,233,0.15);color:#0ea5e9;border:1px solid rgba(14,165,233,0.3);border-radius:4px;padding:1px 5px;">NEW WK37</span>`:'';
-    const newInWk38 = a.wk16_chats===null&&a.wk17_chats===null&&a.wk18_chats===null&&a.wk19_chats===null&&a.wk20_chats===null&&a.wk21_chats===null&&a.wk22_chats===null&&a.wk23_chats===null&&a.wk24_chats===null&&a.wk25_chats===null&&a.wk26_chats===null&&a.wk27_chats===null&&a.wk28_chats===null&&a.wk29_chats===null&&a.wk30_chats===null&&a.wk31_chats===null&&a.wk32_chats===null&&a.wk33_chats===null&&a.wk34_chats===null&&a.wk35_chats===null&&a.wk36_chats===null&&a.wk37_chats===null&&a.wk38_chats!==null;
-    const newBadge38= newInWk38?`<span style="margin-left:5px;font-size:10px;background:rgba(16,185,129,0.15);color:#10b981;border:1px solid rgba(16,185,129,0.3);border-radius:4px;padding:1px 5px;">NEW WK38</span>`:'';
-    const newInWk39 = a.wk16_chats===null&&a.wk17_chats===null&&a.wk18_chats===null&&a.wk19_chats===null&&a.wk20_chats===null&&a.wk21_chats===null&&a.wk22_chats===null&&a.wk23_chats===null&&a.wk24_chats===null&&a.wk25_chats===null&&a.wk26_chats===null&&a.wk27_chats===null&&a.wk28_chats===null&&a.wk29_chats===null&&a.wk30_chats===null&&a.wk31_chats===null&&a.wk32_chats===null&&a.wk33_chats===null&&a.wk34_chats===null&&a.wk35_chats===null&&a.wk36_chats===null&&a.wk37_chats===null&&a.wk38_chats===null&&a.wk39_chats!==null;
-    const newBadge39= newInWk39?`<span style="margin-left:5px;font-size:10px;background:rgba(234,179,8,0.15);color:#eab308;border:1px solid rgba(234,179,8,0.3);border-radius:4px;padding:1px 5px;">NEW WK39</span>`:'';
-    const newInWk40 = a.wk16_chats===null&&a.wk17_chats===null&&a.wk18_chats===null&&a.wk19_chats===null&&a.wk20_chats===null&&a.wk21_chats===null&&a.wk22_chats===null&&a.wk23_chats===null&&a.wk24_chats===null&&a.wk25_chats===null&&a.wk26_chats===null&&a.wk27_chats===null&&a.wk28_chats===null&&a.wk29_chats===null&&a.wk30_chats===null&&a.wk31_chats===null&&a.wk32_chats===null&&a.wk33_chats===null&&a.wk34_chats===null&&a.wk35_chats===null&&a.wk36_chats===null&&a.wk37_chats===null&&a.wk38_chats===null&&a.wk39_chats===null&&a.wk40_chats!==null;
-    const newBadge40= newInWk40?`<span style="margin-left:5px;font-size:10px;background:rgba(6,182,212,0.15);color:#06b6d4;border:1px solid rgba(6,182,212,0.3);border-radius:4px;padding:1px 5px;">NEW WK40</span>`:'';
-    const newInWk41 = a.wk16_chats===null&&a.wk17_chats===null&&a.wk18_chats===null&&a.wk19_chats===null&&a.wk20_chats===null&&a.wk21_chats===null&&a.wk22_chats===null&&a.wk23_chats===null&&a.wk24_chats===null&&a.wk25_chats===null&&a.wk26_chats===null&&a.wk27_chats===null&&a.wk28_chats===null&&a.wk29_chats===null&&a.wk30_chats===null&&a.wk31_chats===null&&a.wk32_chats===null&&a.wk33_chats===null&&a.wk34_chats===null&&a.wk35_chats===null&&a.wk36_chats===null&&a.wk37_chats===null&&a.wk38_chats===null&&a.wk39_chats===null&&a.wk40_chats===null&&a.wk41_chats!==null;
-    const newBadge41= newInWk41?`<span style="margin-left:5px;font-size:10px;background:rgba(249,115,22,0.15);color:#f97316;border:1px solid rgba(249,115,22,0.3);border-radius:4px;padding:1px 5px;">NEW WK41</span>`:'';
-    const newInWk42 = a.wk16_chats===null&&a.wk17_chats===null&&a.wk18_chats===null&&a.wk19_chats===null&&a.wk20_chats===null&&a.wk21_chats===null&&a.wk22_chats===null&&a.wk23_chats===null&&a.wk24_chats===null&&a.wk25_chats===null&&a.wk26_chats===null&&a.wk27_chats===null&&a.wk28_chats===null&&a.wk29_chats===null&&a.wk30_chats===null&&a.wk31_chats===null&&a.wk32_chats===null&&a.wk33_chats===null&&a.wk34_chats===null&&a.wk35_chats===null&&a.wk36_chats===null&&a.wk37_chats===null&&a.wk38_chats===null&&a.wk39_chats===null&&a.wk40_chats===null&&a.wk41_chats===null&&a.wk42_chats!==null;
-    const newBadge42= newInWk42?`<span style="margin-left:5px;font-size:10px;background:rgba(20,184,166,0.15);color:#14b8a6;border:1px solid rgba(20,184,166,0.3);border-radius:4px;padding:1px 5px;">NEW WK42</span>`:'';
-    const newInWk43 = a.wk16_chats===null&&a.wk17_chats===null&&a.wk18_chats===null&&a.wk19_chats===null&&a.wk20_chats===null&&a.wk21_chats===null&&a.wk22_chats===null&&a.wk23_chats===null&&a.wk24_chats===null&&a.wk25_chats===null&&a.wk26_chats===null&&a.wk27_chats===null&&a.wk28_chats===null&&a.wk29_chats===null&&a.wk30_chats===null&&a.wk31_chats===null&&a.wk32_chats===null&&a.wk33_chats===null&&a.wk34_chats===null&&a.wk35_chats===null&&a.wk36_chats===null&&a.wk37_chats===null&&a.wk38_chats===null&&a.wk39_chats===null&&a.wk40_chats===null&&a.wk41_chats===null&&a.wk42_chats===null&&a.wk43_chats!==null;
-    const newBadge43= newInWk43?`<span style="margin-left:5px;font-size:10px;background:rgba(236,72,153,0.15);color:#ec4899;border:1px solid rgba(236,72,153,0.3);border-radius:4px;padding:1px 5px;">NEW WK43</span>`:'';
-    const newInWk44 = a.wk16_chats===null&&a.wk17_chats===null&&a.wk18_chats===null&&a.wk19_chats===null&&a.wk20_chats===null&&a.wk21_chats===null&&a.wk22_chats===null&&a.wk23_chats===null&&a.wk24_chats===null&&a.wk25_chats===null&&a.wk26_chats===null&&a.wk27_chats===null&&a.wk28_chats===null&&a.wk29_chats===null&&a.wk30_chats===null&&a.wk31_chats===null&&a.wk32_chats===null&&a.wk33_chats===null&&a.wk34_chats===null&&a.wk35_chats===null&&a.wk36_chats===null&&a.wk37_chats===null&&a.wk38_chats===null&&a.wk39_chats===null&&a.wk40_chats===null&&a.wk41_chats===null&&a.wk42_chats===null&&a.wk43_chats===null&&a.wk44_chats!==null;
-    const newBadge44= newInWk44?`<span style="margin-left:5px;font-size:10px;background:rgba(99,102,241,0.15);color:#6366f1;border:1px solid rgba(99,102,241,0.3);border-radius:4px;padding:1px 5px;">NEW WK44</span>`:'';
-    const newInWk45 = a.wk16_chats===null&&a.wk17_chats===null&&a.wk18_chats===null&&a.wk19_chats===null&&a.wk20_chats===null&&a.wk21_chats===null&&a.wk22_chats===null&&a.wk23_chats===null&&a.wk24_chats===null&&a.wk25_chats===null&&a.wk26_chats===null&&a.wk27_chats===null&&a.wk28_chats===null&&a.wk29_chats===null&&a.wk30_chats===null&&a.wk31_chats===null&&a.wk32_chats===null&&a.wk33_chats===null&&a.wk34_chats===null&&a.wk35_chats===null&&a.wk36_chats===null&&a.wk37_chats===null&&a.wk38_chats===null&&a.wk39_chats===null&&a.wk40_chats===null&&a.wk41_chats===null&&a.wk42_chats===null&&a.wk43_chats===null&&a.wk44_chats===null&&a.wk45_chats!==null;
-    const newBadge45= newInWk45?`<span style="margin-left:5px;font-size:10px;background:rgba(217,70,239,0.15);color:#d946ef;border:1px solid rgba(217,70,239,0.3);border-radius:4px;padding:1px 5px;">NEW WK45</span>`:'';
-    const newInWk46 = a.wk16_chats===null&&a.wk17_chats===null&&a.wk18_chats===null&&a.wk19_chats===null&&a.wk20_chats===null&&a.wk21_chats===null&&a.wk22_chats===null&&a.wk23_chats===null&&a.wk24_chats===null&&a.wk25_chats===null&&a.wk26_chats===null&&a.wk27_chats===null&&a.wk28_chats===null&&a.wk29_chats===null&&a.wk30_chats===null&&a.wk31_chats===null&&a.wk32_chats===null&&a.wk33_chats===null&&a.wk34_chats===null&&a.wk35_chats===null&&a.wk36_chats===null&&a.wk37_chats===null&&a.wk38_chats===null&&a.wk39_chats===null&&a.wk40_chats===null&&a.wk41_chats===null&&a.wk42_chats===null&&a.wk43_chats===null&&a.wk44_chats===null&&a.wk45_chats===null&&a.wk46_chats!==null;
-    const newBadge46= newInWk46?`<span style="margin-left:5px;font-size:10px;background:rgba(132,204,22,0.15);color:#84cc16;border:1px solid rgba(132,204,22,0.3);border-radius:4px;padding:1px 5px;">NEW WK46</span>`:'';
-    const newInWk47 = a.wk16_chats===null&&a.wk17_chats===null&&a.wk18_chats===null&&a.wk19_chats===null&&a.wk20_chats===null&&a.wk21_chats===null&&a.wk22_chats===null&&a.wk23_chats===null&&a.wk24_chats===null&&a.wk25_chats===null&&a.wk26_chats===null&&a.wk27_chats===null&&a.wk28_chats===null&&a.wk29_chats===null&&a.wk30_chats===null&&a.wk31_chats===null&&a.wk32_chats===null&&a.wk33_chats===null&&a.wk34_chats===null&&a.wk35_chats===null&&a.wk36_chats===null&&a.wk37_chats===null&&a.wk38_chats===null&&a.wk39_chats===null&&a.wk40_chats===null&&a.wk41_chats===null&&a.wk42_chats===null&&a.wk43_chats===null&&a.wk44_chats===null&&a.wk45_chats===null&&a.wk46_chats===null&&a.wk47_chats!==null;
-    const newBadge47= newInWk47?`<span style="margin-left:5px;font-size:10px;background:rgba(245,158,11,0.15);color:#f59e0b;border:1px solid rgba(245,158,11,0.3);border-radius:4px;padding:1px 5px;">NEW WK47</span>`:'';
-    const newInWk48 = a.wk16_chats===null&&a.wk17_chats===null&&a.wk18_chats===null&&a.wk19_chats===null&&a.wk20_chats===null&&a.wk21_chats===null&&a.wk22_chats===null&&a.wk23_chats===null&&a.wk24_chats===null&&a.wk25_chats===null&&a.wk26_chats===null&&a.wk27_chats===null&&a.wk28_chats===null&&a.wk29_chats===null&&a.wk30_chats===null&&a.wk31_chats===null&&a.wk32_chats===null&&a.wk33_chats===null&&a.wk34_chats===null&&a.wk35_chats===null&&a.wk36_chats===null&&a.wk37_chats===null&&a.wk38_chats===null&&a.wk39_chats===null&&a.wk40_chats===null&&a.wk41_chats===null&&a.wk42_chats===null&&a.wk43_chats===null&&a.wk44_chats===null&&a.wk45_chats===null&&a.wk46_chats===null&&a.wk47_chats===null&&a.wk48_chats!==null;
-    const newBadge48= newInWk48?`<span style="margin-left:5px;font-size:10px;background:rgba(14,165,233,0.15);color:#0ea5e9;border:1px solid rgba(14,165,233,0.3);border-radius:4px;padding:1px 5px;">NEW WK48</span>`:'';
-    const newInWk49 = a.wk16_chats===null&&a.wk17_chats===null&&a.wk18_chats===null&&a.wk19_chats===null&&a.wk20_chats===null&&a.wk21_chats===null&&a.wk22_chats===null&&a.wk23_chats===null&&a.wk24_chats===null&&a.wk25_chats===null&&a.wk26_chats===null&&a.wk27_chats===null&&a.wk28_chats===null&&a.wk29_chats===null&&a.wk30_chats===null&&a.wk31_chats===null&&a.wk32_chats===null&&a.wk33_chats===null&&a.wk34_chats===null&&a.wk35_chats===null&&a.wk36_chats===null&&a.wk37_chats===null&&a.wk38_chats===null&&a.wk39_chats===null&&a.wk40_chats===null&&a.wk41_chats===null&&a.wk42_chats===null&&a.wk43_chats===null&&a.wk44_chats===null&&a.wk45_chats===null&&a.wk46_chats===null&&a.wk47_chats===null&&a.wk48_chats===null&&a.wk49_chats!==null;
-    const newBadge49= newInWk49?`<span style="margin-left:5px;font-size:10px;background:rgba(139,92,246,0.15);color:#8b5cf6;border:1px solid rgba(139,92,246,0.3);border-radius:4px;padding:1px 5px;">NEW WK49</span>`:'';
-    const goneNote   = onlyWk16?`<span style="margin-left:5px;font-size:10px;background:var(--surface2);color:var(--muted);border:1px solid var(--border);border-radius:4px;padding:1px 5px;">WK16 only</span>`:'';
-    const chatsTrend23 = disp.wk22_chats!==null&&disp.wk23_chats!==null
-      ? (disp.wk23_chats>disp.wk22_chats?`<span class="trend-up">▲ +${disp.wk23_chats-disp.wk22_chats}</span>`
-        :disp.wk23_chats<disp.wk22_chats?`<span class="trend-down">▼ ${disp.wk23_chats-disp.wk22_chats}</span>`
-        :`<span class="trend-flat">→</span>`) : '—';
-    const ahtTrend23   = trendIcon(disp.wk23_aht,  disp.wk22_aht,  'aht');
-    const csatTrend23  = trendIcon(disp.wk23_csat, disp.wk22_csat, 'csat');
-    const availTrend23 = trendIcon(disp.wk23_avail,disp.wk22_avail,'avail');
-    const chatsTrend24 = disp.wk23_chats!==null&&disp.wk24_chats!==null
-      ? (disp.wk24_chats>disp.wk23_chats?`<span class="trend-up">▲ +${disp.wk24_chats-disp.wk23_chats}</span>`
-        :disp.wk24_chats<disp.wk23_chats?`<span class="trend-down">▼ ${disp.wk24_chats-disp.wk23_chats}</span>`
-        :`<span class="trend-flat">→</span>`) : '—';
-    const ahtTrend24   = trendIcon(disp.wk24_aht,  disp.wk23_aht,  'aht');
-    const csatTrend24  = trendIcon(disp.wk24_csat, disp.wk23_csat, 'csat');
-    const availTrend24 = trendIcon(disp.wk24_avail,disp.wk23_avail,'avail');
-    const chatsTrend25 = disp.wk24_chats!==null&&disp.wk25_chats!==null
-      ? (disp.wk25_chats>disp.wk24_chats?`<span class="trend-up">▲ +${disp.wk25_chats-disp.wk24_chats}</span>`
-        :disp.wk25_chats<disp.wk24_chats?`<span class="trend-down">▼ ${disp.wk25_chats-disp.wk24_chats}</span>`
-        :`<span class="trend-flat">→</span>`) : '—';
-    const ahtTrend25   = trendIcon(disp.wk25_aht,  disp.wk24_aht,  'aht');
-    const csatTrend25  = trendIcon(disp.wk25_csat, disp.wk24_csat, 'csat');
-    const availTrend25 = trendIcon(disp.wk25_avail,disp.wk24_avail,'avail');
-    const chatsTrend26 = disp.wk25_chats!==null&&disp.wk26_chats!==null
-      ? (disp.wk26_chats>disp.wk25_chats?`<span class="trend-up">▲ +${disp.wk26_chats-disp.wk25_chats}</span>`
-        :disp.wk26_chats<disp.wk25_chats?`<span class="trend-down">▼ ${disp.wk26_chats-disp.wk25_chats}</span>`
-        :`<span class="trend-flat">→</span>`) : '—';
-    const ahtTrend26   = trendIcon(disp.wk26_aht,  disp.wk25_aht,  'aht');
-    const csatTrend26  = trendIcon(disp.wk26_csat, disp.wk25_csat, 'csat');
-    const availTrend26 = trendIcon(disp.wk26_avail,disp.wk25_avail,'avail');
-    const chatsTrend27 = disp.wk26_chats!==null&&disp.wk27_chats!==null
-      ? (disp.wk27_chats>disp.wk26_chats?`<span class="trend-up">▲ +${disp.wk27_chats-disp.wk26_chats}</span>`
-        :disp.wk27_chats<disp.wk26_chats?`<span class="trend-down">▼ ${disp.wk27_chats-disp.wk26_chats}</span>`
-        :`<span class="trend-flat">→</span>`) : '—';
-    const ahtTrend27   = trendIcon(disp.wk27_aht,  disp.wk26_aht,  'aht');
-    const csatTrend27  = trendIcon(disp.wk27_csat, disp.wk26_csat, 'csat');
-    const availTrend27 = trendIcon(disp.wk27_avail,disp.wk26_avail,'avail');
-    const chatsTrend28 = disp.wk27_chats!==null&&disp.wk28_chats!==null
-      ? (disp.wk28_chats>disp.wk27_chats?`<span class="trend-up">▲ +${disp.wk28_chats-disp.wk27_chats}</span>`
-        :disp.wk28_chats<disp.wk27_chats?`<span class="trend-down">▼ ${disp.wk28_chats-disp.wk27_chats}</span>`
-        :`<span class="trend-flat">→</span>`) : '—';
-    const ahtTrend28   = trendIcon(disp.wk28_aht,  disp.wk27_aht,  'aht');
-    const csatTrend28  = trendIcon(disp.wk28_csat, disp.wk27_csat, 'csat');
-    const availTrend28 = trendIcon(disp.wk28_avail,disp.wk27_avail,'avail');
-    const chatsTrend29 = disp.wk28_chats!==null&&disp.wk29_chats!==null
-      ? (disp.wk29_chats>disp.wk28_chats?`<span class="trend-up">▲ +${disp.wk29_chats-disp.wk28_chats}</span>`
-        :disp.wk29_chats<disp.wk28_chats?`<span class="trend-down">▼ ${disp.wk29_chats-disp.wk28_chats}</span>`
-        :`<span class="trend-flat">→</span>`) : '—';
-    const ahtTrend29   = trendIcon(disp.wk29_aht,  disp.wk28_aht,  'aht');
-    const csatTrend29  = trendIcon(disp.wk29_csat, disp.wk28_csat, 'csat');
-    const availTrend29 = trendIcon(disp.wk29_avail,disp.wk28_avail,'avail');
-    const chatsTrend30 = disp.wk29_chats!==null&&disp.wk30_chats!==null
-      ? (disp.wk30_chats>disp.wk29_chats?`<span class="trend-up">▲ +${disp.wk30_chats-disp.wk29_chats}</span>`
-        :disp.wk30_chats<disp.wk29_chats?`<span class="trend-down">▼ ${disp.wk30_chats-disp.wk29_chats}</span>`
-        :`<span class="trend-flat">→</span>`) : '—';
-    const ahtTrend30   = trendIcon(disp.wk30_aht,  disp.wk29_aht,  'aht');
-    const csatTrend30  = trendIcon(disp.wk30_csat, disp.wk29_csat, 'csat');
-    const availTrend30 = trendIcon(disp.wk30_avail,disp.wk29_avail,'avail');
-    const chatsTrend31 = disp.wk30_chats!==null&&disp.wk31_chats!==null
-      ? (disp.wk31_chats>disp.wk30_chats?`<span class="trend-up">▲ +${disp.wk31_chats-disp.wk30_chats}</span>`
-        :disp.wk31_chats<disp.wk30_chats?`<span class="trend-down">▼ ${disp.wk31_chats-disp.wk30_chats}</span>`
-        :`<span class="trend-flat">→</span>`) : '—';
-    const ahtTrend31   = trendIcon(disp.wk31_aht,  disp.wk30_aht,  'aht');
-    const csatTrend31  = trendIcon(disp.wk31_csat, disp.wk30_csat, 'csat');
-    const availTrend31 = trendIcon(disp.wk31_avail,disp.wk30_avail,'avail');
-    const chatsTrend37 = disp.wk36_chats!==null&&disp.wk37_chats!==null
-      ? (disp.wk37_chats>disp.wk36_chats?`<span class="trend-up">▲ +${disp.wk37_chats-disp.wk36_chats}</span>`
-        :disp.wk37_chats<disp.wk36_chats?`<span class="trend-down">▼ ${disp.wk37_chats-disp.wk36_chats}</span>`
-        :`<span class="trend-flat">→</span>`) : '—';
-    const ahtTrend37   = trendIcon(disp.wk37_aht,  disp.wk36_aht,  'aht');
-    const csatTrend37  = trendIcon(disp.wk37_csat, disp.wk36_csat, 'csat');
-    const availTrend37 = trendIcon(disp.wk37_avail,disp.wk36_avail,'avail');
-    const chatsTrend38 = disp.wk37_chats!==null&&disp.wk38_chats!==null
-      ? (disp.wk38_chats>disp.wk37_chats?`<span class="trend-up">▲ +${disp.wk38_chats-disp.wk37_chats}</span>`
-        :disp.wk38_chats<disp.wk37_chats?`<span class="trend-down">▼ ${disp.wk38_chats-disp.wk37_chats}</span>`
-        :`<span class="trend-flat">→</span>`) : '—';
-    const ahtTrend38   = trendIcon(disp.wk38_aht,  disp.wk37_aht,  'aht');
-    const csatTrend38  = trendIcon(disp.wk38_csat, disp.wk37_csat, 'csat');
-    const availTrend38 = trendIcon(disp.wk38_avail,disp.wk37_avail,'avail');
-    const chatsTrend39 = disp.wk38_chats!==null&&disp.wk39_chats!==null
-      ? (disp.wk39_chats>disp.wk38_chats?`<span class="trend-up">▲ +${disp.wk39_chats-disp.wk38_chats}</span>`
-        :disp.wk39_chats<disp.wk38_chats?`<span class="trend-down">▼ ${disp.wk39_chats-disp.wk38_chats}</span>`
-        :`<span class="trend-flat">→</span>`) : '—';
-    const ahtTrend39   = trendIcon(disp.wk39_aht,  disp.wk38_aht,  'aht');
-    const csatTrend39  = trendIcon(disp.wk39_csat, disp.wk38_csat, 'csat');
-    const availTrend39 = trendIcon(disp.wk39_avail,disp.wk38_avail,'avail');
-    const chatsTrend40 = disp.wk39_chats!==null&&disp.wk40_chats!==null
-      ? (disp.wk40_chats>disp.wk39_chats?`<span class="trend-up">▲ +${disp.wk40_chats-disp.wk39_chats}</span>`
-        :disp.wk40_chats<disp.wk39_chats?`<span class="trend-down">▼ ${disp.wk40_chats-disp.wk39_chats}</span>`
-        :`<span class="trend-flat">→</span>`) : '—';
-    const ahtTrend40   = trendIcon(disp.wk40_aht,  disp.wk39_aht,  'aht');
-    const csatTrend40  = trendIcon(disp.wk40_csat, disp.wk39_csat, 'csat');
-    const availTrend40 = trendIcon(disp.wk40_avail,disp.wk39_avail,'avail');
-    const chatsTrend41 = disp.wk40_chats!==null&&disp.wk41_chats!==null
-      ? (disp.wk41_chats>disp.wk40_chats?`<span class="trend-up">▲ +${disp.wk41_chats-disp.wk40_chats}</span>`
-        :disp.wk41_chats<disp.wk40_chats?`<span class="trend-down">▼ ${disp.wk41_chats-disp.wk40_chats}</span>`
-        :`<span class="trend-flat">→</span>`) : '—';
-    const ahtTrend41   = trendIcon(disp.wk41_aht,  disp.wk40_aht,  'aht');
-    const csatTrend41  = trendIcon(disp.wk41_csat, disp.wk40_csat, 'csat');
-    const availTrend41 = trendIcon(disp.wk41_avail,disp.wk40_avail,'avail');
-    const chatsTrend42 = disp.wk41_chats!==null&&disp.wk42_chats!==null
-      ? (disp.wk42_chats>disp.wk41_chats?`<span class="trend-up">▲ +${disp.wk42_chats-disp.wk41_chats}</span>`
-        :disp.wk42_chats<disp.wk41_chats?`<span class="trend-down">▼ ${disp.wk42_chats-disp.wk41_chats}</span>`
-        :`<span class="trend-flat">→</span>`) : '—';
-    const ahtTrend42   = trendIcon(disp.wk42_aht,  disp.wk41_aht,  'aht');
-    const csatTrend42  = trendIcon(disp.wk42_csat, disp.wk41_csat, 'csat');
-    const availTrend42 = trendIcon(disp.wk42_avail,disp.wk41_avail,'avail');
-    const chatsTrend43 = disp.wk42_chats!==null&&disp.wk43_chats!==null
-      ? (disp.wk43_chats>disp.wk42_chats?`<span class="trend-up">▲ +${disp.wk43_chats-disp.wk42_chats}</span>`
-        :disp.wk43_chats<disp.wk42_chats?`<span class="trend-down">▼ ${disp.wk43_chats-disp.wk42_chats}</span>`
-        :`<span class="trend-flat">→</span>`) : '—';
-    const ahtTrend43   = trendIcon(disp.wk43_aht,  disp.wk42_aht,  'aht');
-    const csatTrend43  = trendIcon(disp.wk43_csat, disp.wk42_csat, 'csat');
-    const availTrend43 = trendIcon(disp.wk43_avail,disp.wk42_avail,'avail');
-    const chatsTrend44 = disp.wk43_chats!==null&&disp.wk44_chats!==null
-      ? (disp.wk44_chats>disp.wk43_chats?`<span class="trend-up">▲ +${disp.wk44_chats-disp.wk43_chats}</span>`
-        :disp.wk44_chats<disp.wk43_chats?`<span class="trend-down">▼ ${disp.wk44_chats-disp.wk43_chats}</span>`
-        :`<span class="trend-flat">→</span>`) : '—';
-    const ahtTrend44   = trendIcon(disp.wk44_aht,  disp.wk43_aht,  'aht');
-    const csatTrend44  = trendIcon(disp.wk44_csat, disp.wk43_csat, 'csat');
-    const availTrend44 = trendIcon(disp.wk44_avail,disp.wk43_avail,'avail');
-    const chatsTrend45 = disp.wk44_chats!==null&&disp.wk45_chats!==null
-      ? (disp.wk45_chats>disp.wk44_chats?`<span class="trend-up">▲ +${disp.wk45_chats-disp.wk44_chats}</span>`
-        :disp.wk45_chats<disp.wk44_chats?`<span class="trend-down">▼ ${disp.wk45_chats-disp.wk44_chats}</span>`
-        :`<span class="trend-flat">→</span>`) : '—';
-    const ahtTrend45   = trendIcon(disp.wk45_aht,  disp.wk44_aht,  'aht');
-    const csatTrend45  = trendIcon(disp.wk45_csat, disp.wk44_csat, 'csat');
-    const availTrend45 = trendIcon(disp.wk45_avail,disp.wk44_avail,'avail');
-    const chatsTrend46 = disp.wk45_chats!==null&&disp.wk46_chats!==null
-      ? (disp.wk46_chats>disp.wk45_chats?`<span class="trend-up">▲ +${disp.wk46_chats-disp.wk45_chats}</span>`
-        :disp.wk46_chats<disp.wk45_chats?`<span class="trend-down">▼ ${disp.wk46_chats-disp.wk45_chats}</span>`
-        :`<span class="trend-flat">→</span>`) : '—';
-    const ahtTrend46   = trendIcon(disp.wk46_aht,  disp.wk45_aht,  'aht');
-    const csatTrend46  = trendIcon(disp.wk46_csat, disp.wk45_csat, 'csat');
-    const availTrend46 = trendIcon(disp.wk46_avail,disp.wk45_avail,'avail');
-    const chatsTrend47 = disp.wk46_chats!==null&&disp.wk47_chats!==null
-      ? (disp.wk47_chats>disp.wk46_chats?`<span class="trend-up">▲ +${disp.wk47_chats-disp.wk46_chats}</span>`
-        :disp.wk47_chats<disp.wk46_chats?`<span class="trend-down">▼ ${disp.wk47_chats-disp.wk46_chats}</span>`
-        :`<span class="trend-flat">→</span>`) : '—';
-    const ahtTrend47   = trendIcon(disp.wk47_aht,  disp.wk46_aht,  'aht');
-    const csatTrend47  = trendIcon(disp.wk47_csat, disp.wk46_csat, 'csat');
-    const availTrend47 = trendIcon(disp.wk47_avail,disp.wk46_avail,'avail');
-    const chatsTrend48 = disp.wk47_chats!==null&&disp.wk48_chats!==null
-      ? (disp.wk48_chats>disp.wk47_chats?`<span class="trend-up">▲ +${disp.wk48_chats-disp.wk47_chats}</span>`
-        :disp.wk48_chats<disp.wk47_chats?`<span class="trend-down">▼ ${disp.wk48_chats-disp.wk47_chats}</span>`
-        :`<span class="trend-flat">→</span>`) : '—';
-    const ahtTrend48   = trendIcon(disp.wk48_aht,  disp.wk47_aht,  'aht');
-    const csatTrend48  = trendIcon(disp.wk48_csat, disp.wk47_csat, 'csat');
-    const availTrend48 = trendIcon(disp.wk48_avail,disp.wk47_avail,'avail');
-    const chatsTrend49 = disp.wk48_chats!==null&&disp.wk49_chats!==null
-      ? (disp.wk49_chats>disp.wk48_chats?`<span class="trend-up">▲ +${disp.wk49_chats-disp.wk48_chats}</span>`
-        :disp.wk49_chats<disp.wk48_chats?`<span class="trend-down">▼ ${disp.wk49_chats-disp.wk48_chats}</span>`
-        :`<span class="trend-flat">→</span>`) : '—';
-    const ahtTrend49   = trendIcon(disp.wk49_aht,  disp.wk48_aht,  'aht');
-    const csatTrend49  = trendIcon(disp.wk49_csat, disp.wk48_csat, 'csat');
-    const availTrend49 = trendIcon(disp.wk49_avail,disp.wk48_avail,'avail');
-    const chatsTrend32 = disp.wk31_chats!==null&&disp.wk32_chats!==null
-      ? (disp.wk32_chats>disp.wk31_chats?`<span class="trend-up">▲ +${disp.wk32_chats-disp.wk31_chats}</span>`
-        :disp.wk32_chats<disp.wk31_chats?`<span class="trend-down">▼ ${disp.wk32_chats-disp.wk31_chats}</span>`
-        :`<span class="trend-flat">→</span>`) : '—';
-    const ahtTrend32   = trendIcon(disp.wk32_aht,  disp.wk31_aht,  'aht');
-    const csatTrend32  = trendIcon(disp.wk32_csat, disp.wk31_csat, 'csat');
-    const availTrend32 = trendIcon(disp.wk32_avail,disp.wk31_avail,'avail');
-        return`<tr>
-      <td style="position:sticky;left:0;z-index:5;background:var(--surface2);min-width:180px;max-width:220px;word-break:break-word;">
-        <div class="agent-name" style="font-size:12px;">${a.name}${dateFrom&&dateTo?"":newBadge}${dateFrom&&dateTo?"":newBadge18}${dateFrom&&dateTo?"":newBadge19}${dateFrom&&dateTo?"":newBadge20}${dateFrom&&dateTo?"":newBadge21}${dateFrom&&dateTo?"":newBadge22}${dateFrom&&dateTo?"":newBadge23}${dateFrom&&dateTo?"":newBadge24}${dateFrom&&dateTo?"":newBadge25}${dateFrom&&dateTo?"":newBadge26}${dateFrom&&dateTo?"":newBadge27}${dateFrom&&dateTo?"":newBadge28}${dateFrom&&dateTo?"":newBadge29}${dateFrom&&dateTo?"":newBadge30}${dateFrom&&dateTo?"":newBadge31}${dateFrom&&dateTo?"":newBadge32}${dateFrom&&dateTo?"":newBadge33}${dateFrom&&dateTo?"":newBadge34}${dateFrom&&dateTo?"":newBadge35}${dateFrom&&dateTo?"":newBadge36}${dateFrom&&dateTo?"":newBadge37}${dateFrom&&dateTo?"":newBadge38}${dateFrom&&dateTo?"":newBadge39}${dateFrom&&dateTo?"":newBadge40}${dateFrom&&dateTo?"":newBadge41}${dateFrom&&dateTo?"":newBadge42}${dateFrom&&dateTo?"":newBadge43}${dateFrom&&dateTo?"":newBadge44}${dateFrom&&dateTo?"":newBadge45}${dateFrom&&dateTo?"":newBadge46}${dateFrom&&dateTo?"":newBadge47}${dateFrom&&dateTo?"":newBadge48}${dateFrom&&dateTo?"":newBadge49}${goneNote}</div>
-      </td>
-      <td class="col-WK16">${wkCell(disp.wk16_chats,()=>'muted',v=>`${v}`)}</td>
-      <td class="col-WK17">${wkCell(disp.wk17_chats,()=>'muted',v=>`${v}`)}</td>
-      <td class="col-WK18">${wkCell(disp.wk18_chats,()=>'muted',v=>`${v}`)}</td>
-      <td class="col-WK19">${wkCell(disp.wk19_chats,()=>'muted',v=>`${v}`)}</td>
-      <td class="col-WK20">${wkCell(disp.wk20_chats,()=>'muted',v=>`${v}`)}</td>
-      <td class="col-WK21">${wkCell(disp.wk21_chats,()=>'muted',v=>`${v}`)}</td>
-      <td class="col-WK22">${wkCell(disp.wk22_chats,()=>'muted',v=>`${v}`)}</td>
-      <td class="col-WK23">${wkCell(disp.wk23_chats,()=>'muted',v=>`${v}`)}</td>
-      <td class="col-WK24">${wkCell(disp.wk24_chats,()=>'muted',v=>`${v}`)}</td>
-      <td class="col-WK25">${wkCell(disp.wk25_chats,()=>'muted',v=>`${v}`)}</td>
-      <td class="col-WK26">${wkCell(disp.wk26_chats,()=>'muted',v=>`${v}`)}</td>
-      <td class="col-WK27">${wkCell(disp.wk27_chats,()=>'muted',v=>`${v}`)}</td>
-      <td class="col-WK28">${wkCell(disp.wk28_chats,()=>'muted',v=>`${v}`)}</td>
-      <td class="col-WK29">${wkCell(disp.wk29_chats,()=>'muted',v=>`${v}`)}</td>
-      <td class="col-WK30">${wkCell(disp.wk30_chats,()=>'muted',v=>`${v}`)}</td>
-      <td class="col-WK31">${wkCell(disp.wk31_chats,()=>'muted',v=>`${v}`)}</td>
-      <td class="col-WK32">${wkCell(disp.wk32_chats,()=>'muted',v=>`${v}`)}</td>
-      <td class="col-WK33">${wkCell(disp.wk33_chats,()=>'muted',v=>`${v}`)}</td>
-      <td class="col-WK34">${wkCell(disp.wk34_chats,()=>'muted',v=>`${v}`)}</td>
-      <td class="col-WK35">${wkCell(disp.wk35_chats,()=>'muted',v=>`${v}`)}</td>
-      <td class="col-WK36">${wkCell(disp.wk36_chats,()=>'muted',v=>`${v}`)}</td>
-      <td class="col-WK37">${wkCell(disp.wk37_chats,()=>'muted',v=>`${v}`)}</td>
-      <td class="col-WK38">${wkCell(disp.wk38_chats,()=>'muted',v=>`${v}`)}</td>
-      <td class="col-WK39">${wkCell(disp.wk39_chats,()=>'muted',v=>`${v}`)}</td>
-      <td class="col-WK40">${wkCell(disp.wk40_chats,()=>'muted',v=>`${v}`)}</td>
-      <td class="col-WK41">${wkCell(disp.wk41_chats,()=>'muted',v=>`${v}`)}</td>
-      <td class="col-WK42">${wkCell(disp.wk42_chats,()=>'muted',v=>`${v}`)}</td>
-      <td class="col-WK43">${wkCell(disp.wk43_chats,()=>'muted',v=>`${v}`)}</td>
-      <td class="col-WK44">${wkCell(disp.wk44_chats,()=>'muted',v=>`${v}`)}</td>
-      <td class="col-WK45">${wkCell(disp.wk45_chats,()=>'muted',v=>`${v}`)}</td>
-      <td class="col-WK46">${wkCell(disp.wk46_chats,()=>'muted',v=>`${v}`)}</td>
-      <td class="col-WK47">${wkCell(disp.wk47_chats,()=>'muted',v=>`${v}`)}</td>
-      <td class="col-WK48">${wkCell(disp.wk48_chats,()=>'muted',v=>`${v}`)}</td>
-      <td class="col-WK49">${wkCell(disp.wk49_chats,()=>'muted',v=>`${v}`)}</td>
-      <td class="col-WK16">${wkCell(disp.wk16_aht,ahtColor,v=>`${v.toFixed(0)}s`)}</td>
-      <td class="col-WK17">${wkCell(disp.wk17_aht,ahtColor,v=>`${v.toFixed(0)}s`)}</td>
-      <td class="col-WK18">${wkCell(disp.wk18_aht,ahtColor,v=>`${v.toFixed(0)}s`)}</td>
-      <td class="col-WK19">${wkCell(disp.wk19_aht,ahtColor,v=>`${v.toFixed(0)}s`)}</td>
-      <td class="col-WK20">${wkCell(disp.wk20_aht,ahtColor,v=>`${v.toFixed(0)}s`)}</td>
-      <td class="col-WK21">${wkCell(disp.wk21_aht,ahtColor,v=>`${v.toFixed(0)}s`)}</td>
-      <td class="col-WK22">${wkCell(disp.wk22_aht,ahtColor,v=>`${v.toFixed(0)}s`)}</td>
-      <td class="col-WK23">${wkCell(disp.wk23_aht,ahtColor,v=>`${v.toFixed(0)}s`)}</td>
-      <td class="col-WK24">${wkCell(disp.wk24_aht,ahtColor,v=>`${v.toFixed(0)}s`)}</td>
-      <td class="col-WK25">${wkCell(disp.wk25_aht,ahtColor,v=>`${v.toFixed(0)}s`)}</td>
-      <td class="col-WK26">${wkCell(disp.wk26_aht,ahtColor,v=>`${v.toFixed(0)}s`)}</td>
-      <td class="col-WK27">${wkCell(disp.wk27_aht,ahtColor,v=>`${v.toFixed(0)}s`)}</td>
-      <td class="col-WK28">${wkCell(disp.wk28_aht,ahtColor,v=>`${v.toFixed(0)}s`)}</td>
-      <td class="col-WK29">${wkCell(disp.wk29_aht,ahtColor,v=>`${v.toFixed(0)}s`)}</td>
-      <td class="col-WK30">${wkCell(disp.wk30_aht,ahtColor,v=>`${v.toFixed(0)}s`)}</td>
-      <td class="col-WK31">${wkCell(disp.wk31_aht,ahtColor,v=>`${v.toFixed(0)}s`)}</td>
-      <td class="col-WK32">${wkCell(disp.wk32_aht,ahtColor,v=>`${v.toFixed(0)}s`)}</td>
-      <td class="col-WK33">${wkCell(disp.wk33_aht,ahtColor,v=>`${v.toFixed(0)}s`)}</td>
-      <td class="col-WK34">${wkCell(disp.wk34_aht,ahtColor,v=>`${v.toFixed(0)}s`)}</td>
-      <td class="col-WK35">${wkCell(disp.wk35_aht,ahtColor,v=>`${v.toFixed(0)}s`)}</td>
-      <td class="col-WK36">${wkCell(disp.wk36_aht,ahtColor,v=>`${v.toFixed(0)}s`)}</td>
-      <td class="col-WK37">${wkCell(disp.wk37_aht,ahtColor,v=>`${v.toFixed(0)}s`)}</td>
-      <td class="col-WK38">${wkCell(disp.wk38_aht,ahtColor,v=>`${v.toFixed(0)}s`)}</td>
-      <td class="col-WK39">${wkCell(disp.wk39_aht,ahtColor,v=>`${v.toFixed(0)}s`)}</td>
-      <td class="col-WK40">${wkCell(disp.wk40_aht,ahtColor,v=>`${v.toFixed(0)}s`)}</td>
-      <td class="col-WK41">${wkCell(disp.wk41_aht,ahtColor,v=>`${v.toFixed(0)}s`)}</td>
-      <td class="col-WK42">${wkCell(disp.wk42_aht,ahtColor,v=>`${v.toFixed(0)}s`)}</td>
-      <td class="col-WK43">${wkCell(disp.wk43_aht,ahtColor,v=>`${v.toFixed(0)}s`)}</td>
-      <td class="col-WK44">${wkCell(disp.wk44_aht,ahtColor,v=>`${v.toFixed(0)}s`)}</td>
-      <td class="col-WK45">${wkCell(disp.wk45_aht,ahtColor,v=>`${v.toFixed(0)}s`)}</td>
-      <td class="col-WK46">${wkCell(disp.wk46_aht,ahtColor,v=>`${v.toFixed(0)}s`)}</td>
-      <td class="col-WK47">${wkCell(disp.wk47_aht,ahtColor,v=>`${v.toFixed(0)}s`)}</td>
-      <td class="col-WK48">${wkCell(disp.wk48_aht,ahtColor,v=>`${v.toFixed(0)}s`)}</td>
-      <td class="col-WK49">${wkCell(disp.wk49_aht,ahtColor,v=>`${v.toFixed(0)}s`)}</td>
-      <td class="col-WK16">${wkCell(disp.wk16_avail,availColor,v=>fmtAvail(v))}</td>
-      <td class="col-WK17">${wkCell(disp.wk17_avail,availColor,v=>fmtAvail(v))}</td>
-      <td class="col-WK18">${wkCell(disp.wk18_avail,availColor,v=>fmtAvail(v))}</td>
-      <td class="col-WK19">${wkCell(disp.wk19_avail,availColor,v=>fmtAvail(v))}</td>
-      <td class="col-WK20">${wkCell(disp.wk20_avail,availColor,v=>fmtAvail(v))}</td>
-      <td class="col-WK21">${wkCell(disp.wk21_avail,availColor,v=>fmtAvail(v))}</td>
-      <td class="col-WK22">${wkCell(disp.wk22_avail,availColor,v=>fmtAvail(v))}</td>
-      <td class="col-WK23">${wkCell(disp.wk23_avail,availColor,v=>fmtAvail(v))}</td>
-      <td class="col-WK24">${wkCell(disp.wk24_avail,availColor,v=>fmtAvail(v))}</td>
-      <td class="col-WK25">${wkCell(disp.wk25_avail,availColor,v=>fmtAvail(v))}</td>
-      <td class="col-WK26">${wkCell(disp.wk26_avail,availColor,v=>fmtAvail(v))}</td>
-      <td class="col-WK27">${wkCell(disp.wk27_avail,availColor,v=>fmtAvail(v))}</td>
-      <td class="col-WK28">${wkCell(disp.wk28_avail,availColor,v=>fmtAvail(v))}</td>
-      <td class="col-WK29">${wkCell(disp.wk29_avail,availColor,v=>fmtAvail(v))}</td>
-      <td class="col-WK30">${wkCell(disp.wk30_avail,availColor,v=>fmtAvail(v))}</td>
-      <td class="col-WK31">${wkCell(disp.wk31_avail,availColor,v=>fmtAvail(v))}</td>
-      <td class="col-WK32">${wkCell(disp.wk32_avail,availColor,v=>fmtAvail(v))}</td>
-      <td class="col-WK33">${wkCell(disp.wk33_avail,availColor,v=>fmtAvail(v))}</td>
-      <td class="col-WK34">${wkCell(disp.wk34_avail,availColor,v=>fmtAvail(v))}</td>
-      <td class="col-WK35">${wkCell(disp.wk35_avail,availColor,v=>fmtAvail(v))}</td>
-      <td class="col-WK36">${wkCell(disp.wk36_avail,availColor,v=>fmtAvail(v))}</td>
-      <td class="col-WK37">${wkCell(disp.wk37_avail,availColor,v=>fmtAvail(v))}</td>
-      <td class="col-WK38">${wkCell(disp.wk38_avail,availColor,v=>fmtAvail(v))}</td>
-      <td class="col-WK39">${wkCell(disp.wk39_avail,availColor,v=>fmtAvail(v))}</td>
-      <td class="col-WK40">${wkCell(disp.wk40_avail,availColor,v=>fmtAvail(v))}</td>
-      <td class="col-WK41">${wkCell(disp.wk41_avail,availColor,v=>fmtAvail(v))}</td>
-      <td class="col-WK42">${wkCell(disp.wk42_avail,availColor,v=>fmtAvail(v))}</td>
-      <td class="col-WK43">${wkCell(disp.wk43_avail,availColor,v=>fmtAvail(v))}</td>
-      <td class="col-WK44">${wkCell(disp.wk44_avail,availColor,v=>fmtAvail(v))}</td>
-      <td class="col-WK45">${wkCell(disp.wk45_avail,availColor,v=>fmtAvail(v))}</td>
-      <td class="col-WK46">${wkCell(disp.wk46_avail,availColor,v=>fmtAvail(v))}</td>
-      <td class="col-WK47">${wkCell(disp.wk47_avail,availColor,v=>fmtAvail(v))}</td>
-      <td class="col-WK48">${wkCell(disp.wk48_avail,availColor,v=>fmtAvail(v))}</td>
-      <td class="col-WK49">${wkCell(disp.wk49_avail,availColor,v=>fmtAvail(v))}</td>
-      <td class="col-WK16">${wkCell(disp.wk16_csat,csatColor,v=>v.toFixed(3))}</td>
-      <td class="col-WK17">${wkCell(disp.wk17_csat,csatColor,v=>v.toFixed(3))}</td>
-      <td class="col-WK18">${wkCell(disp.wk18_csat,csatColor,v=>v.toFixed(3))}</td>
-      <td class="col-WK19">${wkCell(disp.wk19_csat,csatColor,v=>`${v.toFixed(3)}${wkN('WK19',a.name)}`)}</td>
-      <td class="col-WK20">${wkCell(disp.wk20_csat,csatColor,v=>`${v.toFixed(3)}${wkN('WK20',a.name)}`)}</td>
-      <td class="col-WK21">${wkCell(disp.wk21_csat,csatColor,v=>`${v.toFixed(3)}${wkN('WK21',a.name)}`)}</td>
-      <td class="col-WK22">${wkCell(disp.wk22_csat,csatColor,v=>`${v.toFixed(3)}${wkN('WK22',a.name)}`)}</td>
-      <td class="col-WK23">${wkCell(disp.wk23_csat,csatColor,v=>`${v.toFixed(3)}${wkN('WK23',a.name)}`)}</td>
-      <td class="col-WK24">${wkCell(disp.wk24_csat,csatColor,v=>`${v.toFixed(3)}${wkN('WK24',a.name)}`)}</td>
-      <td class="col-WK25">${wkCell(disp.wk25_csat,csatColor,v=>`${v.toFixed(3)}${wkN('WK25',a.name)}`)}</td>
-      <td class="col-WK26">${wkCell(disp.wk26_csat,csatColor,v=>`${v.toFixed(3)}${wkN('WK26',a.name)}`)}</td>
-      <td class="col-WK27">${wkCell(disp.wk27_csat,csatColor,v=>`${v.toFixed(3)}${wkN('WK27',a.name)}`)}</td>
-      <td class="col-WK28">${wkCell(disp.wk28_csat,csatColor,v=>`${v.toFixed(3)}${wkN('WK28',a.name)}`)}</td>
-      <td class="col-WK29">${wkCell(disp.wk29_csat,csatColor,v=>`${v.toFixed(3)}${wkN('WK29',a.name)}`)}</td>
-      <td class="col-WK30">${wkCell(disp.wk30_csat,csatColor,v=>`${v.toFixed(3)}${wkN('WK30',a.name)}`)}</td>
-      <td class="col-WK31">${wkCell(disp.wk31_csat,csatColor,v=>`${v.toFixed(3)}${wkN('WK31',a.name)}`)}</td>
-      <td class="col-WK32">${wkCell(disp.wk32_csat,csatColor,v=>`${v.toFixed(3)}${wkN('WK32',a.name)}`)}</td>
-      <td class="col-WK33">${wkCell(disp.wk33_csat,csatColor,v=>`${v.toFixed(3)}${wkN('WK33',a.name)}`)}</td>
-      <td class="col-WK34">${wkCell(disp.wk34_csat,csatColor,v=>`${v.toFixed(3)}${wkN('WK34',a.name)}`)}</td>
-      <td class="col-WK35">${wkCell(disp.wk35_csat,csatColor,v=>`${v.toFixed(3)}${wkN('WK35',a.name)}`)}</td>
-      <td class="col-WK36">${wkCell(disp.wk36_csat,csatColor,v=>`${v.toFixed(3)}${wkN('WK36',a.name)}`)}</td>
-      <td class="col-WK37">${wkCell(disp.wk37_csat,csatColor,v=>`${v.toFixed(3)}${wkN('WK37',a.name)}`)}</td>
-      <td class="col-WK38">${wkCell(disp.wk38_csat,csatColor,v=>`${v.toFixed(3)}${wkN('WK38',a.name)}`)}</td>
-      <td class="col-WK39">${wkCell(disp.wk39_csat,csatColor,v=>`${v.toFixed(3)}${wkN('WK39',a.name)}`)}</td>
-      <td class="col-WK40">${wkCell(disp.wk40_csat,csatColor,v=>`${v.toFixed(3)}${wkN('WK40',a.name)}`)}</td>
-      <td class="col-WK41">${wkCell(disp.wk41_csat,csatColor,v=>`${v.toFixed(3)}${wkN('WK41',a.name)}`)}</td>
-      <td class="col-WK42">${wkCell(disp.wk42_csat,csatColor,v=>`${v.toFixed(3)}${wkN('WK42',a.name)}`)}</td>
-      <td class="col-WK43">${wkCell(disp.wk43_csat,csatColor,v=>`${v.toFixed(3)}${wkN('WK43',a.name)}`)}</td>
-      <td class="col-WK44">${wkCell(disp.wk44_csat,csatColor,v=>`${v.toFixed(3)}${wkN('WK44',a.name)}`)}</td>
-      <td class="col-WK45">${wkCell(disp.wk45_csat,csatColor,v=>`${v.toFixed(3)}${wkN('WK45',a.name)}`)}</td>
-      <td class="col-WK46">${wkCell(disp.wk46_csat,csatColor,v=>`${v.toFixed(3)}${wkN('WK46',a.name)}`)}</td>
-      <td class="col-WK47">${wkCell(disp.wk47_csat,csatColor,v=>`${v.toFixed(3)}${wkN('WK47',a.name)}`)}</td>
-      <td class="col-WK48">${wkCell(disp.wk48_csat,csatColor,v=>`${v.toFixed(3)}${wkN('WK48',a.name)}`)}</td>
-      <td class="col-WK49">${wkCell(disp.wk49_csat,csatColor,v=>`${v.toFixed(3)}${wkN('WK49',a.name)}`)}</td>
-      <td class="col-CUSTOM" style="display:none;">${dateFrom&&dateTo?`
-        <div style="font-size:11px;line-height:18px;">
-          ${disp.wk20_chats!==null?`<span style="color:var(--muted);font-size:10px;">Chats</span> <b>${disp.wk20_chats}</b><br>`:'<span style="color:var(--muted)">—</span>'}
-          ${disp.wk20_aht!==null?`<span style="color:var(--muted);font-size:10px;">AHT</span> <b>${disp.wk20_aht.toFixed(0)}s</b><br>`:''}
-          ${disp.wk20_avail!==null?`<span style="color:var(--muted);font-size:10px;">Avail</span> <b>${disp.wk20_avail.toFixed(2)}h</b><br>`:''}
-          ${disp.wk20_csat!==null?`<span style="color:var(--muted);font-size:10px;">CSAT</span> <b>${disp.wk20_csat.toFixed(3)}</b>`:''}
-        </div>`:'—'}</td>
-      <td style="font-size:12px;">
-        Chats ${chatsTrend49} &nbsp; AHT ${ahtTrend49} &nbsp; Avail ${availTrend49} &nbsp; CSAT ${csatTrend49}
-      </td>
-    </tr>`;
+    if(r.avail&&r.avail>0){avS+=r.avail;avN++;}
+  });
+  return{chats,aht:ahtW?ahtS/ahtW:null,csat:csW?csS/csW:null,n:nKnown?n:null,avail:avN?avS/avN:null};
+}
+function wowWeekVal(r,metric){if(!r)return null;if(metric==='chats')return r.chats??null;return r[metric]??null;}
+function wowRows(){
+  const W=wowWeeks(),sel=W.filter(([wk])=>visibleWeeks.has(wk)).map(w=>w[0]);
+  const last=sel[sel.length-1],prev=sel.length>1?sel[sel.length-2]:null;
+  const ag={};
+  W.forEach(([wk,,arr])=>arr.forEach(r=>{
+    const a=ag[r.name]||(ag[r.name]={name:r.name,weeks:{},debut:null});
+    a.weeks[wk]=r;if((r.chats||0)>0&&a.debut===null)a.debut=wk;
+  }));
+  if(dateFrom&&dateTo){
+    const ds=buildDatasetFromDaily(dateFrom,dateTo).filter(a=>a.chats>0).map(a=>({name:a.name,chats:a.chats,aht:a.aht,csat:a.csat,n:a.cr,avail:a.avail,weeks:{},debut:null}));
+    const u=unassignedForRange(dateFrom,dateTo);
+    if(u.chats) ds.push({name:'No Agent',chats:u.chats,aht:null,avail:null,csat:u.cn>0?u.cs/u.cn:null,n:u.cn,weeks:{},debut:null});
+    return{rows:ds,sel:[],last:null,prev:null};
+  }
+  const rows=Object.values(ag).map(a=>{
+    const p=wowAggregate(sel.filter(wk=>a.weeks[wk]).map(wk=>({r:a.weeks[wk],wk,name:a.name})));
+    const L=a.weeks[last],P=prev?a.weeks[prev]:null;
+    const d=m=>{const x=wowWeekVal(L,m),y=wowWeekVal(P,m);return x!=null&&y!=null?x-y:null;};
+    return{...a,...p,d_chats:d('chats'),d_aht:d('aht'),d_avail:d('avail'),d_csat:d('csat')};
+  }).filter(a=>a.chats>0);
+  return{rows,sel,last,prev};
+}
+function wowPass(a){
+  if(a.name==='No Agent')return cmpFilter==='all';
+  const cC=csatColor(a.csat),aC=ahtColor(a.aht);
+  if(cmpFilter==='top')    return cC==='green'&&aC==='green';
+  if(cmpFilter==='low')    return a.chats>=5&&cC==='red'&&aC==='red';
+  if(cmpFilter==='improve')return a.chats>=5&&['red','orange'].some(x=>x===cC||x===aC);
+  return true;
+}
+
+// ── Cells ───────────────────────────────────────────────
+function wowFmtAvail(h){if(!h||h<=0)return'0h 0m';let hr=Math.floor(h),mi=Math.round((h-hr)*60);if(mi===60){hr++;mi=0;}return`${hr}h ${mi}m`;}
+const WOW_FMT={
+  chats:v=>`<span class="wow-num">${v.toLocaleString()}</span>`,
+  aht:v=>mCell(ahtColor(v),Math.round(v)+'s',tierLabel(ahtColor(v))),
+  avail:v=>mCell(availColor(v),wowFmtAvail(v),tierLabel(availColor(v))),
+  csat:(v,n)=>mCell(csatColor(v),v.toFixed(3)+(n!=null?`<span class="wow-n">${n}</span>`:''),tierLabel(csatColor(v))+(n!=null?' · '+n+' surveys':'')),
+};
+function wowCell(m,v,n){return v==null?'<span class="nd">—</span>':WOW_FMT[m](v,n);}
+function wowDelta(m,v){
+  if(v==null)return'<span class="nd">—</span>';
+  const flat={chats:0,aht:10,avail:0.05,csat:0.005}[m];
+  if(Math.abs(v)<=flat&&!(m==='chats'&&v!==0))return'<span class="wow-d flat">→ 0</span>';
+  const up=v>0,good=m==='chats'?null:(m==='aht'?!up:up);
+  const txt=m==='aht'?Math.round(v)+'s':m==='csat'?v.toFixed(3):m==='avail'?v.toFixed(1)+'h':String(v);
+  return`<span class="wow-d ${good===null?'neutral':good?'good':'bad'}">${up?'▲ +':'▼ '}${txt.replace('-','−')}</span>`;
+}
+function wowSpark(vals,dom,wks){
+  const pts=vals.map((v,i)=>[i,v]).filter(p=>p[1]!=null);if(pts.length<2)return'<span class="nd">—</span>';
+  const pv=pts.map(p=>p[1]),mn=Math.min(...pv),mx=Math.max(...pv),mid=(mn+mx)/2;
+  const minSpan={chats:Math.max(20,mx*0.3),aht:240,csat:0.4,avail:2}[wowMetric]||1;
+  const half=Math.max(mx-mn,minSpan)/2,lo=mid-half,hi=mid+half;
+  const w=Math.max(84,vals.length*9),h=26,pad=3,span=(hi-lo)||1;
+  const X=i=>pad+i*(w-2*pad)/Math.max(1,vals.length-1),Y=v=>h-pad-(Math.min(hi,Math.max(lo,v))-lo)/span*(h-2*pad);
+  const segs=[];let cur=[];vals.forEach((v,i)=>{if(v==null){if(cur.length)segs.push(cur);cur=[];}else cur.push(`${X(i).toFixed(1)},${Y(v).toFixed(1)}`);});if(cur.length)segs.push(cur);
+  const fmt=v=>wowMetric==='aht'?Math.round(v)+'s':wowMetric==='csat'?v.toFixed(3):wowMetric==='avail'?wowFmtAvail(v):v.toLocaleString();
+  const lp=pts[pts.length-1];
+  return`<svg class="wow-spark" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}">`
+    +segs.map(sg=>sg.length>1?`<polyline points="${sg.join(' ')}"/>`:'').join('')
+    +`<circle class="end" cx="${X(lp[0]).toFixed(1)}" cy="${Y(lp[1]).toFixed(1)}" r="2.5"/>`
+    +pts.map(([i,v])=>`<circle class="hit" cx="${X(i).toFixed(1)}" cy="${Y(v).toFixed(1)}" r="6"><title>${wks[i]}: ${fmt(v)}</title></circle>`).join('')
+    +`</svg>`;
+}
+function wowName(a,sel){
+  if(a.name==='No Agent')return'<span class="wow-name muted">No Agent <span class="wow-tag">unassigned</span></span>';
+  const isNew=a.debut&&sel.includes(a.debut)&&a.debut!==wowWeekList()[0];
+  return`<span class="wow-name" title="${a.name}">${a.name}</span>${isNew?`<span class="wow-tag new">NEW ${a.debut}</span>`:''}`;
+}
+function wowTh(label,field,extra=''){
+  const on=wowSort.field===field;
+  return`<th class="${extra}" onclick="sortCompare('${field}')">${label}<span class="si">${on?(wowSort.dir>0?'↑':'↓'):'↕'}</span></th>`;
+}
+
+// ── Render ──────────────────────────────────────────────
+function renderCompare(){
+  const q=(document.getElementById('searchCompare')?.value||'').trim().toLowerCase();
+  const dateMode=!!(dateFrom&&dateTo),metric=dateMode?'summary':wowMetric;
+  const{rows,sel,last,prev}=wowRows();
+  let data=rows.filter(a=>(!q||a.name.toLowerCase().includes(q))&&wowPass(a));
+  const val=a=>{const f=wowSort.field;
+    if(f==='name')return a.name;
+    if(f==='period')return a[metric];
+    if(f==='delta')return a['d_'+metric];
+    if(f.startsWith('w:'))return wowWeekVal(a.weeks[f.slice(2)],metric);
+    return a[f];};
+  data.sort((x,y)=>{
+    if(x.name==='No Agent')return 1;if(y.name==='No Agent')return -1;
+    const a=val(x),b=val(y);
+    if(typeof a==='string')return a.localeCompare(b)*wowSort.dir;
+    if(a==null&&b==null)return 0;if(a==null)return 1;if(b==null)return -1;
+    return(a-b)*wowSort.dir;});
+  const head=document.getElementById('headCompare'),body=document.getElementById('bodyCompare'),empty=document.getElementById('emptyCompare');
+  const dLabel=prev?`${last} vs ${prev}`:'';
+  const MN={chats:'Chats',aht:'AHT',avail:'Avail',csat:'CSAT'};
+  let th=wowTh('Agent','name','wow-agent');
+  if(metric==='summary'){
+    th+=wowTh('Chats','chats','r')+wowTh('AHT','aht')+wowTh('Avail','avail')+wowTh('CSAT','csat');
+    if(prev) th+=`<th class="wow-gap"></th>`+['chats','aht','avail','csat'].map(m=>wowTh('Δ '+MN[m],'d_'+m)).join('');
+  }else{
+    th+=sel.map(wk=>`<th class="col-${wk} wow-wk ${metric==='chats'?'r':''}" onclick="sortCompare('w:${wk}')">${wk}<span class="si">${wowSort.field==='w:'+wk?(wowSort.dir>0?'↑':'↓'):'↕'}</span><small>${wowWeekStart(wk)}</small></th>`).join('');
+    th+=`<th class="wow-gap"></th>`+wowTh(sel.length>1?'Period':MN[metric],'period',metric==='chats'?'r':'')
+      +(prev?wowTh('Δ','delta'):'')+(sel.length>1?'<th>Trend</th>':'');
+  }
+  head.innerHTML=`<tr>${th}</tr>`;
+  // meta line
+  const agents=data.filter(a=>a.name!=='No Agent').length;
+  const legend={summary:'',chats:'',
+    csat:'CSAT tiers: Great ≥4.8 · Good 4.5–4.79 · NI 4.0–4.49 · Critical <4.0',
+    aht:'AHT tiers: Great ≤1020s · Good ≤1320s · NI ≤1500s · Critical >1500s',
+    avail:'Availability tiers: Great ≥7.5h · Good ≥6.5h · NI ≥4h · Critical <4h'}[metric];
+  document.getElementById('wowCount').textContent=`${agents} agent${agents===1?'':'s'} with chats`
+    +(dateMode?' in the custom date range':' in the selected weeks')
+    +(prev&&metric==='summary'?` · Δ = ${dLabel}`:'')+(cmpFilter!=='all'?' · filter judged on the selected period':'');
+  document.getElementById('wowLegend').textContent=legend;
+  if(!data.length){body.innerHTML='';empty.style.display='block';return;}
+  empty.style.display='none';
+  const dom=null;
+  body.innerHTML=data.map(a=>{
+    let tds=`<td class="wow-agent"><div class="wow-ai">${wowName(a,sel)}</div></td>`;
+    if(metric==='summary'){
+      tds+=`<td class="r">${wowCell('chats',a.chats)}</td><td>${wowCell('aht',a.aht)}</td><td>${wowCell('avail',a.avail)}</td><td>${wowCell('csat',a.csat,a.n)}</td>`;
+      if(prev) tds+=`<td class="wow-gap"></td>`+['chats','aht','avail','csat'].map(m=>`<td>${wowDelta(m,a['d_'+m])}</td>`).join('');
+    }else{
+      const vals=sel.map(wk=>wowWeekVal(a.weeks[wk],metric));
+      tds+=sel.map((wk,i)=>{const r=a.weeks[wk];const n=metric==='csat'&&r?(r.cr??(weekSurveyCounts[wk]&&weekSurveyCounts[wk][a.name])):null;
+        return`<td class="col-${wk} ${metric==='chats'?'r':''}">${wowCell(metric,vals[i],n)}</td>`;}).join('');
+      tds+=`<td class="wow-gap"></td><td class="wow-period ${metric==='chats'?'r':''}">${wowCell(metric,a[metric],metric==='csat'?a.n:null)}</td>`
+        +(prev?`<td>${wowDelta(metric,a['d_'+metric])}</td>`:'')
+        +(sel.length>1?`<td>${a.name==='No Agent'?'':wowSpark(vals,dom,sel)}</td>`:'');
+    }
+    return`<tr class="${a.name==='No Agent'?'wow-unassigned':''}">${tds}</tr>`;
   }).join('');
   applyColumnVisibility();
 }
@@ -6625,6 +6134,8 @@ function onTabClick(tab){switchTab(tab);}
 // ═══════════════════════════════════════════════════════
 // INIT
 // ═══════════════════════════════════════════════════════
+// WOW opens on the last 8 weeks (all history one click away)
+setVisibleWeeksSilently(wowWeekList().slice(-8)); syncWeekRangeUI();
 renderToday();
 // Refresh KPIs for whichever tab is active on load
 (function(){

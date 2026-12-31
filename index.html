@@ -244,18 +244,18 @@
       <div class="header-sub">Chat Operations</div>
     </div>
   </div>
-  <div class="day-badge">Monday · 28 Dec 2026</div>
+  <div class="day-badge">Wednesday · 30 Dec 2026</div>
 </div>
 
 <div class="kpi-bar" id="kpiBar"></div>
 
 <div class="distrib-section">
-  <div class="distrib-title" id="distribTitle">📊 Team Health — Tier Distribution (Yesterday · 28 Dec · Overall)</div>
+  <div class="distrib-title" id="distribTitle">📊 Team Health — Tier Distribution (Yesterday · 30 Dec · Overall)</div>
   <div class="distrib-grid" id="distribGrid"></div>
 </div>
 
 <div class="tabs-nav">
-  <button class="tab-btn active" onclick="switchTab('today')">Yesterday · 28 Dec</button>
+  <button class="tab-btn active" onclick="switchTab('today')">Yesterday · 30 Dec</button>
   <button class="tab-btn" onclick="switchTab('wtd')">Last Two Weeks &amp; Last Month</button>
   <button class="tab-btn" onclick="switchTab('compare')">WOW Review (WK10–WK52)</button>
 </div>
@@ -560,135 +560,122 @@
 
 <script>
 // ═══════════════════════════════════════════════════════
-// YESTERDAY DATA — Monday 28 Dec 2026 · SOURCE: JL system (BigQuery justlifebi.dm.freshchat + dm.freshchat_agent_daily, read 29 Dec 2026)
+// YESTERDAY DATA — Wednesday 30 Dec 2026 · SOURCE: JL system (BigQuery justlifebi.dm.freshchat + dm.freshchat_agent_daily, read 31 Dec 2026)
 // Per-agent rows rebuilt with the Customer Support Performance Summary (Power BI) rules: report chats = resolved, report groups, vendor TP/Raya/JL,
-// UTC day of creation 28 Dec; agent filter = agent-day with resolved_chats > 0 AND online_min >= 30. chats = Total Volume, AHT = AVG(fc_handle_time_seconds > 0),
+// UTC day of creation 30 Dec; agent filter = agent-day with resolved_chats > 0 AND online_min >= 30. chats = Total Volume, AHT = AVG(fc_handle_time_seconds > 0),
 // CSAT = rating-weighted, 0-scores excluded. avail = ROUND(active_min/60, 1) (= Power BI Avg Avail Hrs.).
-// 1,401 chats total (UAE 897, KSA 121, Contract 383) = dm.freshchat chats agent-assigned 28 Dec (created day for 31 chats never agent-assigned).
-// Per-agent rows sum to 1,368; 33 chats are in the totals only: 32 with no resolving agent (Contract 31, UAE 1; all created 18:33 to 21:17; unrated)
-// and 1 UAE chat by Kholoud Alaa Abdelaal Ahmed (created 27 Dec, agent-assigned 28 Dec; unrated).
-// CSAT 4.660 (n=206). AHT 1461s (7 Contract chats with negative handle time counted as chats, excluded from AHT). 43 agents.
-// Two queues: Asmaa Elsayed (UAE 20 · KSA 14 · Contract 14), Mohamed Hassan Hussein Abdelhafeez (UAE 31 · KSA 10), Hossam Ahmed Hassan Ibrahim (UAE 27 · KSA 10), Mennatullah Mohamed Saad (UAE 24 · Contract 6), Sandra Nagy William Gayed (UAE 19 · Contract 3), Rowida Sabry khalifa Abdelhamid (UAE 11 · Contract 2), Ali Ashraf (UAE 7 · Contract 2), Taha Mohamed (UAE 7 · Contract 1), Osama Mahmoud (Contract 3 · UAE 2), Israa Adel Radwan Othman (KSA 2 · UAE 1).
-// No availability: Osama Mahmoud (5), Israa Adel Radwan Othman (3), AbdelRahman Eldosouky (1) (no agent-day active minutes).
-// Aliases used (Freshchat name → dashboard name): TP Azab (Abdelrahman Hesham Hassan Azab), Peter Simon Nabil (Peter Nabil), TP Elnagy (Reham Elnagy).
+// 1,450 chats total (UAE 1,027, KSA 145, Contract 278) = dm.freshchat chats agent-assigned 30 Dec (created day for 3 chats never agent-assigned).
+// Per-agent rows sum to 1,444; 6 chats are in the totals only: 3 UAE with no resolving agent, 1 UAE by Kerolos Ezzat Rizk Youssef (24 online minutes, below the 30-minute filter),
+// 1 KSA by Mohamed Tagelser Sayed and 1 Contract by Shaimaa Magdy Afifi Tolba (both created 29 Dec, agent-assigned 30 Dec). All 6 unrated.
+// CSAT 4.671 (n=255). AHT 1414s (1 UAE chat with a negative handle time counted as a chat, excluded from AHT). 39 agents.
+// Two queues: Hossam Ahmed Hassan Ibrahim (UAE 59 · KSA 15), Basma Ali (UAE 29 · Contract 22), Alhan Essam (Contract 30 · UAE 2), Asmaa Elsayed (UAE 25 · Contract 1), AbdelRahman Eldosouky (UAE 1 · Contract 1), Sayed Abuelnour Younis (UAE 1 · Contract 1).
+// No availability: Israa Adel Radwan Othman (13), AbdelRahman Eldosouky (2), Sayed Abuelnour Younis (2), Mohamed Awad (1).
+// Aliases used (Freshchat name → dashboard name): TP Abdelrahman (Abdelrahman Magdy), Mohamed Awad (Mohamed Essam Ahmed Awad).
 // avail uses exact-decimal rounding of active_min/60 (as the earlier Yesterday builds).
 // ═══════════════════════════════════════════════════════
 
 
 const todayData = [
-  { name:"Sohaila Khaled Fouad Abdelhamid", chats:59, aht:1102.0, avail:6.7, csat:4.765, cr:17 },
-  { name:"Mohamed Hossam Anwar Abdelaziz Mostafa", chats:55, aht:1609.9, avail:6.9, csat:4.2, cr:5 },
-  { name:"Basma Ali", chats:49, aht:824.4, avail:8.0, csat:5.0, cr:6 },
-  { name:"Asmaa Elsayed", chats:48, aht:719.7, avail:2.4, csat:4.0, cr:4 },
-  { name:"Hagar Reda Ahmed Ahmed", chats:48, aht:2018.1, avail:7.8, csat:4.857, cr:7 },
-  { name:"Mohamed Abdelrashid Hassan Abdullah", chats:47, aht:1627.9, avail:7.2, csat:4.833, cr:6 },
-  { name:"Malak Khaled Mohamed Abdelgawad", chats:46, aht:1459.0, avail:8.0, csat:4.583, cr:12 },
-  { name:"Rahma Ashraf Sayed Hamed Abdo", chats:46, aht:1597.5, avail:8.1, csat:5.0, cr:5 },
-  { name:"Rana Walid Ahmed Abdelkhalek", chats:45, aht:1676.6, avail:6.3, csat:5.0, cr:5 },
-  { name:"Jasmine George Aziz", chats:44, aht:1109.2, avail:6.1, csat:5.0, cr:11 },
-  { name:"Malak Mahmoud Hamdy Fahmy", chats:44, aht:1346.9, avail:4.8, csat:3.667, cr:3 },
-  { name:"Wafaa Hassan", chats:43, aht:1132.0, avail:6.9, csat:4.923, cr:13 },
-  { name:"Habiba Shaaban", chats:42, aht:957.8, avail:8.0, csat:4.667, cr:12 },
-  { name:"Mohamed Hassan Hussein Abdelhafeez", chats:41, aht:1248.0, avail:6.8, csat:5.0, cr:6 },
-  { name:"Mariam Sayed", chats:39, aht:1482.7, avail:6.7, csat:4.2, cr:5 },
-  { name:"Dina Abdelhady Abdelsalam Tayel", chats:38, aht:2024.3, avail:7.7, csat:4.5, cr:8 },
-  { name:"Malak Mohamed Abbas Kareh Nasr", chats:38, aht:1747.1, avail:7.7, csat:5.0, cr:4 },
-  { name:"Youssef Mohamed Saeed Ali Abdelrahman", chats:38, aht:1441.9, avail:6.0, csat:3.0, cr:2 },
-  { name:"Alaa Abdelrahman Mahmoud Zidan Khalafallah", chats:37, aht:1385.2, avail:6.2, csat:4.2, cr:5 },
-  { name:"Hossam Ahmed Hassan Ibrahim", chats:37, aht:1309.7, avail:6.8, csat:5.0, cr:7 },
-  { name:"Nourhan Hamed", chats:37, aht:1645.8, avail:7.4, csat:5.0, cr:3 },
-  { name:"Toqa Sayed Mohamed", chats:37, aht:1316.8, avail:7.0, csat:5.0, cr:6 },
-  { name:"Shorouk Khalifa", chats:36, aht:1985.5, avail:6.5, csat:4.0, cr:4 },
-  { name:"Nada Ahmed Kamel Mohamed", chats:35, aht:1921.6, avail:6.2, csat:5.0, cr:6 },
-  { name:"Peter Simon Nabil", chats:32, aht:1493.3, avail:6.3, csat:3.778, cr:9 },
-  { name:"Mariam Gamal Ali Madiyh", chats:31, aht:2434.4, avail:6.9, csat:3.0, cr:2 },
-  { name:"Mariam Elazab", chats:30, aht:1502.1, avail:7.4, csat:5.0, cr:2 },
-  { name:"Mennatullah Mohamed Saad", chats:30, aht:1315.4, avail:2.0, csat:5.0, cr:3 },
-  { name:"TP Elnagy", chats:30, aht:1248.2, avail:6.8, csat:5.0, cr:4 },
-  { name:"Mohab Hany Mohamed Sabry Selim Mahmoud", chats:28, aht:1461.3, avail:6.5, csat:5.0, cr:5 },
-  { name:"Shaimaa Magdy Afifi Tolba", chats:26, aht:1642.9, avail:6.0, csat:5.0, cr:5 },
-  { name:"Sandra Nagy William Gayed", chats:22, aht:1426.6, avail:1.9, csat:5.0, cr:1 },
-  { name:"Kholoud Alaa Abdelaal Ahmed", chats:19, aht:1309.7, avail:4.4, csat:null, cr:0 },
-  { name:"Ahmed Ashery Desouky Abdelaziz", chats:18, aht:2706.9, avail:6.2, csat:5.0, cr:2 },
-  { name:"Fatma Mohamed Abdelfadil Mostafa", chats:16, aht:1531.2, avail:2.5, csat:5.0, cr:2 },
-  { name:"Rowida Sabry khalifa Abdelhamid", chats:13, aht:1070.1, avail:1.3, csat:4.5, cr:2 },
-  { name:"TP Azab", chats:11, aht:1106.8, avail:4.6, csat:5.0, cr:2 },
-  { name:"Ali Ashraf", chats:9, aht:1462.6, avail:0.9, csat:5.0, cr:1 },
-  { name:"Taha Mohamed", chats:8, aht:1175.6, avail:0.3, csat:1.0, cr:1 },
-  { name:"Mohamed Hassan Mohamed Hassan", chats:7, aht:1887.7, avail:1.3, csat:null, cr:0 },
-  { name:"Osama Mahmoud", chats:5, aht:767.4, avail:null, csat:5.0, cr:1 },
-  { name:"Israa Adel Radwan Othman", chats:3, aht:642.7, avail:null, csat:4.0, cr:2 },
-  { name:"AbdelRahman Eldosouky", chats:1, aht:1912.0, avail:null, csat:null, cr:0 }
+  { name:"Hossam Ahmed Hassan Ibrahim", chats:74, aht:1214.1, avail:12.3, csat:4.6, cr:10 },
+  { name:"Sohaila Khaled Fouad Abdelhamid", chats:72, aht:1142.8, avail:7.2, csat:4.381, cr:21 },
+  { name:"Arwa Hesham Ibrahim", chats:63, aht:1372.8, avail:7.8, csat:4.2, cr:5 },
+  { name:"Rawan Khaled Ibrahim Abdelfattah Ibrahim", chats:58, aht:1326.7, avail:7.7, csat:4.875, cr:8 },
+  { name:"Rana Mohamed", chats:56, aht:1187.1, avail:7.1, csat:3.857, cr:7 },
+  { name:"Basma Ali", chats:51, aht:1017.8, avail:7.5, csat:5.0, cr:10 },
+  { name:"Mohamed Amin Hamdy", chats:51, aht:1326.3, avail:6.8, csat:4.778, cr:9 },
+  { name:"Nada Saber Abdelkhalek Hussein Mohamed", chats:51, aht:1345.1, avail:7.1, csat:5.0, cr:6 },
+  { name:"Mariam Shady Abdelsalam Zaki Elfadaly", chats:48, aht:1981.8, avail:8.1, csat:5.0, cr:6 },
+  { name:"Rana Walid Ahmed Abdelkhalek", chats:48, aht:1412.1, avail:7.1, csat:5.0, cr:6 },
+  { name:"Jasmine George Aziz", chats:47, aht:1317.7, avail:7.3, csat:4.0, cr:8 },
+  { name:"Habiba Shaaban", chats:46, aht:824.3, avail:8.7, csat:4.917, cr:12 },
+  { name:"Malak Khaled Mohamed Abdelgawad", chats:45, aht:1788.7, avail:7.0, csat:5.0, cr:4 },
+  { name:"Hagar Reda Ahmed Ahmed", chats:43, aht:1421.3, avail:6.5, csat:4.5, cr:8 },
+  { name:"Ahlam Saeed", chats:42, aht:779.8, avail:7.9, csat:4.909, cr:11 },
+  { name:"Mohamed Tagelser Sayed", chats:41, aht:897.3, avail:7.1, csat:4.5, cr:16 },
+  { name:"Alaa Abdelrahman Mahmoud Zidan Khalafallah", chats:38, aht:1257.4, avail:6.5, csat:4.167, cr:6 },
+  { name:"Moaz Adel Mortada Abdelgalil", chats:38, aht:1814.9, avail:7.0, csat:4.889, cr:9 },
+  { name:"Shorouk Khalifa", chats:37, aht:2086.5, avail:6.3, csat:3.667, cr:6 },
+  { name:"Mariam Sayed", chats:36, aht:1515.9, avail:7.3, csat:5.0, cr:3 },
+  { name:"Mazen Marwan Saad Abdelfattah Elsamouly", chats:36, aht:1385.0, avail:5.8, csat:5.0, cr:2 },
+  { name:"Sonia Mohamed Fathy Mohamed Badawy", chats:36, aht:1121.9, avail:6.2, csat:5.0, cr:6 },
+  { name:"Nourhan Hamed", chats:35, aht:1867.0, avail:8.4, csat:4.875, cr:8 },
+  { name:"Shaimaa Magdy Afifi Tolba", chats:35, aht:1267.3, avail:6.2, csat:5.0, cr:3 },
+  { name:"TP Abdelrahman", chats:35, aht:1102.2, avail:7.3, csat:4.909, cr:11 },
+  { name:"Ahmed Ashery Desouky Abdelaziz", chats:33, aht:1946.3, avail:6.6, csat:5.0, cr:4 },
+  { name:"Alhan Essam", chats:32, aht:1326.7, avail:7.0, csat:5.0, cr:5 },
+  { name:"Mohamed Abdelrashid Hassan Abdullah", chats:29, aht:1995.9, avail:5.2, csat:4.583, cr:12 },
+  { name:"Toqa Sayed Mohamed", chats:29, aht:1588.8, avail:6.7, csat:5.0, cr:6 },
+  { name:"Kholoud Khaled Abuelgheit Ibrahim", chats:28, aht:2708.2, avail:6.9, csat:5.0, cr:2 },
+  { name:"Youssef Mohamed Saeed Ali Abdelrahman", chats:27, aht:1610.9, avail:6.6, csat:4.8, cr:5 },
+  { name:"Asmaa Elsayed", chats:26, aht:506.9, avail:0.4, csat:3.667, cr:3 },
+  { name:"Fouad Saber", chats:25, aht:1878.8, avail:5.4, csat:4.2, cr:5 },
+  { name:"Seif eldin Bakr Abdelrahman Sayed", chats:23, aht:2218.3, avail:6.3, csat:5.0, cr:7 },
+  { name:"Israa Adel Radwan Othman", chats:13, aht:699.8, avail:null, csat:5.0, cr:5 },
+  { name:"Jana Ahmed Tohamy Abdelfattah", chats:12, aht:2381.3, avail:3.2, csat:null, cr:0 },
+  { name:"AbdelRahman Eldosouky", chats:2, aht:2452.5, avail:null, csat:null, cr:0 },
+  { name:"Sayed Abuelnour Younis", chats:2, aht:3194.5, avail:null, csat:null, cr:0 },
+  { name:"Mohamed Awad", chats:1, aht:1033.0, avail:null, csat:null, cr:0 }
 ];
 
 const todayUAE = [
-  { name:"Sohaila Khaled Fouad Abdelhamid", chats:59, aht:1102.0, avail:6.7, csat:4.765, cr:17 },
-  { name:"Mohamed Hossam Anwar Abdelaziz Mostafa", chats:55, aht:1609.9, avail:6.9, csat:4.2, cr:5 },
-  { name:"Hagar Reda Ahmed Ahmed", chats:48, aht:2018.1, avail:7.8, csat:4.857, cr:7 },
-  { name:"Mohamed Abdelrashid Hassan Abdullah", chats:47, aht:1627.9, avail:7.2, csat:4.833, cr:6 },
-  { name:"Malak Khaled Mohamed Abdelgawad", chats:46, aht:1459.0, avail:8.0, csat:4.583, cr:12 },
-  { name:"Rahma Ashraf Sayed Hamed Abdo", chats:46, aht:1597.5, avail:8.1, csat:5.0, cr:5 },
-  { name:"Rana Walid Ahmed Abdelkhalek", chats:45, aht:1676.6, avail:6.3, csat:5.0, cr:5 },
-  { name:"Jasmine George Aziz", chats:44, aht:1109.2, avail:6.1, csat:5.0, cr:11 },
-  { name:"Mariam Sayed", chats:39, aht:1482.7, avail:6.7, csat:4.2, cr:5 },
-  { name:"Dina Abdelhady Abdelsalam Tayel", chats:38, aht:2024.3, avail:7.7, csat:4.5, cr:8 },
-  { name:"Alaa Abdelrahman Mahmoud Zidan Khalafallah", chats:37, aht:1385.2, avail:6.2, csat:4.2, cr:5 },
-  { name:"Nourhan Hamed", chats:37, aht:1645.8, avail:7.4, csat:5.0, cr:3 },
-  { name:"Shorouk Khalifa", chats:36, aht:1985.5, avail:6.5, csat:4.0, cr:4 },
-  { name:"Nada Ahmed Kamel Mohamed", chats:35, aht:1921.6, avail:6.2, csat:5.0, cr:6 },
-  { name:"Peter Simon Nabil", chats:32, aht:1493.3, avail:6.3, csat:3.778, cr:9 },
-  { name:"Mariam Gamal Ali Madiyh", chats:31, aht:2434.4, avail:6.9, csat:3.0, cr:2 },
-  { name:"Mohamed Hassan Hussein Abdelhafeez", chats:31, aht:1327.5, avail:6.8, csat:5.0, cr:4 },
-  { name:"Hossam Ahmed Hassan Ibrahim", chats:27, aht:1179.5, avail:6.8, csat:5.0, cr:4 },
-  { name:"Mennatullah Mohamed Saad", chats:24, aht:1146.8, avail:2.0, csat:5.0, cr:2 },
-  { name:"Asmaa Elsayed", chats:20, aht:703.4, avail:2.4, csat:1.0, cr:1 },
-  { name:"Kholoud Alaa Abdelaal Ahmed", chats:19, aht:1309.7, avail:4.4, csat:null, cr:0 },
-  { name:"Sandra Nagy William Gayed", chats:19, aht:1357.9, avail:1.9, csat:5.0, cr:1 },
-  { name:"Ahmed Ashery Desouky Abdelaziz", chats:18, aht:2706.9, avail:6.2, csat:5.0, cr:2 },
-  { name:"Fatma Mohamed Abdelfadil Mostafa", chats:16, aht:1531.2, avail:2.5, csat:5.0, cr:2 },
-  { name:"Rowida Sabry khalifa Abdelhamid", chats:11, aht:1122.2, avail:1.3, csat:4.5, cr:2 },
-  { name:"TP Azab", chats:11, aht:1106.8, avail:4.6, csat:5.0, cr:2 },
-  { name:"Ali Ashraf", chats:7, aht:1194.3, avail:0.9, csat:5.0, cr:1 },
-  { name:"Mohamed Hassan Mohamed Hassan", chats:7, aht:1887.7, avail:1.3, csat:null, cr:0 },
-  { name:"Taha Mohamed", chats:7, aht:883.1, avail:0.3, csat:null, cr:0 },
-  { name:"Osama Mahmoud", chats:2, aht:731.0, avail:null, csat:null, cr:0 },
-  { name:"Israa Adel Radwan Othman", chats:1, aht:265.0, avail:null, csat:null, cr:0 }
+  { name:"Sohaila Khaled Fouad Abdelhamid", chats:72, aht:1142.8, avail:7.2, csat:4.381, cr:21 },
+  { name:"Arwa Hesham Ibrahim", chats:63, aht:1372.8, avail:7.8, csat:4.2, cr:5 },
+  { name:"Hossam Ahmed Hassan Ibrahim", chats:59, aht:1171.7, avail:12.3, csat:4.429, cr:7 },
+  { name:"Rawan Khaled Ibrahim Abdelfattah Ibrahim", chats:58, aht:1326.7, avail:7.7, csat:4.875, cr:8 },
+  { name:"Rana Mohamed", chats:56, aht:1187.1, avail:7.1, csat:3.857, cr:7 },
+  { name:"Mohamed Amin Hamdy", chats:51, aht:1326.3, avail:6.8, csat:4.778, cr:9 },
+  { name:"Nada Saber Abdelkhalek Hussein Mohamed", chats:51, aht:1345.1, avail:7.1, csat:5.0, cr:6 },
+  { name:"Mariam Shady Abdelsalam Zaki Elfadaly", chats:48, aht:1981.8, avail:8.1, csat:5.0, cr:6 },
+  { name:"Rana Walid Ahmed Abdelkhalek", chats:48, aht:1412.1, avail:7.1, csat:5.0, cr:6 },
+  { name:"Jasmine George Aziz", chats:47, aht:1317.7, avail:7.3, csat:4.0, cr:8 },
+  { name:"Malak Khaled Mohamed Abdelgawad", chats:45, aht:1788.7, avail:7.0, csat:5.0, cr:4 },
+  { name:"Hagar Reda Ahmed Ahmed", chats:43, aht:1421.3, avail:6.5, csat:4.5, cr:8 },
+  { name:"Alaa Abdelrahman Mahmoud Zidan Khalafallah", chats:38, aht:1257.4, avail:6.5, csat:4.167, cr:6 },
+  { name:"Moaz Adel Mortada Abdelgalil", chats:38, aht:1814.9, avail:7.0, csat:4.889, cr:9 },
+  { name:"Shorouk Khalifa", chats:37, aht:2086.5, avail:6.3, csat:3.667, cr:6 },
+  { name:"Mariam Sayed", chats:36, aht:1515.9, avail:7.3, csat:5.0, cr:3 },
+  { name:"Mazen Marwan Saad Abdelfattah Elsamouly", chats:36, aht:1385.0, avail:5.8, csat:5.0, cr:2 },
+  { name:"Nourhan Hamed", chats:35, aht:1867.0, avail:8.4, csat:4.875, cr:8 },
+  { name:"Ahmed Ashery Desouky Abdelaziz", chats:33, aht:1946.3, avail:6.6, csat:5.0, cr:4 },
+  { name:"Basma Ali", chats:29, aht:1117.2, avail:7.5, csat:5.0, cr:4 },
+  { name:"Mohamed Abdelrashid Hassan Abdullah", chats:29, aht:1995.9, avail:5.2, csat:4.583, cr:12 },
+  { name:"Kholoud Khaled Abuelgheit Ibrahim", chats:28, aht:2708.2, avail:6.9, csat:5.0, cr:2 },
+  { name:"Asmaa Elsayed", chats:25, aht:483.8, avail:0.4, csat:3.667, cr:3 },
+  { name:"Israa Adel Radwan Othman", chats:13, aht:699.8, avail:null, csat:5.0, cr:5 },
+  { name:"Alhan Essam", chats:2, aht:865.5, avail:7.0, csat:null, cr:0 },
+  { name:"AbdelRahman Eldosouky", chats:1, aht:1272.0, avail:null, csat:null, cr:0 },
+  { name:"Mohamed Awad", chats:1, aht:1033.0, avail:null, csat:null, cr:0 },
+  { name:"Sayed Abuelnour Younis", chats:1, aht:912.0, avail:null, csat:null, cr:0 }
 ];
 
 const todayKSA = [
-  { name:"Wafaa Hassan", chats:43, aht:1132.0, avail:6.9, csat:4.923, cr:13 },
-  { name:"Habiba Shaaban", chats:42, aht:957.8, avail:8.0, csat:4.667, cr:12 },
-  { name:"Asmaa Elsayed", chats:14, aht:533.1, avail:2.4, csat:5.0, cr:1 },
-  { name:"Hossam Ahmed Hassan Ibrahim", chats:10, aht:1661.3, avail:6.8, csat:5.0, cr:3 },
-  { name:"Mohamed Hassan Hussein Abdelhafeez", chats:10, aht:1001.7, avail:6.8, csat:5.0, cr:2 },
-  { name:"Israa Adel Radwan Othman", chats:2, aht:831.5, avail:null, csat:4.0, cr:2 }
+  { name:"Habiba Shaaban", chats:46, aht:824.3, avail:8.7, csat:4.917, cr:12 },
+  { name:"Ahlam Saeed", chats:42, aht:779.8, avail:7.9, csat:4.909, cr:11 },
+  { name:"Mohamed Tagelser Sayed", chats:41, aht:897.3, avail:7.1, csat:4.5, cr:16 },
+  { name:"Hossam Ahmed Hassan Ibrahim", chats:15, aht:1380.9, avail:12.3, csat:5.0, cr:3 }
 ];
 
 const todayContract = [
-  { name:"Basma Ali", chats:49, aht:824.4, avail:8.0, csat:5.0, cr:6 },
-  { name:"Malak Mahmoud Hamdy Fahmy", chats:44, aht:1346.9, avail:4.8, csat:3.667, cr:3 },
-  { name:"Malak Mohamed Abbas Kareh Nasr", chats:38, aht:1747.1, avail:7.7, csat:5.0, cr:4 },
-  { name:"Youssef Mohamed Saeed Ali Abdelrahman", chats:38, aht:1441.9, avail:6.0, csat:3.0, cr:2 },
-  { name:"Toqa Sayed Mohamed", chats:37, aht:1316.8, avail:7.0, csat:5.0, cr:6 },
-  { name:"Mariam Elazab", chats:30, aht:1502.1, avail:7.4, csat:5.0, cr:2 },
-  { name:"TP Elnagy", chats:30, aht:1248.2, avail:6.8, csat:5.0, cr:4 },
-  { name:"Mohab Hany Mohamed Sabry Selim Mahmoud", chats:28, aht:1461.3, avail:6.5, csat:5.0, cr:5 },
-  { name:"Shaimaa Magdy Afifi Tolba", chats:26, aht:1642.9, avail:6.0, csat:5.0, cr:5 },
-  { name:"Asmaa Elsayed", chats:14, aht:945.8, avail:2.4, csat:5.0, cr:2 },
-  { name:"Mennatullah Mohamed Saad", chats:6, aht:1989.8, avail:2.0, csat:5.0, cr:1 },
-  { name:"Osama Mahmoud", chats:3, aht:791.7, avail:null, csat:5.0, cr:1 },
-  { name:"Sandra Nagy William Gayed", chats:3, aht:1862.0, avail:1.9, csat:null, cr:0 },
-  { name:"Ali Ashraf", chats:2, aht:2401.5, avail:0.9, csat:null, cr:0 },
-  { name:"Rowida Sabry khalifa Abdelhamid", chats:2, aht:783.5, avail:1.3, csat:null, cr:0 },
-  { name:"AbdelRahman Eldosouky", chats:1, aht:1912.0, avail:null, csat:null, cr:0 },
-  { name:"Taha Mohamed", chats:1, aht:3223.0, avail:0.3, csat:1.0, cr:1 }
+  { name:"Sonia Mohamed Fathy Mohamed Badawy", chats:36, aht:1121.9, avail:6.2, csat:5.0, cr:6 },
+  { name:"Shaimaa Magdy Afifi Tolba", chats:35, aht:1267.3, avail:6.2, csat:5.0, cr:3 },
+  { name:"TP Abdelrahman", chats:35, aht:1102.2, avail:7.3, csat:4.909, cr:11 },
+  { name:"Alhan Essam", chats:30, aht:1357.4, avail:7.0, csat:5.0, cr:5 },
+  { name:"Toqa Sayed Mohamed", chats:29, aht:1588.8, avail:6.7, csat:5.0, cr:6 },
+  { name:"Youssef Mohamed Saeed Ali Abdelrahman", chats:27, aht:1610.9, avail:6.6, csat:4.8, cr:5 },
+  { name:"Fouad Saber", chats:25, aht:1878.8, avail:5.4, csat:4.2, cr:5 },
+  { name:"Seif eldin Bakr Abdelrahman Sayed", chats:23, aht:2218.3, avail:6.3, csat:5.0, cr:7 },
+  { name:"Basma Ali", chats:22, aht:886.8, avail:7.5, csat:5.0, cr:6 },
+  { name:"Jana Ahmed Tohamy Abdelfattah", chats:12, aht:2381.3, avail:3.2, csat:null, cr:0 },
+  { name:"AbdelRahman Eldosouky", chats:1, aht:3633.0, avail:null, csat:null, cr:0 },
+  { name:"Asmaa Elsayed", chats:1, aht:1085.0, avail:0.4, csat:null, cr:0 },
+  { name:"Sayed Abuelnour Younis", chats:1, aht:5477.0, avail:null, csat:null, cr:0 }
 ];
 
-// Queue sub-tab datasets (Yesterday · 28 Dec)
+// Queue sub-tab datasets (Yesterday · 30 Dec)
 const queueDatasets = { Overall:todayData, UAE:todayUAE, KSA:todayKSA, Contract:todayContract };
 const queueLabels   = { Overall:'Overall', UAE:'UAE Chat', KSA:'KSA Chat', Contract:'Contract Chat' };
-const queueTotals   = { Overall:1401, UAE:897, KSA:121, Contract:383 }; // JL system: dm.freshchat chats agent-assigned 28 Dec = per-agent sum 1,368 + 33 chats outside the per-agent rows (Contract 31, UAE 2; see header)
-const todayWait     = { Overall:288.5, UAE:139.4, KSA:104.5, Contract:695.1 }; // avg wait (seconds), all 1,401 chats (2 without a wait value excluded: UAE 2), dm.freshchat fc_group_wait_time_in_seconds, 28 Dec
+const queueTotals   = { Overall:1450, UAE:1027, KSA:145, Contract:278 }; // JL system: dm.freshchat chats agent-assigned 30 Dec = per-agent sum 1,444 + 6 chats outside the per-agent rows (UAE 4, KSA 1, Contract 1; see header)
+const todayWait     = { Overall:215.3, UAE:280.8, KSA:35.4, Contract:66.8 }; // avg wait (seconds), all 1,450 chats (1 without a wait value excluded: Contract 1), dm.freshchat fc_group_wait_time_in_seconds, 30 Dec
 let currentQueue = 'Overall';
 function getTodayDataset(){ return queueDatasets[currentQueue] || todayData; }
 function switchQueue(q){
@@ -6244,7 +6231,7 @@ function unassignedForRange(from,to){
 }
 function refreshKPIsForTab(tab){
   let dataset=null;
-  let label='Yesterday · 28 Dec';
+  let label='Yesterday · 30 Dec';
   if(tab==='wtd'){
     if(wtdView==='mtd'){
       dataset=buildDatasetFromWeekly(getMtdDataset());
@@ -6266,7 +6253,7 @@ function refreshKPIsForTab(tab){
     }
   } else {
     dataset=getTodayDataset();
-    label='Yesterday · 28 Dec · '+queueLabels[currentQueue];
+    label='Yesterday · 30 Dec · '+queueLabels[currentQueue];
   }
   // Update KPI bar sub label
   document.querySelector('.kpi-card .kpi-sub')?.parentElement;
@@ -6320,7 +6307,7 @@ function renderKPIs(dataset,totalOverride,waitTime,surveyOverride){const data=da
   const sub = dateFrom&&dateTo ? dateFrom+' → '+dateTo
             : document.getElementById('tab-wtd')?.classList.contains('active') ? (wtdView==='mtd'?'Nov MTD · 01–30 Nov · '+queueLabels[mtdQueue]:wtdView==='wk26'?'WK51 · 14 Dec–20 Dec · '+queueLabels[wk26Queue]:'WK52 · 21 Dec–27 Dec · '+queueLabels[wtdQueue])
             : document.getElementById('tab-compare')?.classList.contains('active') ? 'WOW · selected weeks'
-            : 'Mon 28 Dec · '+queueLabels[currentQueue];
+            : 'Wed 30 Dec · '+queueLabels[currentQueue];
 
   const waitCard = (waitTime!=null) ? `
     <div class="kpi-card"><div class="kpi-label">Avg Wait Time</div><div class="kpi-value" style="color:var(--accent2)">${waitTime.toFixed(0)}s</div><div class="kpi-sub">queue wait before first response</div></div>` : '';
